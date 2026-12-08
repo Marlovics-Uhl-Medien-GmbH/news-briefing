@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T08:10:52.356991+00:00",
- "generated_vienna": "2026-12-08 09:10",
+ "generated_at": "2026-12-08T08:12:22.023650+00:00",
+ "generated_vienna": "2026-12-08 09:12",
  "run": "morning",
  "weather_date": "2026-12-08",
  "weather": {
@@ -135,9 +135,9 @@
        "url": "https://www.krone.at/4405925"
       },
       {
-       "title": "Frontalunfall nach Überholmanöver im Ötztal: 33-Jährige schwerst verletzt",
-       "source": "Tiroler Tageszeitung",
-       "url": "https://www.tt.com/artikel/30948647/frontalunfall-nach-ueberholmanoever-im-oetztal-33-jaehrige-schwerst-verletzt"
+       "title": "Unfall in Umhausen: Autofahrerin (33) bei Frontalzusammenstoß auf Ötztalstraße schwerst verletzt",
+       "source": "Allgäuer Zeitung",
+       "url": "https://www.allgaeuer-zeitung.de/oesterreich/unfall-in-umhausen-gestern-autofahrerin-bei-frontal-zusammenstoss-schwerst-verletzt-8-12-2026-115847306"
       }
      ]
     },
@@ -262,14 +262,14 @@
        "url": "https://orf.at/stories/3450335/"
       },
       {
-       "title": "Wetterwechsel bringt Tirol bis zu einen Meter Neuschnee: „Da kommt richtig viel daher“",
-       "source": "Tiroler Tageszeitung",
-       "url": "https://www.tt.com/artikel/30948635/wetterwechsel-bringt-tirol-bis-zu-einen-meter-neuschnee-da-kommt-richtig-viel-daher"
-      },
-      {
        "title": "Österreich erlebt Wetter-Paradox – jetzt droht die Schnee-Wende",
        "source": "oe24",
        "url": "https://www.oe24.at/a/oesterreich-erlebt-ein-wetter-paradox-jetzt-droht-die-schnee-wende-900140034"
+      },
+      {
+       "title": "Schneeprognose verschärft sich: Bis zu 2 Meter möglich",
+       "source": "Vienna.at",
+       "url": "https://www.vienna.at/schneeprognose-verschaerft-sich-bis-zu-2-meter-moeglich/11647010"
       }
      ]
     },
@@ -1267,11 +1267,25 @@
   ],
   "world": [
    {
+    "title": "'Eisenkot must be on his guard at all times: Master politician Netanyahu will fight to topple govt'",
+    "link": "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt",
+    "source": "France 24",
+    "published": "2026-12-08T08:10:52+00:00",
+    "summary": "As Gadi Eisenkot seeks to consolidate a governing coalition and bring Benjamin Netanyahu's premiership to an end, Itamar Rabinovich, former Israeli ambassador to the United States, joins France 24's François Picard to assess the prospects for political renewal in a deeply divided country. Will Netan"
+   },
+   {
     "title": "Sachsen-Anhalt: BSW hat nach eigenen Angaben überparteilichen Vorschlag »in petto«",
     "link": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live",
     "source": "Die Zeit",
     "published": "2026-12-08T08:08:42+00:00",
     "summary": "Wird in Sachsen-Anhalt erstmals in der Geschichte der Bundesrepublik ein AfD-Politiker Ministerpräsident? SPD und Grüne unterstützen die CDU-Kandidatin. Das Liveblog"
+   },
+   {
+    "title": "Live Updates: Far-Right Party Could Run Part of Germany for 1st Time Since 1945",
+    "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+    "source": "The New York Times",
+    "published": "2026-12-08T08:08:04+00:00",
+    "summary": "Lawmakers in the eastern state of Saxony-Anhalt are expected to pick a premier from the Alternative for Germany party, or AfD, unless mainstream parties unexpectedly block him."
    },
    {
     "title": "Here’s the latest.",
@@ -1302,13 +1316,6 @@
     "summary": "Under 16-year-olds in the UK will be banned from using several social media platforms, the government says. The move comes as many countries across the world have already enforced or are mulling similar bans."
    },
    {
-    "title": "Live Updates: Far-Right Party Could Run Part of Germany for 1st Time Since 1945",
-    "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-    "source": "The New York Times",
-    "published": "2026-12-08T08:03:54+00:00",
-    "summary": "Lawmakers in the eastern state of Saxony-Anhalt are expected to pick a premier from the Alternative for Germany party, or AfD, unless mainstream parties unexpectedly block him."
-   },
-   {
     "title": "Turkic states launch trade platform and expand investment ties at Baku summit",
     "link": "https://www.euronews.com/2026/12/08/turkic-states-launch-trade-platform-and-expand-investment-ties-at-baku-summit",
     "source": "Euronews",
@@ -1321,6 +1328,20 @@
     "source": "Euronews",
     "published": "2026-12-08T08:02:18+00:00",
     "summary": "Around 50 demonstrators gathered outside a courthouse in Brooklyn, on Monday 7 December 2026, demanding justice for Liang Jiecai, a 42-year-old Chinese immigrant who died following a violent subway assault. A 17-year-old suspect has been indicted on a murder charge."
+   },
+   {
+    "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
+    "source": "The Guardian",
+    "published": "2026-12-08T08:00:54+00:00",
+    "summary": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PM Andy Burnham is expected to unveil his much-anticipated 10-year plan this month. The prime minister has promised it will “lay a path for this country to go forward”. We asked "
+   },
+   {
+    "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-08T08:00:47+00:00",
+    "summary": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says."
    },
    {
     "title": "Wadephul in China - Putin, Handel und viel Schnee",
@@ -1349,6 +1370,20 @@
     "source": "Der Standard",
     "published": "2026-12-08T07:52:24+00:00",
     "summary": "Der einstige Oligarch saß zehn Jahre in Haft und reist seither um die Welt, um über den \"Banditen\" Putin aufzuklären. Er wolle damit verhindern, dass man in einen dritten Weltkrieg schlittert"
+   },
+   {
+    "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+    "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-08T07:51:31+00:00",
+    "summary": "More than 60 people were killed when student protests turned violent last week."
+   },
+   {
+    "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-08T07:50:11+00:00",
+    "summary": "Bolivian police repelled the raid by around 32 gunmen, in which two security guards were injured."
    },
    {
     "title": "Liveblog: ++ SPD-Fraktionschef Miersch pocht auf gemeinsames Votum ++",
@@ -1631,13 +1666,6 @@
     "summary": "Alle vier Minuten sterbe ein russischer Soldat, erklärt Mark Rutte in einem Gespräch mit Journalisten. Besonders dramatisch sei es für frisch Rekrutierte, die in umkämpfte Gebiete an der Grenze geschickt würden."
    },
    {
-    "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-    "source": "The Guardian",
-    "published": "2026-12-08T06:48:59+00:00",
-    "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates wou"
-   },
-   {
     "title": "Attacks on water systems are now a common feature of war",
     "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
     "source": "Al Jazeera",
@@ -1701,13 +1729,6 @@
     "summary": "If elected, Ulrich Siegmund would be Germany's first far-right state premier since the defeat of Nazism in 1945. Follow DW."
    },
    {
-    "title": "Messi to consider football future ‘year by year’ after difficult period",
-    "link": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T06:23:15+00:00",
-    "summary": "The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month."
-   },
-   {
     "title": "Selenskyj reist zu Gipfeltreffen nach Finnland",
     "link": "https://www.derstandard.at/jetzt/livebericht/3000000353069/us-verteidigungsminister-bereitet-ukraine-hilfsstopp-vor?ref=rss",
     "source": "Der Standard",
@@ -1734,27 +1755,6 @@
     "source": "Süddeutsche Zeitung",
     "published": "2026-12-08T06:03:32+00:00",
     "summary": "SZ am Morgen."
-   },
-   {
-    "title": "Trump demands ‘retribution’ over fatal subway attack",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T06:02:31+00:00",
-    "summary": "US President Donald Trump called a 13-year-old murder suspect an ‘animal’ in the fatal beating of a Chinese chef in NYC."
-   },
-   {
-    "title": "Ministerpräsident in Sachsen-Anhalt: Wird Siegmund erster AfD-Ministerpräsident? Szenarien zur Wahl",
-    "link": "https://www.zeit.de/politik/2026-12/ministerpraesident-sachsen-anhalt-wahl-nachfolger-nachrichtenpodcast",
-    "source": "Die Zeit",
-    "published": "2026-12-08T05:54:55+00:00",
-    "summary": "In Sachsen-Anhalt wird der neue Ministerpräsident oder die neue Ministerpräsidentin gewählt. Welche Szenarien sind denkbar? Und: Syrien zwei Jahre nach dem Sturz Assads"
-   },
-   {
-    "title": "Two years after Assad, optimism gives way to realism in Syria",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "published": "2026-12-08T05:53:15+00:00",
-    "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads."
    }
   ],
   "web": [
@@ -5022,73 +5022,72 @@
   ],
   "archive": [
    {
-    "title": "Dec 22, 2006",
-    "link": "https://kottke.org/06/12/heres-what-kottkeorg-looks-like-using",
-    "summary": "by Jason Kottke · gift link Here’s what kottke.org looks like using the browser on the Wii . The browser is from Opera and is available for free by going to the Wii Shop Channel, then Wii Ware, and then click “Download”. browsers games kottke.org Nintendo operabrowser video games Wii www Fave · 0 Sh",
-    "month": "December 2006"
+    "title": "New Sigur Ros album",
+    "link": "https://kottke.org/12/05/new-sigur-ros-album",
+    "summary": "Sigur Ros is out with a new album today . Pretty good so far. music Sigur Ros",
+    "month": "May 2012"
    },
    {
-    "title": "Dec 20, 2006",
-    "link": "https://kottke.org/06/12/the-top-10-underreported-news-stories-in-2006-including",
-    "summary": "by Jason Kottke · gift link The top 10 underreported news stories in 2006 , including US funds going to the Taliban and Israel & Iran holding secret talks. best of best of 2006 journalism lists Fave · 0 Share",
-    "month": "December 2006"
+    "title": "An Atlas for the Blind",
+    "link": "https://kottke.org/12/05/an-atlas-for-the-blind",
+    "summary": "The Atlas of the United States Printed for the Use of the Blind , published in 1837 before Braille was widely used, used embossed printing of lines, words, and symbols to be finger-readable. Without a drop of ink in the book, the text and maps in this extraordinary atlas were embossed heavy paper wi",
+    "month": "May 2012"
    },
    {
-    "title": "Dec 19, 2006",
-    "link": "https://kottke.org/06/12/what-is-wrong-with-the-use-of",
-    "summary": "by Jason Kottke · gift link What is Wrong with the Use of these Terms: “Deaf-mute”, “Deaf and dumb”, or “Hearing-impaired”? “Overwhelmingly, deaf and hard of hearing people prefer to be called ‘deaf’ or ‘hard of hearing.’” deafness language Fave · 0 Share",
-    "month": "December 2006"
+    "title": "Back on Bullseye",
+    "link": "https://kottke.org/12/05/back-on-bullseye",
+    "summary": "Jesse Thorn had me on Bullseye again to talk links. We discussed Benton’s ham (see if you can make it past the “we’re about to go ham” crack at the beginning) and Senna , one of my favorite films from the past six months. Allan Benton Bullseye Jesse Thorn movies podcasts Senna",
+    "month": "May 2012"
    },
    {
-    "title": "Older posts",
-    "link": "https://kottke.org/06/12/2",
-    "summary": "× In order to comment or fave, you need to be a kottke.org member. Check out your membership options . Note: If you are a member and tried to log in, it didn't work, and now you're stuck in a neverending login loop of death, try disabling any ad blockers or extensions. Or try logging out and then ba",
-    "month": "December 2006"
+    "title": "Quantum propulsion system for spacecraft invented",
+    "link": "https://kottke.org/12/05/quantum-propulsion-system-for-spacecraft-invented",
+    "summary": "Aisha Mustafa, a 19-year-old Egyptian physics student, has invented a promising new quantum propulsion system for spacecraft . Mustafa invented a way of tapping this quantum effect via what’s known as the dynamic Casimir effect. This uses a “moving mirror” cavity, where two very reflective very flat",
+    "month": "May 2012"
    },
    {
-    "title": "Older posts",
-    "link": "https://kottke.org/10/12/2",
-    "summary": "× In order to comment or fave, you need to be a kottke.org member. Check out your membership options . Note: If you are a member and tried to log in, it didn't work, and now you're stuck in a neverending login loop of death, try disabling any ad blockers or extensions. Or try logging out and then ba",
-    "month": "December 2010"
+    "title": "Masturbation: a singularly human pursuit",
+    "link": "https://kottke.org/10/06/masturbation-a-singularly-human-pursuit",
+    "summary": "Among primates, only humans masturbate. Why is that? Perhaps it’s our big….brains. Go on, put this article aside, take a five minute break and put my challenge to the test (don’t forget to close your office door if you’re reading this at work): Just try to masturbate successfully — that is, to orgas",
+    "month": "June 2010"
    },
    {
-    "title": "May 31, 2004",
-    "link": "https://kottke.org/04/05/it-seems-like-this-super-rash-is",
-    "summary": "by Jason Kottke · gift link It seems like this super rash is something I should be concerned about, but since it’s in the NY Post, I think they’re probably making most of it up. . Fave · 0 Share",
-    "month": "May 2004"
+    "title": "This American Life completes mission",
+    "link": "https://kottke.org/10/06/this-american-life-completes-mission",
+    "summary": "TAL has done it… completed the documentation of liberal, upper-middle class existence . In what cultural anthropologists are calling a “colossal achievement” in the study of white-collar professionals, the popular radio show has successfully isolated all 7,442 known characteristics of college gradua",
+    "month": "June 2010"
    },
    {
-    "title": "May 26, 2004",
-    "link": "https://kottke.org/04/05/audience-structure-and-authority-in-the-weblog-community",
-    "summary": "by Jason Kottke · gift link Audience, Structure and Authority in the Weblog Community . Cameron differentiates between link types to better analyze authority in the blogosphere. Fave · 0 Share",
-    "month": "May 2004"
+    "title": "Is this the end of bluefin tuna?",
+    "link": "https://kottke.org/10/06/is-this-the-end-of-bluefin-tuna",
+    "summary": "Paul Greenberg explores the current state of fishing for bluefin tuna and it’s not looking good. Tuna then are both a real thing and a metaphor. Literally they are one of the last big public supplies of wild fish left in the world. Metaphorically they are the terminus of an idea: that the ocean is a",
+    "month": "June 2010"
    },
    {
-    "title": "May 30, 2004",
-    "link": "https://kottke.org/04/05/excerpt-of-the-wisdom-of-crowds-by-james-surowiecki",
-    "summary": "by Jason Kottke · gift link Excerpt of The Wisdom of Crowds by James Surowiecki . “…large groups of people are smarter than an elite few, no matter how brilliant — better at solving problems, fostering innovation, coming to wise decisions, even predicting the future” Fave · 0 Share",
-    "month": "May 2004"
+    "title": "Mellwood Whisky",
+    "link": "https://kottke.org/10/06/mellwood-whisky",
+    "summary": "We just found this old bottle of Mellwood Whisky in Meg’s grandparents’ pantry. No date or anything on the label. Anyone know anything about it? I suspect it’s at least 50 years old…would it still be drinkable or would we go blind? food",
+    "month": "June 2010"
    },
    {
-    "title": "May 24, 2004",
-    "link": "https://kottke.org/04/05/excerpt-of-chapter-one-of-dark-age",
-    "summary": "by Jason Kottke · gift link Excerpt of chapter one of Dark Age Ahead by Jane Jacobs . Fave · 0 Share",
-    "month": "May 2004"
+    "title": "The importance of composition in cinematic storytelling",
+    "link": "https://kottke.org/16/01/the-importance-of-composition-in-cinematic-storytelling",
+    "summary": "In this video, Lewis Bond shows how the composition of movie scenes can not only result in beauty, but can reveal relationships and convey meaning. film school Lewis Bond movies video",
+    "month": "January 2016"
    },
    {
-    "title": "Jun 14, 2000",
-    "link": "https://kottke.org/00/06/will-write-for-food-help",
-    "summary": "by Jason Kottke · gift link Will write for food! Help Jason recoup the cost of a crappy meal! I just visited my member page on Epinions and my Epinion on Burger King has earned me $0.76 to date. If you are an Epinions member, could you visit the review just for the heck of it? My goal here is to rec",
-    "month": "June 2000"
+    "title": "A Small 2009 Car Demolishes a 1959 Chevy In a Crash Test",
+    "link": "https://kottke.org/16/01/a-small-2009-car-demolishes-a-1959-chevy-in-a-crash-test",
+    "summary": "In 2009, The Insurance Institute for Highway Safety conducted a crash test between a 1959 Chevrolet Bel Air and a 2009 Chevy Malibu. The video plainly shows how much progress has been made in passenger safety in those 50 years. Even though the Malibu is much lighter, its crumple zone absorbs much of",
+    "month": "January 2016"
    }
   ],
   "status": {
    "feed": "ok, 56 recent entries",
    "archive": [
-    "https://kottke.org/06/12/: 52 posts",
-    "https://kottke.org/10/12/: 51 posts",
-    "https://kottke.org/04/05/: 51 posts",
-    "https://kottke.org/00/06/: 51 posts"
+    "https://kottke.org/12/05/: 51 posts",
+    "https://kottke.org/10/06/: 50 posts",
+    "https://kottke.org/16/01/: 51 posts"
    ]
   }
  },

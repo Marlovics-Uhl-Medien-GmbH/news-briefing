@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-08T03:54:21.216785+00:00",
- "generated_vienna": "2026-12-08 04:54",
+ "generated_at": "2026-12-08T05:45:29.977433+00:00",
+ "generated_vienna": "2026-12-08 06:45",
  "run": "morning",
  "weather_date": "2026-12-08",
  "weather": {
   "Wien": {
    "07:00": {
-    "temp_c": -0.7,
+    "temp_c": -0.8,
     "precip_mm": 0.0,
-    "precip_prob_pct": 4,
-    "wind_kmh": 13.0,
+    "precip_prob_pct": 3,
+    "wind_kmh": 11.1,
     "condition": "dry",
     "icon": "cloudy"
    },
    "12:00": {
-    "temp_c": 1.9,
+    "temp_c": 2.0,
     "precip_mm": 0.0,
-    "precip_prob_pct": 48,
+    "precip_prob_pct": 59,
     "wind_kmh": 27.8,
     "condition": "sleet",
     "icon": "cloudy"
    },
    "18:00": {
-    "temp_c": 2.5,
+    "temp_c": 2.4,
     "precip_mm": 0.3,
-    "precip_prob_pct": 66,
+    "precip_prob_pct": 64,
     "wind_kmh": 27.8,
     "condition": "rain",
     "icon": "cloudy"
@@ -35,15 +35,15 @@
   },
   "Neuberg im Burgenland": {
    "07:00": {
-    "temp_c": -4.3,
+    "temp_c": -4.0,
     "precip_mm": 0.0,
-    "precip_prob_pct": 1,
+    "precip_prob_pct": 0,
     "wind_kmh": 1.8,
     "condition": "fog",
     "icon": "fog"
    },
    "12:00": {
-    "temp_c": -1.3,
+    "temp_c": -1.2,
     "precip_mm": 0.0,
     "precip_prob_pct": 0,
     "wind_kmh": 3.7,
@@ -51,20 +51,20 @@
     "icon": "cloudy"
    },
    "18:00": {
-    "temp_c": -0.3,
+    "temp_c": -0.1,
     "precip_mm": 0.0,
     "precip_prob_pct": 1,
     "wind_kmh": 3.7,
     "condition": "dry",
     "icon": "cloudy"
    },
-   "min_c": -4.3,
+   "min_c": -4.0,
    "max_c": 0.4,
    "source": "Bright Sky (DWD)"
   },
   "Villach": {
    "07:00": {
-    "temp_c": -5.5,
+    "temp_c": -5.6,
     "precip_mm": 0.0,
     "precip_prob_pct": 1,
     "wind_kmh": 3.7,
@@ -72,7 +72,7 @@
     "icon": "fog"
    },
    "12:00": {
-    "temp_c": -1.6,
+    "temp_c": -1.7,
     "precip_mm": 0.0,
     "precip_prob_pct": 0,
     "wind_kmh": 1.8,
@@ -87,8 +87,8 @@
     "condition": "dry",
     "icon": "cloudy"
    },
-   "min_c": -5.6,
-   "max_c": -0.2,
+   "min_c": -5.7,
+   "max_c": -0.1,
    "source": "Bright Sky (DWD)"
   }
  },
@@ -98,8 +98,113 @@
    "attempt": 1,
    "items": [
     {
-     "term": "pensionserhöhung 2027",
+     "term": "maximilian ortner",
+     "traffic": "100+",
+     "published": "2026-12-08T05:10:00+00:00",
+     "news": [
+      {
+       "title": "ÖSV-Adler Maxi Ortner: „Darauf antworte ich jetzt lieber nicht“",
+       "source": "Kleine Zeitung",
+       "url": "https://www.kleinezeitung.at/artikel/41532433/oesv-adler-maxi-ortner-darauf-antworte-ich-jetzt-lieber-nicht"
+      },
+      {
+       "title": "ÖSV-Adler Maxi Ortner muss nicht mehr alles hinterfragen",
+       "source": "Kleine Zeitung",
+       "url": "https://www.kleinezeitung.at/artikel/41512569/wenn-man-gut-springt-springt-man-auf-jeder-schanze-gut"
+      },
+      {
+       "title": "Skispringen: Embacher in Wisla eine Klasse für sich",
+       "source": "sport.ORF.at",
+       "url": "https://sport.orf.at/stories/3165931/"
+      }
+     ]
+    },
+    {
+     "term": "schnee prognose",
+     "traffic": "500+",
+     "published": "2026-12-08T05:00:00+00:00",
+     "news": [
+      {
+       "title": "Neuschnee erwartet: Skifreude und Lawinengefahr",
+       "source": "ORF",
+       "url": "https://orf.at/stories/3450335/"
+      },
+      {
+       "title": "Kritische Lawinenlage - Teils mehr als ein Meter: Jetzt kommt Schneewalze",
+       "source": "Kronen Zeitung",
+       "url": "https://www.krone.at/4405403"
+      },
+      {
+       "title": "Wetterwechsel bringt Tirol bis zu einen Meter Neuschnee: „Da kommt richtig viel daher“",
+       "source": "Tiroler Tageszeitung",
+       "url": "https://www.tt.com/artikel/30948635/wetterwechsel-bringt-tirol-bis-zu-einen-meter-neuschnee-da-kommt-richtig-viel-daher"
+      }
+     ]
+    },
+    {
+     "term": "feuerwehrmann",
+     "traffic": "1000+",
+     "published": "2026-12-08T04:50:00+00:00",
+     "news": [
+      {
+       "title": "Trauer um Kärntner Gastwirt und Feuerwehrmann aus Leidenschaft",
+       "source": "Kleine Zeitung",
+       "url": "https://www.kleinezeitung.at/artikel/41528101/grosse-trauer-um-kaerntner-gastronom-und-feuerwehrmann"
+      },
+      {
+       "title": "Mit 61 Jahren verstorben: Große Trauer um beliebten Wirt und Feuerwehrmann",
+       "source": "5 Minuten",
+       "url": "https://www.5min.at/kaernten/5202612072127/mit-61-jahren-verstorben-grosse-trauer-um-beliebten-wirt-und-feuerwehrmann/"
+      }
+     ]
+    },
+    {
+     "term": "ocasio cortez",
+     "traffic": "100+",
+     "published": "2026-12-08T04:40:00+00:00",
+     "news": [
+      {
+       "title": "Chuck Schumer, Senate Democratic Leader, Won’t Seek Re-Election in 2028, Ending a Nearly Half-Century Run",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+      },
+      {
+       "title": "‘Senator AOC’: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+       "source": "Politico",
+       "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068"
+      },
+      {
+       "title": "AOC’s 2028 dilemma is now real rather than theoretical",
+       "source": "CNN",
+       "url": "https://edition.cnn.com/2026/12/07/politics/chuck-schumer-retire-aoc-senate"
+      }
+     ]
+    },
+    {
+     "term": "stahl",
      "traffic": "200+",
+     "published": "2026-12-08T04:00:00+00:00",
+     "news": [
+      {
+       "title": "Schwerste Verletzungen - Drama in Graz: Arbeiter von Flüssigstahl verbrannt",
+       "source": "Kronen Zeitung",
+       "url": "https://www.krone.at/4405784"
+      },
+      {
+       "title": "Drei Arbeiter bei Unfall mit flüssigem Stahl schwer verletzt",
+       "source": "Kleine Zeitung",
+       "url": "https://www.kleinezeitung.at/artikel/41532535/drei-arbeiter-bei-unfall-mit-fluessigem-stahl-schwer-verletzt"
+      },
+      {
+       "title": "Stahlwerk-Unfall in Graz: Arbeiter schwer verletzt, explosionsartiger Austritt von Flüssigstahl",
+       "source": "MeinBezirk.at",
+       "url": "https://www.meinbezirk.at/graz/c-lokales/arbeiter-schwer-verletzt-explosionsartiger-austritt-von-fluessigstahl_a9058466"
+      }
+     ]
+    },
+    {
+     "term": "pensionserhöhung 2027",
+     "traffic": "500+",
      "published": "2026-12-07T23:30:00+00:00",
      "news": [
       {
@@ -121,7 +226,7 @@
     },
     {
      "term": "hermann maier",
-     "traffic": "100+",
+     "traffic": "200+",
      "published": "2026-12-07T22:10:00+00:00",
      "news": [
       {
@@ -174,14 +279,14 @@
        "url": "https://www.sozcu.com.tr/oyuncu-erdal-ayna-hakkinda-cinsel-saldiri-davasinda-karar-cikti-berfin-ozturk-anlatti-aciklamalar-p387380"
       },
       {
+       "title": "Yeraltı dizisinden açıklama var",
+       "source": "Odatv",
+       "url": "https://www.odatv.com/guncel/yeralti-dizisinden-aciklama-var-120174488"
+      },
+      {
        "title": "Yeraltı dizisinin oyuncusuna cinsel saldırı davası!",
        "source": "Nirvana Haber",
        "url": "https://nirvanahaber.com/haber/yeralti-dizisinin-oyuncusuna-cinsel-saldiri-davasi"
-      },
-      {
-       "title": "Berfin Öztürk kimdir? Oyuncu mu? Berfin Öztürk'ün filmleri neler? Kostüm tasarımcısı mı?",
-       "source": "Konya Hakimiyet Gazetesi",
-       "url": "https://www.hakimiyet.com/berfin-ozturk-kimdir-oyuncu-mu-berfin-ozturk-un-filmleri-neler-kostum-tasarimcisi-mi/130333/"
       }
      ]
     },
@@ -191,9 +296,9 @@
      "published": "2026-12-07T20:30:00+00:00",
      "news": [
       {
-       "title": "Highlights Fiorentina-Cagliari 3-1: doppietta di Pellegrino, rivedi i gol su DAZN | DAZN News Italia",
+       "title": "Fiorentina, Vanoli svela il retroscena prepartita: il videomessaggio di Joseph Commisso e della madre Catherine",
        "source": "DAZN",
-       "url": "https://www.dazn.com/it-IT/news/calcio/highlights-fiorentina-cagliari-3-1-adopo-illude-i-sardi-la-doppietta-di-pellegrino-ribalta-tutto-rivedi-i-gol-su-dazn/4f1bewf12sxg1cyw7wcs4hdw7"
+       "url": "https://www.dazn.com/it-IT/news/calcio/fiorentina-vanoli-svela-il-retroscena-prepartita-il-videomessaggio-di-joseph-commisso-e-della-madre-catherine/17e39seism0wu10b81h6oe3zdo"
       },
       {
        "title": "La Fiorentina trema, poi ci pensa super Pellegrino: Cagliari rimontato, Vanoli respira",
@@ -206,100 +311,6 @@
        "url": "https://www.tufutbolero.com/it/notizie/mendy-verso-due-giornate-di-stop-dopo-il-rosso-al-franchi-6a6d48"
       }
      ]
-    },
-    {
-     "term": "heute im tv",
-     "traffic": "200+",
-     "published": "2026-12-07T19:20:00+00:00",
-     "news": []
-    },
-    {
-     "term": "carina woitschack",
-     "traffic": "500+",
-     "published": "2026-12-07T19:10:00+00:00",
-     "news": [
-      {
-       "title": "Anna-Carina Woitschack bestätigt neue Liebe: „Spontaner als geplant“",
-       "source": "BILD",
-       "url": "https://www.bild.de/unterhaltung/stars-und-leute/anna-carina-woitschack-bestaetigt-neue-liebe-spontaner-als-geplant-6b153c78054a9871c77f401b"
-      },
-      {
-       "title": "Anna-Carina Woitschack macht Liebe zu „Let's Dance“-Profi in Wien öffentlich",
-       "source": "Kurier",
-       "url": "https://kurier.at/stars/austropromis/anna-carina-woitschack-macht-liebe-zu-lets-dance-profi-in-wien-oeffentlich/403211297"
-      },
-      {
-       "title": "Let’s love! Anna-Carina Woitschack macht ihre neue Liebe mit Knutsch-Video offiziell",
-       "source": "RTL.de",
-       "url": "https://www.rtl.de/unterhaltung/stars/let-s-love-anna-carina-woitschack-macht-ihre-neue-liebe-mit-knutsch-video-offiziell-id31618104.html"
-      }
-     ]
-    },
-    {
-     "term": "ein ticket zur bescherung",
-     "traffic": "500+",
-     "published": "2026-12-07T19:10:00+00:00",
-     "news": [
-      {
-       "title": "Ein Ticket zur Bescherung (TV-Drama): Montag, 07.12., 20:15, ZDF",
-       "source": "tele.at",
-       "url": "https://www.tele.at/tv-programm/sendungen/125247/ein-ticket-zur-bescherung"
-      },
-      {
-       "title": "\"Ein Ticket zur Bescherung“: Kritik zum ZDF-Weihnachtsfilm mit Friedrich von Thun",
-       "source": "Prisma",
-       "url": "https://www.prisma.de/news/tv/Ein-Ticket-zur-Bescherung-Kritik-zum-ZDF-Weihnachtsfilm-mit-Friedrich-von-Thun,58458741"
-      },
-      {
-       "title": "Zugfahrt mit Happy End",
-       "source": "OVB Heimatzeitungen |",
-       "url": "https://www.ovb-heimatzeitungen.de/tele/2026/12/06/zugfahrt-mit-happy-end.ovb"
-      }
-     ]
-    },
-    {
-     "term": "sachsen anhalt",
-     "traffic": "100+",
-     "published": "2026-12-07T19:10:00+00:00",
-     "news": [
-      {
-       "title": "Politikwissenschaftlerin Römmele zu Sachsen-Anhalt",
-       "source": "ORF",
-       "url": "https://orf.at/stories/3450390/"
-      },
-      {
-       "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: AfD-Landtagspräsident ordnet Einlasskontrollen vor Wahl an",
-       "source": "DIE ZEIT",
-       "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live"
-      },
-      {
-       "title": "„Drei Juristinnen gegen einen Parfümverkäufer“ – Linke-Kandidatin spottet über Siegmund",
-       "source": "WELT",
-       "url": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-drei-juristinnen-gegen-einen-parfuemverkaeufer-linke-kandidatin-spottet-ueber-siegmund-liveticker.html"
-      }
-     ]
-    },
-    {
-     "term": "valentino rossi",
-     "traffic": "200+",
-     "published": "2026-12-07T19:00:00+00:00",
-     "news": [
-      {
-       "title": "Marc Marquez looks back: Which MotoGP rival was his greatest opponent?",
-       "source": "SPEEDWEEK.com",
-       "url": "https://www.speedweek.com/en/a/motogp/marc-marquez-s-greatest-motogp-rival"
-      },
-      {
-       "title": "Marc Marquez calls Valentino Rossi his “most intelligent” MotoGP rival",
-       "source": "Crash.net",
-       "url": "https://www.crash.net/motogp/news/1112016/1/marc-marquez-calls-valentino-rossi-his-most-intelligent-motogp-rival"
-      },
-      {
-       "title": "Márquez names Lorenzo and brother Álex as his toughest MotoGP rivals and reflects on battles with Rossi",
-       "source": "Grande Prêmio",
-       "url": "https://grandepremio.com/en/motogp/not-rossi-marc-marquez-names-the-rivals-who-challenged-him-most-throughout-his-motogp-career/"
-      }
-     ]
     }
    ]
   },
@@ -308,24 +319,156 @@
    "attempt": 1,
    "items": [
     {
-     "term": "dallas cowboys",
+     "term": "airbnb",
      "traffic": "100+",
+     "published": "2026-12-08T05:20:00+00:00",
+     "news": [
+      {
+       "title": "Tennessee's College Football Playoff home game has hotel prices topping $2,000",
+       "source": "Knoxville News Sentinel",
+       "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/05/tennessees-cfp-hotel-prices-over-2000-a-night/93088480007/"
+      },
+      {
+       "title": "Visit Knoxville president says the city has a plan for large crowds ahead of Tennessee’s home playoff game",
+       "source": "WVLT",
+       "url": "https://www.wvlt.tv/2026/12/07/visit-knoxville-president-says-city-has-plan-large-crowds-ahead-tennessees-home-playoff-game/"
+      },
+      {
+       "title": "College Football Playoff brings new opportunities for Knoxville Airbnb hosts",
+       "source": "WBIR",
+       "url": "https://www.wbir.com/article/sports/local-sports/college-football-playoff-brings-new-opportunities-for-knoxville-airbnb-hosts/51-4686a478-b39c-4551-8c92-a7c3bd5e66f6"
+      }
+     ]
+    },
+    {
+     "term": "movie times",
+     "traffic": "1000+",
+     "published": "2026-12-08T04:50:00+00:00",
+     "news": [
+      {
+       "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"
+      },
+      {
+       "title": "Letterboxd has transformed how people watch movies",
+       "source": "The Economist",
+       "url": "https://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies"
+      },
+      {
+       "title": "New York Times will buy film website Letterboxd for $330 million",
+       "source": "The Washington Post",
+       "url": "https://www.washingtonpost.com/business/2026/12/07/new-york-times-will-buy-film-website-letterboxd-330-million/"
+      }
+     ]
+    },
+    {
+     "term": "donald trump",
+     "traffic": "200+",
+     "published": "2026-12-08T04:10:00+00:00",
+     "news": [
+      {
+       "title": "Zelensky: Trump is not my friend",
+       "source": "The Telegraph",
+       "url": "https://www.telegraph.co.uk/world-news/2026/12/07/zelensky-trump-is-not-my-friend/"
+      },
+      {
+       "title": "Zelenskiy urges US to be decisive in its backing for Ukraine",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/business/media-telecom/london-zelenskiy-says-russia-wants-destroy-uks-financial-centre-2026-12-07/"
+      },
+      {
+       "title": "Ukraine’s President Zelenskyy urges US to support Ukraine and ‘not be afraid’",
+       "source": "Chatham House",
+       "url": "https://www.chathamhouse.org/2026/12/ukraines-president-zelenskyy-urges-us-support-ukraine-and-not-be-afraid"
+      }
+     ]
+    },
+    {
+     "term": "gas prices",
+     "traffic": "500+",
+     "published": "2026-12-08T04:00:00+00:00",
+     "news": [
+      {
+       "title": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds",
+       "source": "Reuters",
+       "url": "https://www.reuters.com/world/us/trump-approval-holds-steady-rating-economy-edges-higher-reutersipsos-poll-finds-2026-12-07/"
+      },
+      {
+       "title": "Trump's Economic Approval Rises as Farmers Look for Fuel Cost Relief",
+       "source": "AgroLatam",
+       "url": "https://www.agrolatam.com/usa/news/trumps-economic-approval-rises-as-farmers-look-for-fuel-cost-relief/"
+      },
+      {
+       "title": "Donald Trump’s Approval Rating Plunges Among Right-Wing Voters",
+       "source": "Newsweek",
+       "url": "https://www.newsweek.com/donald-trumps-approval-rating-plunges-among-right-wing-voters-12787217"
+      }
+     ]
+    },
+    {
+     "term": "scottie barnes",
+     "traffic": "500+",
      "published": "2026-12-08T02:40:00+00:00",
      "news": [
       {
-       "title": "Zach Charbonnet stretches for his first TD of 2026",
-       "source": "NFL.com",
-       "url": "https://www.nfl.com/videos/zach-charbonnet-stretches-for-his-first-td-of-2026"
+       "title": "Raptors 117-111 Hornets (8 Dec, 2026) Game Recap",
+       "source": "ESPN",
+       "url": "https://www.espn.co.uk/nba/recap/_/gameId/401937104"
       },
       {
-       "title": "CeeDee Lamb scores on third play from scrimmage for 7-0 Dallas lead",
-       "source": "NBC Sports",
-       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-scores-on-third-play-from-scrimmage-for-7-0-dallas-lead"
+       "title": "Scottie Barnes Gives Funny Reaction to Missing Free Throw That Would've Broken Raptors Points Record",
+       "source": "Bleacher Report",
+       "url": "https://bleacherreport.com/articles/25542872-scottie-barnes-gives-funny-reaction-missing-free-throw-wouldve-broken-raptors-points-record"
       },
       {
-       "title": "Barn Yard Again! AJ Barner Scores His Second Rushing TD Against The Cowboys",
-       "source": "Seattle Seahawks",
-       "url": "https://www.seahawks.com/video/2026-week-13-highlight-barn-yard-again-aj-barner-scores-his-second-rushing-td-against-the-cowboys"
+       "title": "The Toronto Raptors The Toronto Raptors extended fourth-quarter dominance to secure victory",
+       "source": "NBA.com",
+       "url": "https://www.nba.com/inside-the-game/blueprint/0022601213"
+      }
+     ]
+    },
+    {
+     "term": "seahawks",
+     "traffic": "500+",
+     "published": "2026-12-08T01:40:00+00:00",
+     "news": [
+      {
+       "title": "Charbonnet scores twice as Seahawks rout hapless Cowboys to tie for NFC wildcard spot",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/sport/2026/dec/07/seahawks-cowboys-zach-charbonnet-dak-prescott-nfl"
+      },
+      {
+       "title": "Dallas Cowboys vs. Seattle Seahawks Live Score and Stats - December 7, 2026 Gametracker",
+       "source": "CBS Sports",
+       "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261207_DAL@SEA/"
+      },
+      {
+       "title": "Seahawks poke fun at Cowboys after MNF win to headline NFL Week 13 trolls",
+       "source": "ESPN",
+       "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls"
+      }
+     ]
+    },
+    {
+     "term": "flights",
+     "traffic": "100+",
+     "published": "2026-12-08T01:40:00+00:00",
+     "news": [
+      {
+       "title": "Prosecutors urge jail time for ex-Porter flight attendant who posed as pilot to fly around world for free",
+       "source": "CBC",
+       "url": "https://www.cbc.ca/news/world/pokornik-sentencing-documents-9.7448721"
+      },
+      {
+       "title": "Ex-Flight Attendant Who Lived Out of Airports and Used Fake Pilot ID to Take 245 Free Flights Faces Sentencing",
+       "source": "People.com",
+       "url": "https://people.com/ex-flight-attendant-says-he-s-deeply-ashamed-of-using-fake-pilot-id-to-gain-245-free-flights-12352809"
+      },
+      {
+       "title": "Prosecutors Seek 10 Months in Prison for Former Porter Attendant",
+       "source": "cwibc.co.id",
+       "url": "https://cwibc.co.id/en/porter-attendant-free-flight-fraud"
       }
      ]
     },
@@ -335,63 +478,41 @@
      "published": "2026-12-08T01:30:00+00:00",
      "news": [
       {
-       "title": "Nets vs. Bulls Prediction, Odds and Best NBA Prop Bets for Monday, Dec. 7",
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/betting/nets-vs-bulls-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026"
+       "title": "Nets 118-91 Bulls (8 Dec, 2026) Game Recap",
+       "source": "ESPN",
+       "url": "https://www.espn.co.uk/nba/recap/_/gameId/401937105"
+      },
+      {
+       "title": "Licensable picture: NBA: Brooklyn Nets at Chicago Bulls",
+       "source": "Reuters Connect",
+       "url": "https://www.reutersconnect.com/item/nba-brooklyn-nets-at-chicago-bulls/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NDA0NzE"
       },
       {
        "title": "Kalshi Promo Code: Claim a $15 Bonus on Brooklyn Nets at Chicago Bulls",
        "source": "Oddschecker",
        "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261207-kalshi-promo-code-claim-a-$15-bonus-on-brooklyn-nets-at-chicago-bulls"
-      },
-      {
-       "title": "Nets Bulls Basketball",
-       "source": "Corsicana Daily Sun",
-       "url": "https://www.corsicanadailysun.com/sports/national_sports/nets-bulls-basketball/image_bba2c807-37e1-5713-87ef-688fbd8e554a.html"
-      }
-     ]
-    },
-    {
-     "term": "raptors vs hornets",
-     "traffic": "200+",
-     "published": "2026-12-08T01:10:00+00:00",
-     "news": [
-      {
-       "title": "Scottie Barnes Scores 54 Points to Tie Raptors Record, Stats & Highlights from Historic Game",
-       "source": "Bleacher Report",
-       "url": "https://bleacherreport.com/articles/25542859-scottie-barnes-scores-54-points-tie-raptors-record-stats-highlights-historic-game"
-      },
-      {
-       "title": "Scottie Barnes gets the 3 to fall",
-       "source": "NBA.com",
-       "url": "https://www.nba.com/watch/video/scottie-barnes-gets-the-3-to-fall"
-      },
-      {
-       "title": "Raptors’ Barnes rises up for powerful two-handed slam against Hornets",
-       "source": "Sportsnet.ca",
-       "url": "https://www.sportsnet.ca/nba/video/raptors-barnes-rises-up-for-powerful-two-handed-slam-against-hornets/"
       }
      ]
     },
     {
      "term": "seahawks vs cowboys",
-     "traffic": "1000+",
+     "traffic": "2000+",
      "published": "2026-12-08T00:40:00+00:00",
      "news": [
       {
-       "title": "Dallas Cowboys at Seattle Seahawks predictions, odds and 13-2 Bet Builder tip",
-       "source": "Racing Post",
-       "url": "https://www.racingpost.com/sport/nfl-tips/dallas-cowboys-at-seattle-seahawks-betting-tips-bet-builder-predictions-aHWkO8l7GUxT/"
+       "title": "Updates: Cowboys elevate WR, RB vs. Seahawks",
+       "source": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+       "url": "https://www.dallascowboys.com/news/updates-december-2026"
       },
       {
-       "title": "Kalshi Promo Code ACTION55: Last Chance to Net $80 Bonus for Cowboys vs. Seahawks",
-       "source": "Action Network",
-       "url": "https://www.actionnetwork.com/news/kalshi-promo-code-action55-last-chance-to-net-80-bonus-for-cowboys-vs-seahawks"
+       "title": "Cowboys-Seahawks betting preview: Analysis and the best props to play",
+       "source": "ESPN",
+       "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props"
       },
       {
-       "title": "Fanatics Sportsbook promo code CBSFAN26: Get up to $1,000 FanCash for Cowboys vs. Seahawks, MNF picks",
-       "source": "CBS Sports",
-       "url": "https://www.cbssports.com/betting/news/fanatics-sportsbook-promo-code-cbsfan26-get-up-to-1000-fancash-cowboys-vs-seahawks-mnf-picks/"
+       "title": "Is there Monday Night Football tonight? What to know about NFL schedule",
+       "source": "Democrat and Chronicle",
+       "url": "https://www.democratandchronicle.com/story/sports/football/nfl/2026/12/07/nfl-games-today-monday-night-football-december-7-2026-schedule/93125932007/"
       }
      ]
     },
@@ -401,129 +522,19 @@
      "published": "2026-12-08T00:40:00+00:00",
      "news": [
       {
-       "title": "Steph Curry returning Monday against Pelicans",
-       "source": "Golden State Of Mind",
-       "url": "https://www.goldenstateofmind.com/warriors-news/113910/steph-curry-returning-monday-against-pelicans"
+       "title": "Stephen Curry returns to play for Warriors after 9-game absence",
+       "source": "NBA.com",
+       "url": "https://www.nba.com/news/stephen-curry-available-to-play-for-warriors-after-9-game-absence"
       },
       {
-       "title": "Warriors News: Draymond Green Reveals Team’s Plan for Stephen Curry’s Playing Time on His Injury Return",
-       "source": "BasketballNews.com",
-       "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-news-draymond-green-reveals-teams-plan-for-stephen-currys-playing-time-on-his-injury-return/"
+       "title": "Game 22 wrap: Steph returns and drops 47 to power last minute Warriors win vs New Orleans",
+       "source": "Dub Nation HQ",
+       "url": "https://dubnationhq.com/p/game-22-wrap-no-spoiler-title-79c"
       },
       {
-       "title": "NBA Prop Ladders, Escalators for Steph Curry (+390), Mikel Brown (+235) on Monday, Dec. 7",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/fantasy/articles/nba-prop-ladders-escalators-steph-183012355.html"
-      }
-     ]
-    },
-    {
-     "term": "miami heat",
-     "traffic": "200+",
-     "published": "2026-12-08T00:20:00+00:00",
-     "news": [
-      {
-       "title": "Injury Notes: Giannis, Curry, Grizzlies, Barrett, Giddey",
-       "source": "Hoops Rumors",
-       "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html"
-      },
-      {
-       "title": "Ty Jerome (hamstring) questionable Tuesday vs. SAS",
-       "source": "NBC Sports",
-       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/ty-jerome-hamstring-questionable-tuesday-vs-sas"
-      },
-      {
-       "title": "Miami Heat vs. Indiana Pacers Odds, Betting Lines, Expert picks, Game Projections, DFS Projections and Player Prop Projections - Monday 12/07 7:00 PM ET",
-       "source": "SportsLine",
-       "url": "https://www.sportsline.com/nba/game-forecast/NBA_20261207_MIA@IND/"
-      }
-     ]
-    },
-    {
-     "term": "avengers doomsday",
-     "traffic": "2000+",
-     "published": "2026-12-08T00:00:00+00:00",
-     "news": [
-      {
-       "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
-       "source": "BBC",
-       "url": "https://www.bbc.com/news/articles/cqy4j193jz18o"
-      },
-      {
-       "title": "CAST AND FILMMAKERS OF MARVEL STUDIOS’ “AVENGERS: DOOMSDAY” ASSEMBLE IN LONDON FOR EPIC UK FAN EVENT",
-       "source": "Disney UK",
-       "url": "https://press.disney.co.uk/news/cast-and-filmmakers-of-marvel-studios-avengers-doomsday-assemble-in-london-for-epic-uk-fan-event"
-      },
-      {
-       "title": "‘Avengers: Doomsday’ London premiere: See pics of Florence Pugh, Robert Downey Jr. and more on the red carpet",
-       "source": "Page Six",
-       "url": "https://pagesix.com/2026/12/07/photos/avengers-doomsday-london-premiere-see-red-carpet-pics-of-florence-pugh-robert-downey-jr-and-more/"
-      }
-     ]
-    },
-    {
-     "term": "james marsden",
-     "traffic": "100+",
-     "published": "2026-12-08T00:00:00+00:00",
-     "news": [
-      {
-       "title": "Avengers: Doomsday Fixes Fox Era’s Big Mistake As 1 Major X-Men Powers Up In New Footage",
-       "source": "ScreenRant",
-       "url": "https://screenrant.com/avengers-doomsday-cyclops-power-trailer/"
-      },
-      {
-       "title": "How James Marsden Feels About The OG X-Men Movies (Now That He’s Comics Accurate In Doomsday)",
-       "source": "Cinemablend",
-       "url": "https://www.cinemablend.com/movies/james-marsden-feelings-og-x-men-movies-after-comics-accurate-cyclops-doomsday"
-      },
-      {
-       "title": "James Marsden on stepping into to the MCU and reprising his role as Cyclops in #AvengersDoomsday: “I’ve loved this character for so many years.”",
-       "source": "Facebook",
-       "url": "https://www.facebook.com/deadline/videos/james-marsden-on-stepping-into-to-the-mcu-and-reprising-his-role-as-cyclops-in-a/2533191277167575/"
-      }
-     ]
-    },
-    {
-     "term": "when does doomsday come out",
-     "traffic": "100+",
-     "published": "2026-12-07T23:50:00+00:00",
-     "news": [
-      {
-       "title": "The Real ‘Avengers: Doomsday’ Watch Guide",
-       "source": "The Ringer",
-       "url": "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel"
-      },
-      {
-       "title": "Your 'Avengers: Doomsday' Prep is Whatever You Want It to Be",
-       "source": "Gizmodo",
-       "url": "https://gizmodo.com/just-do-your-own-avengers-doomsday-prep-2000849362"
-      },
-      {
-       "title": "There Are Really Only Two Things You Need to See to Understand Avengers: Doomsday, the Russo Brothers Insist",
-       "source": "IGN",
-       "url": "https://www.ign.com/articles/there-are-really-only-two-things-you-need-to-see-to-understand-avengers-doomsday-the-russo-brothers-insist"
-      }
-     ]
-    },
-    {
-     "term": "paul rudd",
-     "traffic": "100+",
-     "published": "2026-12-07T23:50:00+00:00",
-     "news": [
-      {
-       "title": "'Avengers: Doomsday' UK Fan Event in London",
-       "source": "Reuters Connect",
-       "url": "https://www.reutersconnect.com/item/avengers-doomsday-uk-fan-event-in-london/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwQ1JJNFRZ"
-      },
-      {
-       "title": "'Avengers: Doomsday' UK Fan Event in London",
-       "source": "Reuters Connect",
-       "url": "https://www.reutersconnect.com/item/avengers-doomsday-uk-fan-event-in-london/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwQ1JJNFdM"
-      },
-      {
-       "title": "'Avengers: Doomsday' UK Fan Event in London",
-       "source": "Reuters Connect",
-       "url": "https://www.reutersconnect.com/item/avengers-doomsday-uk-fan-event-in-london/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwQ1JJNEIy"
+       "title": "Pelicans Waste Jalen Green's Promising Debut in Another Late Collapse",
+       "source": "Sports Illustrated",
+       "url": "https://www.si.com/nba/pelicans/onsi/pelicans-waste-jalen-green-s-promising-debut-in-another-late-collapse"
       }
      ]
     }
@@ -534,217 +545,222 @@
    "attempt": 1,
    "items": [
     {
-     "term": "dak prescott",
-     "traffic": "5000+",
-     "published": "2026-12-08T03:30:00+00:00",
-     "news": [
-      {
-       "title": "‘If They Were Winning, He Would Be in the MVP Conversation’ — Troy Aikman ‘Disappointed’ Cowboys Aren’t Capitalizing on Dak Prescott’s ‘Best Football’",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nfl/articles/were-winning-mvp-conversation-troy-015950025.html"
-      },
-      {
-       "title": "As Cowboys squander another elite season from Dak Prescott, he's still their only postseason hope",
-       "source": "Dallas News",
-       "url": "https://www.dallasnews.com/sports/cowboys/article/dak-prescott-dallas-cowboys-seattle-seahawks-nfl-22564706.php"
-      },
-      {
-       "title": "Is Dak Prescott's Career Being Wasted in Dallas?",
-       "source": "CBS Sports",
-       "url": "https://www.cbssports.com/watch/nfl/video/is-dak-prescotts-career-being-wasted-in-dallas"
-      }
-     ]
-    },
-    {
-     "term": "sonni pacheco",
+     "term": "jimmy kimmel",
      "traffic": "1000+",
-     "published": "2026-12-08T03:30:00+00:00",
+     "published": "2026-12-08T05:30:00+00:00",
      "news": [
       {
-       "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
-       "source": "IMDb",
-       "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1"
+       "title": "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
+       "source": "Variety",
+       "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/"
       },
       {
-       "title": "Every Time ‘Selling Sunset’ Mentioned Jeremy Renner After His Ex-Wife Sonni Pacheco Joined the Show",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/celebrity/articles/every-time-selling-sunset-mentioned-230044101.html"
-      },
-      {
-       "title": "Selling Sunset star Sonni Pacheco shares rare update on relationship with ex-husband Jeremy Renner",
+       "title": "Emily Blunt and Matt Damon break down in laughter after agreeing Jimmy Kimmel has ‘terrible herpes’",
        "source": "Entertainment Weekly",
-       "url": "https://ew.com/sonni-pacheco-update-relationship-ex-husband-jeremy-renner-selling-sunset-12352155"
-      }
-     ]
-    },
-    {
-     "term": "devon witherspoon",
-     "traffic": "1000+",
-     "published": "2026-12-08T03:20:00+00:00",
-     "news": [
-      {
-       "title": "Devon Witherspoon vs. CeeDee Lamb could be must-watch matchup",
-       "source": "Tri-City Herald",
-       "url": "https://www.tri-cityherald.com/sports/article318378112.html"
+       "url": "https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568"
       },
       {
-       "title": "CeeDee Lamb's 1,242 Yards Run Into Devon Witherspoon's 7.7 Yards per Catch Allowed Monday Night",
+       "title": "Emily Blunt Crowns Christopher Nolan as Certified Gossip King",
        "source": "AOL.com",
-       "url": "https://www.aol.com/articles/ceedee-lambs-1-242-yards-152000000.html"
-      },
-      {
-       "title": "Lamb Faces Witherspoon in Seahawks Cowboys Matchup",
-       "source": "cwibc.co.id",
-       "url": "https://cwibc.co.id/en/lamb-faces-witherspoon-seahawks"
+       "url": "https://www.aol.com/articles/emily-blunt-crowns-christopher-nolan-163219000.html"
       }
      ]
     },
     {
-     "term": "jumanji open world",
-     "traffic": "1000+",
-     "published": "2026-12-08T03:20:00+00:00",
-     "news": [
-      {
-       "title": "Box Office: 'Jumanji: Open World' Eyes $45M+ As 'Doomsday' Heads to $300M+",
-       "source": "Deadline",
-       "url": "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/"
-      },
-      {
-       "title": "‘Jumanji: Open World’ Tracking for $45M+ Launch as Jake Kasdan Addresses Dunesday: “We Feel Great”",
-       "source": "The Hollywood Reporter",
-       "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-tracking-box-office-jake-kasdan-dunesday-1236768603/"
-      },
-      {
-       "title": "Dwayne “The Rock” Johnson reveals he's a \"mama's boy\" and shares the fun of embracing his feminine side in \"Jumanji: Open World.\" The Hollywood superstar also shares why he feels lucky to be part of t",
-       "source": "Facebook",
-       "url": "https://www.facebook.com/abscbnNEWS/videos/dwayne-the-rock-johnson-reveals-hes-a-mamas-boy-and-shares-the-fun-of-embracing/1135209332450220/"
-      }
-     ]
-    },
-    {
-     "term": "impuesto",
-     "traffic": "500+",
-     "published": "2026-12-08T03:20:00+00:00",
-     "news": [
-      {
-       "title": "Brasil revela plan de recortes de gastos por 13.800 millones de dólares",
-       "source": "El Nuevo Herald",
-       "url": "https://www.elnuevoherald.com/noticias/estados-unidos/article318440762.html"
-      },
-      {
-       "title": "La bolsa de São Paulo cae el 0,83 %, tras el anuncio de Lula de subir impuestos a la banca",
-       "source": "Infobae",
-       "url": "https://www.infobae.com/america/agencias/2026/12/07/la-bolsa-de-sao-paulo-cae-el-083-tras-el-anuncio-de-lula-de-subir-impuestos-a-la-banca/"
-      },
-      {
-       "title": "Lula propone un impuesto a las grandes tecnológicas y busca calmar al mercado",
-       "source": "Perfil",
-       "url": "https://www.perfil.com/internacional/lula-propone-un-impuesto-a-las-grandes-tecnologicas-y-busca-calmar-al-mercado-aUJeH9A4vkeD"
-      }
-     ]
-    },
-    {
-     "term": "new orleans pelicans vs golden state warriors match player stats",
-     "traffic": "500+",
-     "published": "2026-12-08T03:20:00+00:00",
-     "news": [
-      {
-       "title": "Golden State Warriors at New Orleans Pelicans - NBA Game Summary - Dec 07, 2026",
-       "source": "USA Today",
-       "url": "https://www.usatoday.com/sports/nba/event/2026/3038761/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=3"
-      },
-      {
-       "title": "Nets vs. Bulls (Dec 7, 2026) Box Score",
-       "source": "ESPN",
-       "url": "https://www.espn.com/nba/boxscore/_/gameId/401937105"
-      },
-      {
-       "title": "Nets vs. Bulls (Dec 7, 2026) Live Score",
-       "source": "ESPN",
-       "url": "https://www.espn.com/nba/game/_/gameId/401937105"
-      }
-     ]
-    },
-    {
-     "term": "ice",
-     "traffic": "500+",
-     "published": "2026-12-08T03:20:00+00:00",
-     "news": [
-      {
-       "title": "San Antonio ICE shooting: Man in serious condition after being shot by ICE officer during pursuit, police say",
-       "source": "ABC News - Breaking News, Latest News and Videos",
-       "url": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554"
-      },
-      {
-       "title": "San Antonio man shot by ICE is intubated and sedated but expected to recover, his attorney says",
-       "source": "NBC News",
-       "url": "https://www.nbcnews.com/news/us-news/san-antonio-man-shot-ice-intubated-sedated-expected-recover-attorney-s-rcna612031"
-      },
-      {
-       "title": "ICE Agent Shoots a Man in San Antonio, the Police Say",
-       "source": "The New York Times",
-       "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html"
-      }
-     ]
-    },
-    {
-     "term": "karen gillan",
-     "traffic": "500+",
-     "published": "2026-12-08T03:20:00+00:00",
-     "news": [
-      {
-       "title": "Karen Gillan's Hollywood Success, Secret Romance and Motherhood",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/videos/karen-gillans-hollywood-success-secret-111400237.html"
-      },
-      {
-       "title": "Jumanji’s Final Press Tour Is Kicking Off, And Karen Gillan’s Cute First Post Has Me In My Feels",
-       "source": "Yahoo",
-       "url": "https://www.yahoo.com/entertainment/movies/articles/jumanji-final-press-tour-kicking-185227492.html"
-      },
-      {
-       "title": "For Karen Gillan’s Latest Jumanji Look, She Ditched The Shorts For Sheer Pants",
-       "source": "Cinemablend",
-       "url": "https://www.cinemablend.com/movies/karen-gillans-jumanji-look-ditched-shorts-sheer-pants"
-      }
-     ]
-    },
-    {
-     "term": "brandin podziemski",
-     "traffic": "500+",
-     "published": "2026-12-08T03:20:00+00:00",
-     "news": [
-      {
-       "title": "GSW starts Curry, Podz, Lendeborg, Santos, Green",
-       "source": "NBC Sports",
-       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/gsw-starts-curry-podz-lendeborg-santos-green"
-      },
-      {
-       "title": "Warriors' Gui Santos: Entering starting lineup Monday",
-       "source": "CBS Sports",
-       "url": "https://www.cbssports.com/fantasy/basketball/news/warriors-gui-santos-entering-starting-lineup-monday/"
-      }
-     ]
-    },
-    {
-     "term": "trey murphy iii",
+     "term": "shameless",
      "traffic": "200+",
-     "published": "2026-12-08T03:20:00+00:00",
+     "published": "2026-12-08T05:20:00+00:00",
      "news": [
       {
-       "title": "Is It Time for Detroit Pistons To Make a Blockbuster Trade?",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nba/articles/time-detroit-pistons-blockbuster-trade-164939551.html"
+       "title": "Shameless and The Fosters Star Elliot Fletcher Engaged: ‘Forever Isn’t Long Enough’",
+       "source": "People.com",
+       "url": "https://people.com/shameless-and-the-fosters-star-elliot-fletcher-engaged-forever-isn-t-long-enough-12354394"
       },
       {
-       "title": "Isaiah Joe is making it hard to envision Pistons' interest in Tyler Herro",
-       "source": "Behind the Buck Pass",
-       "url": "https://behindthebuckpass.com/isaiah-joe-making-hard-envision-pistons-interest-tyler-herro"
+       "title": "Druski Answers Church Comedy Critics by Showing Footage of Real Pastors",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/tv/articles/druski-answers-church-comedy-critics-221522946.html"
       },
       {
-       "title": "Could Tyler Herro Be the Missing Piece for the Dallas Mavericks?",
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/nba/mavericks/onsi/tyler-herro-missing-piece-dallas-mavericks-"
+       "title": "Druski Reveals Real Pastors Who Inspired 'Collect & Praise'",
+       "source": "Deadline",
+       "url": "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/"
+      }
+     ]
+    },
+    {
+     "term": "anime pixel legends codes",
+     "traffic": "200+",
+     "published": "2026-12-08T05:10:00+00:00",
+     "news": [
+      {
+       "title": "Anime Pixel Legends Codes (December 2026)",
+       "source": "IGN",
+       "url": "https://www.ign.com/wikis/anime-pixel-legends-roblox/Anime_Pixel_Legends_Codes"
+      },
+      {
+       "title": "Anime Pixel Legends Codes (December 2026)",
+       "source": "Beebom",
+       "url": "https://beebom.com/anime-pixel-legends-codes/"
+      },
+      {
+       "title": "Anime Pixel Legends codes for December 2026",
+       "source": "Eurogamer.net",
+       "url": "https://www.eurogamer.net/anime-pixel-legends-codes"
+      }
+     ]
+    },
+    {
+     "term": "jon stewart",
+     "traffic": "200+",
+     "published": "2026-12-08T05:10:00+00:00",
+     "news": [
+      {
+       "title": "Jon Stewart on the AI arms race: ‘Political and societal malpractice’",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/culture/2026/dec/01/jon-stewart-ai-arms-race"
+      },
+      {
+       "title": "Jon Stewart Slams Jensen Huang’s Return to Nvidia: ‘Has the Fate of So Many Ever Rested on the Dicks of So Few?’",
+       "source": "Variety",
+       "url": "https://variety.com/2026/tv/news/jon-stewart-jensen-huangs-nvidia-reinstatement-1236961641/"
+      },
+      {
+       "title": "Jon Stewart Revels in MAGA ‘Shark Tank’ Star’s On-Air Humiliation",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/news/videos/jon-stewart-revels-maga-shark-161403845.html"
+      }
+     ]
+    },
+    {
+     "term": "turkish airlines",
+     "traffic": "200+",
+     "published": "2026-12-08T05:10:00+00:00",
+     "news": [
+      {
+       "title": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia",
+       "source": "AP News",
+       "url": "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9"
+      },
+      {
+       "title": "Zagreb airport shuts down after bomb threat on Turkish Airlines flight from Istanbul",
+       "source": "Türkiye Today",
+       "url": "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012"
+      },
+      {
+       "title": "Zagreb Airport reopens after several hours",
+       "source": "EX-YU Aviation News",
+       "url": "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html"
+      }
+     ]
+    },
+    {
+     "term": "wordle hint dec 7",
+     "traffic": "50000+",
+     "published": "2026-12-08T05:00:00+00:00",
+     "news": [
+      {
+       "title": "Today’s Wordle Hints for December 7, 2026",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html"
+      },
+      {
+       "title": "Wordle today: The answer and hints for December 7, 2026",
+       "source": "Mashable",
+       "url": "https://mashable.com/entertainment/wordle-today-answer-december-7-2026"
+      },
+      {
+       "title": "NYT Wordle Today #1997: Hint and Answer for Monday, December 7",
+       "source": "Parade Magazine",
+       "url": "https://parade.com/living/wordle-today-hint-answer-1997-monday-december-7-2026"
+      }
+     ]
+    },
+    {
+     "term": "dylan sprouse",
+     "traffic": "200+",
+     "published": "2026-12-08T05:00:00+00:00",
+     "news": [
+      {
+       "title": "Dylan Sprouse breaks down the ‘weirdest fallout’ from incest headlines: ‘I’m not your guy’",
+       "source": "Entertainment Weekly",
+       "url": "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887"
+      },
+      {
+       "title": "Dylan Sprouse Shares ‘Weirdest’ Reply After ‘Children of Incest’ Comments",
+       "source": "People.com",
+       "url": "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138"
+      },
+      {
+       "title": "Dylan Sprouse Reveals the ‘Weirdest Fallout’ After Claiming He and Cole Were ‘Children of Incest’",
+       "source": "Us Weekly",
+       "url": "https://www.usmagazine.com/celebrity-news/news/dylan-sprouse-reveals-weirdest-fallout-of-incest-claims/"
+      }
+     ]
+    },
+    {
+     "term": "anya taylor-joy",
+     "traffic": "500+",
+     "published": "2026-12-08T05:00:00+00:00",
+     "news": [
+      {
+       "title": "Anya Taylor-Joy, 30, Shocks Red Carpet in Fully Sheer Gown",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/anya-taylor-joy-30-shocks-183350769.html"
+      },
+      {
+       "title": "All of Anya Taylor-Joy’s 'Dune: Part 3' Press Tour Looks",
+       "source": "W Magazine",
+       "url": "https://www.wmagazine.com/fashion/anya-taylor-joy-dune-part-3-press-tour-looks-photos"
+      },
+      {
+       "title": "Anya Taylor-Joy’s Givenchy Goddess Look for ‘Dune: Part Three’",
+       "source": "Red Carpet Fashion Awards",
+       "url": "https://www.redcarpet-fashionawards.com/2026/12/07/anya-taylor-joy-goes-from-high-priestess-to-goddess-on-the-dune-press-tour/"
+      }
+     ]
+    },
+    {
+     "term": "frehiwot gesese",
+     "traffic": "2000+",
+     "published": "2026-12-08T04:50:00+00:00",
+     "news": [
+      {
+       "title": "Ethiopian steeplechase star Frehiwot Gesese dies aged 20",
+       "source": "Olympics",
+       "url": "https://www.olympics.com/en/news/ethiopian-steeplechase-star-frehiwot-gesese-dies-aged-20"
+      },
+      {
+       "title": "Ethiopian Athletics’ ‘great hope’ Frehiwot Gesese found dead at 20, police investigating",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/athletic/7844751/2026/12/07/frehiwot-gesese-ethiopia-athletics-death-police-investigation/"
+      },
+      {
+       "title": "Track Star Frehiwot Gesese Found Dead at 20, Police Name Her Husband as a Suspect",
+       "source": "People.com",
+       "url": "https://people.com/track-star-frehiwot-gesese-found-dead-at-20-police-name-her-husband-as-a-suspect-12354206"
+      }
+     ]
+    },
+    {
+     "term": "new moon december 2026",
+     "traffic": "200+",
+     "published": "2026-12-08T04:50:00+00:00",
+     "news": [
+      {
+       "title": "Your daily horoscope: December 8, 2026",
+       "source": "The Globe and Mail",
+       "url": "https://www.theglobeandmail.com/life/horoscopes/article-your-daily-horoscope-december-8-2026/"
+      },
+      {
+       "title": "Leo Horoscope for December 8, 2026",
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/lifestyle/horoscope/articles/leo-horoscope-december-8-2026-000000949.html"
+      },
+      {
+       "title": "Today’s Horoscope — December 8, Tuesday",
+       "source": "Chosunbiz",
+       "url": "https://biz.chosun.com/en/en-culture/2026/12/08/SUY34PBWW5EQLLWNCAGMXQXI74/"
       }
      ]
     }
@@ -759,6 +775,132 @@
     "source": "Salzburger Nachrichten",
     "published": "2026-12-11T22:59:00+00:00",
     "summary": "Mit der neuen StartUp.HAK setzt die HAK Hallein ab dem Schuljahr 2027/28 einen besonderen Schwerpunkt auf Unternehmergeist, Kreativität und Innovation."
+   },
+   {
+    "title": "Bürgermeisterpartei tritt mit 56-köpfigem Team an",
+    "link": "https://kurier.at/chronik/niederoesterreich/buergermeisterpartei-tritt-mit-56-koepfigem-team-an/403211395",
+    "source": "Kurier",
+    "published": "2026-12-08T05:01:00+00:00",
+    "summary": "Gemeinderatswahl Waidhofen/Ybbs: Bürgermeisterpartei WVP setzt auf Bestandsteam und Newcomer."
+   },
+   {
+    "title": "AK: Warnung vor zwei neuen Abzockmaschen",
+    "link": "https://wien.orf.at/stories/3382813/",
+    "source": "ORF Wien",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Die Arbeiterkammer warnt vor zwei neuen Abzockmaschen: Am Telefon setzen Betrüger Menschen mit angeblichen Gewinnspiel-Abos unter Druck. Im Internet wiederum verlangt ein Anbieter knapp 90 Euro für den Kirchenaustritt, der in Österreich kostenlos ist."
+   },
+   {
+    "title": "Sanieren statt abreißen: Wie in Seeham aus einem verfallenen Bauernhof ein Gemeindeamt wurde",
+    "link": "https://www.sn.at/salzburg/chronik/sanieren-statt-abreissen-wie-in-seeham-aus-einem-verfallenen-bauernhof-ein-gemeindeamt-wurde-art-687037",
+    "source": "Salzburger Nachrichten",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Im Dach klaffte ein Loch, drinnen herrschte Chaos. Trotzdem machte die Gemeinde Seeham aus einer Ruine ein neues Gemeindeamt."
+   },
+   {
+    "title": "Handball-EM: Wie Österreich den Aufstieg in die Hauptrunde schafft",
+    "link": "https://kurier.at/sport/handball-em-oesterreich-tschechien-hauptrunde-aufstieg-szenario/403211381",
+    "source": "Kurier",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Österreich kann bei der Handball-EM nach dem Sensationssieg gegen die Niederlande noch den Einzug in die Hauptrunde schaffen. Die vier Szenarien für das Spiel gegen Tschechien."
+   },
+   {
+    "title": "„Schockiert“: Wie Klienten des Pflegevereins SMIR auf den Förderstopp reagieren",
+    "link": "https://kurier.at/chronik/wien/smir-liesing-rodaun-hietzing-pflege-hauskrankenpflege-fsw-stadt-wien/403211382",
+    "source": "Kurier",
+    "published": "2026-12-08T04:45:00+00:00",
+    "summary": "Fünf Wochen vor Weihnachten kündigte der Fonds Soziales Wien der Pflegeinitiative SMIR für Hauskrankenpflege die Förderung. Der Verein hofft auf eine Übergangslösung."
+   },
+   {
+    "title": "Nvidia-Chefjurist widerspricht CEO Huang in Spionageaffäre",
+    "link": "https://www.sn.at/wirtschaft/welt/nvidia-chefjurist-widerspricht-ceo-huang-in-spionageaffaere-art-688167",
+    "source": "Salzburger Nachrichten",
+    "published": "2026-12-08T04:39:00+00:00",
+    "summary": "Nvidia-Chef Jensen Huang gerät durch die Veröffentlichung von Aussagen des Konzern-Chefjuristen im US-Kongress stärker unter Druck. Laut der Mitschrift von Tim Teters Befragung im Parlament widersprach der Chefjustiziar in einigen wichtigen Punkten Huangs Darstellung. Zudem sagte Teter, Huang habe b"
+   },
+   {
+    "title": "Was haben Sie an der Front erlebt, Herr Wehrschütz?",
+    "link": "https://www.profil.at/podcasts/politik-podcast-was-haben-sie-an-der-front-erlebt-herr-wehrschuetz/403210686",
+    "source": "profil",
+    "published": "2026-12-08T04:31:00+00:00",
+    "summary": "Serbien, Mazedonien, Ukraine: Christian Wehrschütz entrann als ORF-Journalist mehrmals nur knapp dem Tod. Unumstritten ist er nicht: Immer wieder wird ihm eine Nähe zu Russland vorgeworfen. Was er dazu sagt und über die Gerüchte seiner Hofburg-Kandidatur, bespricht er mit profil-Chefredakteurin Anna"
+   },
+   {
+    "title": "Streitpunkt Kapitalmarkt: ÖVP legt sich mit ÖGB an",
+    "link": "https://kurier.at/politik/inland/markus-gstoettner-kapitalmarkt-aktien-oegb-christine-schuberth-oevp-streit/403210610",
+    "source": "Kurier",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Die Regierung will den Kapitalmarkt in Österreich beleben und stärken. Der ÖGB sieht die Börse eher skeptisch. Das hat jetzt bei der ÖVP zu heftiger Kritik geführt."
+   },
+   {
+    "title": "Russland: Notizen zu Anastasia Potapova und Plänen, Kreml-Vermögen zu beschlagnahmen",
+    "link": "https://www.falter.at/lingens/20261208/was-rechtfertigt-anastasia-potapovas-einbuergerung",
+    "source": "Falter",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Warum die Einbürgerung der Putin-freundlichen Tennisspielerin in Österreich empört. Und warum alles für die Idee spricht, russisches Vermögen in der EU zu beschlagnahmen. Zwei rationale Analysen. Lesen Sie den kompletten Artikel auf FALTER.at"
+   },
+   {
+    "title": "Gastronomie: Was ist eigentlich ein Beisl, Berndt Anwander?",
+    "link": "https://www.falter.at/morgen/20261208/was-ist-eigentlich-ein-beisl-berndt-anwander",
+    "source": "Falter",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Das neue Buch aus dem Falter-Verlag zeigt Ihnen die schönsten Gaststätten der Stadt >> Analyse des neuen… Lesen Sie den kompletten Artikel auf FALTER.at"
+   },
+   {
+    "title": "In Leonding entstehen Feuerwehrautos für die ganze Welt",
+    "link": "https://kurier.at/wirtschaft/rosenbauer-leonding-werk-feuerwehr-fahrzeug-rt-produktion/403211282",
+    "source": "Kurier",
+    "published": "2026-12-08T04:05:55+00:00",
+    "summary": "Der KURIER besuchte das Werk 1 von Rosenbauer. Der Feuerwehrausrüster konstruiert hier auch seine neueste Fahrzeuggeneration."
+   },
+   {
+    "title": "Nach tödlichem Amoklauf Mordprozess in Linz",
+    "link": "https://www.sn.at/panorama/oesterreich/nach-toedlichem-amoklauf-mordprozess-in-linz-art-688166",
+    "source": "Salzburger Nachrichten",
+    "published": "2026-12-08T04:03:00+00:00",
+    "summary": "Ein 35-Jähriger muss sich ab 15. Dezember wegen Mordes, versuchten Mordes und schwerer Nötigung in Linz vor Gericht verantworten, weil er im März in der Linzer Innenstadt auf zwei Unbekannte eingestochen haben soll. Der Mann, der an einer kombinierten Persönlichkeitsstörung leidet und drogenabhängig"
+   },
+   {
+    "title": "Moststraßenchef wechselt zu NÖ Beratungsfirma für Kommunen",
+    "link": "https://kurier.at/chronik/niederoesterreich/moststrassenchef-wechselt-zu-noe-beratungsfirma-fuer-kommunen/403211396",
+    "source": "Kurier",
+    "published": "2026-12-08T04:01:00+00:00",
+    "summary": "Offensive für mehr Effizienz durch Gemeindekooperationen."
+   },
+   {
+    "title": "Wellness für Mama, Werkzeug für Papa: Was KI-Assistenten zu Weihnachten schenken würden",
+    "link": "https://www.ots.at/presseaussendung/OTS_20261208_OTS0002/wellness-fuer-mama-werkzeug-fuer-papa-was-ki-assistenten-zu-weihnachten-schenken-wuerden",
+    "source": "APA-OTS Parlamentskorrespondenz",
+    "published": "2026-12-08T04:00:02+00:00",
+    "summary": "ChatGPT und Co. verschenken am liebsten Erlebnisse, Gutscheine landen weit hinten."
+   },
+   {
+    "title": "Recycling-Wirtschaft steckt in einem Teufelskreis – dabei gäbe es genug Plastikmüll",
+    "link": "https://www.derstandard.at/story/3000000351793/recycling-wirtschaft-steckt-in-einem-teufelskreis-dabei-gaebe-es-genug-plastikmuell?ref=rss",
+    "source": "Der Standard",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "Europa sammelt und sortiert immer mehr Kunststoffabfälle, gleichzeitig schwinden die Kapazitäten für die Weiterverarbeitung. Neu produziertes Plastik ist einfach billiger"
+   },
+   {
+    "title": "„Hätte ich weitergemacht, würde ich jetzt im Rollstuhl sitzen“: Warum Lachgas bei Jugendlichen immer beliebter wird",
+    "link": "https://www.sn.at/panorama/oesterreich/haette-ich-weitergemacht-wuerde-ich-jetzt-im-rollstuhl-sitzen-warum-lachgas-bei-jugendlichen-immer-beliebter-wird-art-688151",
+    "source": "Salzburger Nachrichten",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "Über Monate konsumierte eine 19-Jährige regelmäßig Lachgas – und landet fast im Rollstuhl. Auch ein Salzburger Arzt warnt vor bleibenden Schäden der Trenddroge."
+   },
+   {
+    "title": "Cameron Diaz und ihre Ferien von der Liebe",
+    "link": "https://kurier.at/kolumnen/cameron-diaz-liebe-braucht-keine-ferien-alexanders-showtime/403211387",
+    "source": "Kurier",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "Heute vor 20 Jahren traf ich Cameron Diaz. Warum sie im Interview schmutzig lachte."
+   },
+   {
+    "title": "Autozulieferer: Schlechte Stimmung, aber Hoffnung auf mehr Profitabilität",
+    "link": "https://kurier.at/motor/news/autozulieferer-schlechte-stimmung-aber-hoffnung-auf-mehr-profitabilitaet/403211216",
+    "source": "Kurier",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "Neun von zehn Automobilzulieferern bewerten die aktuelle Stimmung in der Branche als schlecht. Doch 31 Prozent erwarten eine Verbesserung ihrer Profitabilität. Wie passt das zusammen?"
    },
    {
     "title": "Ulrich Siegmund: Der Chefverkäufer vom rechten Rand",
@@ -782,27 +924,6 @@
     "summary": "Zehn Jahre nach dem Mottenbefall ist die Paramentenkammer des Doms umfassend saniert und mit Salzburger Tischlerhandwerk ausgestattet."
    },
    {
-    "title": "US-Minister droht in Budgetstreit mit Ukraine-Hilfsstopp",
-    "link": "https://www.sn.at/politik/weltpolitik/us-minister-droht-in-budgetstreit-mit-ukraine-hilfsstopp-art-688164",
-    "source": "Salzburger Nachrichten",
-    "published": "2026-12-08T02:11:00+00:00",
-    "summary": "US-Verteidigungsminister Peter Hegseth hat einem Zeitungsbericht zufolge für den Fall einer ausbleibenden Einigung des US-Kongresses im Haushaltsstreit einen Stopp sämtlicher Hilfen für die Ukraine vorbereitet. Zudem sollen dann Tausende Soldaten aus Europa abgezogen werden, berichtete das \"Wall Str"
-   },
-   {
-    "title": "Nächtliche Bund-Länder-Einigung auf Reformpartnerschaft",
-    "link": "https://www.sn.at/politik/innenpolitik/naechtliche-bund-laender-einigung-auf-reformpartnerschaft-art-688041",
-    "source": "Salzburger Nachrichten",
-    "published": "2026-12-08T02:07:00+00:00",
-    "summary": "Bund, Länder und Gemeinden haben sich nach langem Ringen auf die Eckpunkte der vor eineinhalb Jahren ins Leben gerufenen \"Reformpartnerschaft\" verständigt. Das gab die Regierungsspitze in der Nacht auf Dienstag nach stundenlangen Verhandlungen im Kanzleramt in Wien bekannt. Bis zuletzt wurde noch um"
-   },
-   {
-    "title": "Trump vergab \"Kennedy\"-Kulturpreise erstmals im Weißen Haus",
-    "link": "https://www.sn.at/kultur/allgemein/trump-vergab-kennedy-kulturpreise-erstmals-im-weissen-haus-art-688165",
-    "source": "Salzburger Nachrichten",
-    "published": "2026-12-08T01:03:00+00:00",
-    "summary": "US-Präsident Donald Trump hat die Ehrungen des Kennedy Centers vergeben - allerdings erstmals nicht in dem prestigeträchtigen Kulturzentrum selbst. Bei einer ins Weiße Haus verlagerten Gala wurden am Montag der Schauspieler Andy Garcia, der Sänger Paul Anka, der Dramatiker David Mamet, der Komponist"
-   },
-   {
     "title": "Städtebund begrüßt Ergebnisse der Reformpartnerschaft",
     "link": "https://www.ots.at/presseaussendung/OTS_20261208_OTS0001/staedtebund-begruesst-ergebnisse-der-reformpartnerschaft",
     "source": "APA-OTS Parlamentskorrespondenz",
@@ -815,13 +936,6 @@
     "source": "ORF",
     "published": "2026-12-08T00:13:29+00:00",
     "summary": ""
-   },
-   {
-    "title": "Großbritannien verbietet Social Media für unter 16-Jährige",
-    "link": "https://www.sn.at/panorama/international/grossbritannien-verbietet-social-media-fuer-unter-16-jaehrige-art-688163",
-    "source": "Salzburger Nachrichten",
-    "published": "2026-12-08T00:12:00+00:00",
-    "summary": "Großbritannien verbietet Jugendlichen unter 16 Jahren ab Mai 2027 die Nutzung der meisten Sozialen Medien. Das weitreichende Verbot soll am 26. Mai 2027 in Kraft treten, wie die Regierung in London am späten Montagabend mitteilte. Betroffen seien voraussichtlich Plattformen wie Facebook, Instagram u"
    },
    {
     "title": "Nächtliche Einigung bei Reformpartnerschaft",
@@ -838,13 +952,6 @@
     "summary": "Nach langem Tauziehen präsentierten die Verhandler von Bund und Ländern spätnachts eine Einigung auf Eckpunkte. Bis zuletzt war noch um Details zu Gesundheit, Bildung, Energie und Verwaltung gerungen worden"
    },
    {
-    "title": "Spätnächtliche Einigung bei Reformpartnerschaft",
-    "link": "https://kurier.at/politik/inland/reformpartnerschaft-gesundheit-bildung-reform-bund-laender-regierung/403211399",
-    "source": "Kurier",
-    "published": "2026-12-07T23:55:08+00:00",
-    "summary": "Von Mittag bis Mitternacht rangen Vertreter von Bund und Ländern um die noch strittigen Punkte - von Fachärztezenten bis Ganztagsschulen."
-   },
-   {
     "title": "Erste Bilder von neuem NASA-Weltraumteleskop",
     "link": "https://orf.at/stories/3450404/",
     "source": "ORF",
@@ -857,13 +964,6 @@
     "source": "ORF",
     "published": "2026-12-07T23:09:26+00:00",
     "summary": ""
-   },
-   {
-    "title": "Missverständnis Mariä Empfängnis: Wer hat hier eigentlich wen empfangen?",
-    "link": "https://kurier.at/kultur/mariae-empfaengnis-anna-maria-unbefleckt-feiertag-oesterreich-stephansdom/403209919",
-    "source": "Kurier",
-    "published": "2026-12-07T23:00:00+00:00",
-    "summary": "Eine Spurensuche zu Mariä Empfängnis im Wiener Stephansdom."
    },
    {
     "title": "EILT-AVISO: Statements nach heutigem Reformpartnerschaftsgipfel im Bundeskanzleramt um 00.30 Uhr",
@@ -887,27 +987,6 @@
     "summary": "China exportierte nach Deutschland Maschinen um 10,8 Milliarden Euro; deutsche Lieferungen lagen bei 10,7 Milliarden Euro"
    },
    {
-    "title": "Hackerangriff auf Nestle: Hunderttausende Daten bedroht",
-    "link": "https://kurier.at/wirtschaft/nestle-hackerangriff-emperador-daten-forderung/403211402",
-    "source": "Kurier",
-    "published": "2026-12-07T21:58:41+00:00",
-    "summary": "Nestle untersucht Hinweise auf einen möglichen Cyberangriff. Die Hackergruppe Emperador behauptet, 360.000 Dateien gestohlen zu haben und forder Lösegeld."
-   },
-   {
-    "title": "Trump-Drohung: „Dann werden wir unsere Truppen aus Europa abziehen“",
-    "link": "https://kurier.at/politik/ausland/usa-trump-abzug-truppen-europa-finanzloch-drohung/403211401",
-    "source": "Kurier",
-    "published": "2026-12-07T21:37:16+00:00",
-    "summary": "US-Präsident Trump setzt die Demokraten vor dem drohenden Haushaltsloch unter Druck und warnt bei einem Shutdown vor außenpolitischen Folgen."
-   },
-   {
-    "title": "Spanierin sorgte bei Handball-EM für unglaublichen Rekord",
-    "link": "https://kurier.at/sport/danila-so-delgado-pinto-handball-em-spanien-tore-rekord/403211400",
-    "source": "Kurier",
-    "published": "2026-12-07T21:29:48+00:00",
-    "summary": "Die Spanierin Danila So Delgado sorgte bei der Handball-EM für einen unglaublichen Rekord. Dabei pulverisierte die 25-Jährige gegen die Türkei die bisherige Bestmarke."
-   },
-   {
     "title": "US-Budgetkrach: Trump droht mit Truppenabzug aus Europa",
     "link": "https://orf.at/stories/3450398/",
     "source": "ORF",
@@ -920,13 +999,6 @@
     "source": "ORF",
     "published": "2026-12-07T20:56:38+00:00",
     "summary": "Der bekannte New Yorker US-Demokrat Chuck Schumer will sich nach fast 50 Jahren im US-Parlament 2028 nicht mehr um seinen Senatssitz bewerben. Bei der Nachfolge für den Senatssitz Schumers wurde in US-Medien am Sonntag die dem linken Lager zugerechnete demokratische New Yorker Kongressabgeordnete Al"
-   },
-   {
-    "title": "Nach F-16-Vorfall: Versehentlicher Abschuss von anderem US-Flugzeug",
-    "link": "https://kurier.at/politik/ausland/f-16-kampfflugzeug-iran-abschuss-usa-vorfall/403211398",
-    "source": "Kurier",
-    "published": "2026-12-07T20:20:48+00:00",
-    "summary": "JD Vance erklärte nach dem Absturz eines US-Kampfflugzeuges nahe der Hormus-Straße, dass die F-16 versehentlich von einem anderen US-Flugzeug abgeschossen wurde."
    },
    {
     "title": "Titelverteidiger Gukesh holt bei Schach-WM ersten Sieg",
@@ -955,20 +1027,6 @@
     "source": "Die Presse",
     "published": "2026-12-07T19:00:00+00:00",
     "summary": "In einer globalen Studie wurde der Modekonsum der Generation-Z untersucht: Inwieweit beeinflusst es die Markentreue und die emotionale Markenbindung der Jungen, wenn Unternehmen gesellschaftliche Verantwortung (CSR) übernehmen? Ein Ergebnis sorgte für Überraschung."
-   },
-   {
-    "title": "Eisenkot zimmert seine Regierung – Netanjahu plant schon ihren Sturz",
-    "link": "https://kurier.at/politik/ausland/israel-eisenkot-netanjahu-regierung-wahl/403211241",
-    "source": "Kurier",
-    "published": "2026-12-07T19:00:00+00:00",
-    "summary": "Noch- und Übergangspremier Benjamin Netanjahu kämpft mit allen Mitteln gegen die neue Minderheitsregierung von Gadi Eisenkot."
-   },
-   {
-    "title": "Wer zahlt für die „jugendlichen Gfraster“?",
-    "link": "https://kurier.at/meinung/jugendkriminalitaet-strafmuendigkeit-jugendliche-gfraster/403211302",
-    "source": "Kurier",
-    "published": "2026-12-07T19:00:00+00:00",
-    "summary": "Solange niemand Geld in die Hand nehmen und Verantwortung übernehmen will, werden jugendliche Intensivtäter weiter Schlagzeilen machen."
    },
    {
     "title": "Sachsen-Anhalt: SPD und Grüne unterstützen CDU-Kandidatin",
@@ -1083,13 +1141,6 @@
     "summary": "Bürgermeister Michael Ludwig und Sportstadtrat Peter Hacker freuen sich auf internationales Fußballfest"
    },
    {
-    "title": "Produktrückruf Happy Harvest Express Bulgur & Quinoa",
-    "link": "https://www.ots.at/presseaussendung/OTS_20261207_OTS0084/produktrueckruf-happy-harvest-express-bulgur-quinoa",
-    "source": "APA-OTS Parlamentskorrespondenz",
-    "published": "2026-12-07T14:54:02+00:00",
-    "summary": "Buchholz (OTS) - Aus Gründen des vorbeugenden Verbraucherschutzes ruft BLM Prod.- u. Vertriebsges. mbH & Co. KG, 21244 Buchholz, in Abstimmung mit der zuständigen Behörde den Artikel Happy Harvest Express Bulgur..."
-   },
-   {
     "title": "Der oppositionelle Filmemacher Andrei Swjaginzew attackiert Putin",
     "link": "https://www.profil.at/kultur/regisseur-andrei-swjaginzew-attackiert-das-system-putin-claude-chabrol-film-kino-intreview/403211315",
     "source": "profil",
@@ -1116,13 +1167,6 @@
     "source": "profil",
     "published": "2026-12-07T13:01:00+00:00",
     "summary": "Der Klimawandel hat Eidenberg im Mühlviertel in diesem Herbst voll erwischt. In der Almsiedlung ist das Trinkwasser aus. Eidenberg wird nicht die einzige österreichische Gemeinde ohne Wasser bleiben."
-   },
-   {
-    "title": "Erste Einigungen im Bildungsbereich bei Reformpartnerschaft",
-    "link": "https://www.derstandard.at/story/3000000352982/gesundheit-bildung-energie-verwaltung-bund-laender-und-gemeinden-suchen-den-strang-an-dem-sie-ziehen-sollen?ref=rss",
-    "source": "Der Standard",
-    "published": "2026-12-07T12:56:27+00:00",
-    "summary": "Die \"Reformpartner\" müssen Ergebnisse liefern: Bei Gesundheit, Bildung, Energie und Verwaltung soll vieles einfacher werden. IHS-Chef Bonin fehlen Antworten auf \"die großen strukturellen Probleme\""
    },
    {
     "title": "Drei Männer verletzten 37-Jährigen schwer",
@@ -1214,37 +1258,394 @@
     "source": "profil",
     "published": "2026-12-07T04:41:00+00:00",
     "summary": "Zwölf Schneekanonen stehen in Kirchschlag bei Linz, auf der Planai in Schladming sind es 500. So unterschiedlich die Skigebiete sind, haben beide mit den gleichen Problemen zu kämpfen: Zu wenig Wasser und eine zu teure Beschneiung."
-   },
-   {
-    "title": "Nach der Aufregung: Was im neuen Klimafahrplan der Stadt drin steht",
-    "link": "https://www.falter.at/morgen/20261207/was-im-neuen-klimafahrplan-der-stadt-steht",
-    "source": "Falter",
-    "published": "2026-12-07T04:30:00+00:00",
-    "summary": "Die Stadt will bis 2040 klimaneutral sein: Wir analysieren die größten Brocken des Klimafahrplans >> Die… Lesen Sie den kompletten Artikel auf FALTER.at"
-   },
-   {
-    "title": "30 Jahre Welterbe Schönbrunn",
-    "link": "https://wien.orf.at/stories/3382058/",
-    "source": "ORF Wien",
-    "published": "2026-12-07T04:05:00+00:00",
-    "summary": "Seit 30 Jahren ist das Schloss Schönbrunn UNESCO-Welterbe. Am 7. Dezember 1996 wurden Schloss, Park und Tiergarten in die Liste aufgenommen. Damit gehört das Schloss Schönbrunn zu den ältesten Welterbestätten Österreichs."
-   },
-   {
-    "title": "Stadt warnt vor Eislaufen auf Natureisflächen",
-    "link": "https://wien.orf.at/stories/3382611/",
-    "source": "ORF Wien",
-    "published": "2026-12-06T23:05:00+00:00",
-    "summary": "Durch den Frost sind kleinere Teiche in den Parkanlagen zugefroren und locken Eisläuferinnen und Eisläufer an. Die Stadt warnt jedoch davor, Natureisflächen zu betreten, da das Eis nicht überall tragfähig ist. Ab Mittwoch soll es wieder milder werden."
-   },
-   {
-    "title": "RosaLila PantherInnen: Land Steiermark streicht queerem Verein alle Förderungen",
-    "link": "https://www.falter.at/maily/20261206/land-steiermark-streicht-queerem-verein-alle-foerderungen",
-    "source": "Falter",
-    "published": "2026-12-06T18:00:00+00:00",
-    "summary": "RosaLila PantherInnen: Nach FPÖ kürzt auch ÖVP auf null. Lesen Sie den kompletten Artikel auf FALTER.at"
    }
   ],
   "world": [
+   {
+    "title": "Kennedy Center: Trump vergibt die Kennedy Center Honors im Weißen Haus",
+    "link": "https://www.spiegel.de/ausland/kennedy-center-trump-vergibt-die-kennedy-center-honors-im-weissen-haus-a-48ed1da0-44bf-4c01-bbe3-4200b08f4281#ref=rss",
+    "source": "Der Spiegel",
+    "published": "2026-12-08T05:44:00+00:00",
+    "summary": "US-Präsident Donald Trump verlegte die Verleihung der renommierten Kulturpreise ins Weiße Haus. Und träumt von korinthischen Säulen um das Kennedy Center, dem er – bisher erfolglos – seinen Namen aufdrücken will."
+   },
+   {
+    "title": "Liveblog: ++ Zwei Frauen treten gegen AfD-Kandidat Siegmund an ++",
+    "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+    "source": "Tagesschau",
+    "published": "2026-12-08T05:41:56+00:00",
+    "summary": "Der AfD-Politiker Siegmund will sich heute zum ersten AfD-Ministerpräsidenten Deutschlands wählen lassen. Doch es gibt auch Gegenkandidatinnen: Linken-Fraktionschefin von Angern und CDU-Kandidatin Zieschang."
+   },
+   {
+    "title": "Australian accountant accused of spying for China and compiling dossier on Hong Kong activist",
+    "link": "https://www.independent.co.uk/news/world/australasia/australia-arrest-sydney-man-china-spying-b3098500.html",
+    "source": "The Independent",
+    "published": "2026-12-08T05:32:23+00:00",
+    "summary": "Sydney accountant faces maximum prison sentences of 20 and 15 years, respectively"
+   },
+   {
+    "title": "ICE officer kicked in head as their suspect escapes",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-08T05:29:57+00:00",
+    "summary": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles."
+   },
+   {
+    "title": "Israel: Eisenkot steuert auf eine wackelige Regierung zu",
+    "link": "https://www.faz.net/aktuell/politik/ausland/eisenkot-plant-notstandsregierung-was-sich-in-israel-aendern-koennte-201752521.html",
+    "source": "FAZ",
+    "published": "2026-12-08T05:28:42+00:00",
+    "summary": "Für eine Ablösung Netanjahus nimmt die Opposition die Möglichkeit einer Minderheitsregierung in Kauf. Israels Politik könnte sich in wesentlichen Punkten ändern."
+   },
+   {
+    "title": "JD Vance took some questions. The Jensen Huang logic spiral that followed was bizarre even for him",
+    "link": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-press-conference-nvidia-jensen-huang-fraud-tiktok-b3098499.html",
+    "source": "The Independent",
+    "published": "2026-12-08T05:25:57+00:00",
+    "summary": "A press conference that began with pictures of horses eating out of Teslas and ended with hyped-up rage about Biden somehow was even stranger in the middle, writes Holly Baxter"
+   },
+   {
+    "title": "Sachsen-Anhalt: AfD-Landtagspräsident ordnet Einlasskontrollen vor Wahl an",
+    "link": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live",
+    "source": "Die Zeit",
+    "published": "2026-12-08T05:24:00+00:00",
+    "summary": "Vor der Ministerpräsidentenwahl soll es Kontrollen geben – auch für Abgeordnete. Der CDU-Landesvize stellt den Unvereinbarkeitsbeschluss mit der AfD infrage. Das Liveblog"
+   },
+   {
+    "title": "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of ‘critical’ weeks",
+    "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-storm-shadow-missiles-b3098496.html",
+    "source": "The Independent",
+    "published": "2026-12-08T05:19:11+00:00",
+    "summary": "Zelensky is in UK for two-day visit ahead of Crimea summit at which dozens of parliamentarians are expected to show solidarity with Kyiv"
+   },
+   {
+    "title": "Perth Bears announce sanction for Mal Meninga",
+    "link": "https://www.abc.net.au/news/2026-12-08/perth-bears-mal-meninga-coach-drink-driving/107475584",
+    "source": "ABC Australia",
+    "published": "2026-12-08T05:15:46+00:00",
+    "summary": "Perth Bears announce the punishment for inaugural coach Mal Meninga after he was charged with drink driving earlier this week."
+   },
+   {
+    "title": "Woolworths online shopping shut down after second cyber-attack",
+    "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+    "source": "The Guardian",
+    "published": "2026-12-08T05:11:16+00:00",
+    "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to access either the app "
+   },
+   {
+    "title": "KOMMENTAR - Israels prekäre Regierungsbildung: Eisenkot spielt Vabanque gegen Netanyahu",
+    "link": "https://www.nzz.ch/meinung/israels-prekaere-regierungsbildung-eisenkot-spielt-vabanque-gegen-netanyahu-ld.10085272",
+    "source": "NZZ",
+    "published": "2026-12-08T05:09:18+00:00",
+    "summary": "Das gab es in Israel noch nie: Der Oppositionsführer kündigt die erfolgreiche Bildung einer Minderheitsregierung an, ohne die Stimmen dafür auf sicher zu haben. Das hohe Risiko hat einen Grund. Eisenkot will Netanyahu möglichst schnell entmachten."
+   },
+   {
+    "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+    "source": "The Guardian",
+    "published": "2026-12-08T05:08:56+00:00",
+    "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian lea"
+   },
+   {
+    "title": "A delicate moment for António Costa",
+    "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/a-delicate-moment-for-antonio-costa/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "published": "2026-12-08T05:05:00+00:00",
+    "summary": "Presented by Naturgy."
+   },
+   {
+    "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+    "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+    "source": "The New York Times",
+    "published": "2026-12-08T05:01:08+00:00",
+    "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others."
+   },
+   {
+    "title": "The Far Right Could Take Power in a German State Today: What to Know",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+    "source": "The New York Times",
+    "published": "2026-12-08T05:01:07+00:00",
+    "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him."
+   },
+   {
+    "title": "First photos from NASA's new Roman Space Telescope reveal the vastness of the universe",
+    "link": "https://www.euronews.com/2026/12/08/first-photos-from-nasas-new-roman-space-telescope-reveal-the-vastness-of-the-universe",
+    "source": "Euronews",
+    "published": "2026-12-08T05:00:55+00:00",
+    "summary": "With a field of view more than 100 times larger than Hubble, Roman surveys vast swaths of the sky from a vantage point 1.5 million kilometres from Earth."
+   },
+   {
+    "title": "In Germany we’ve forgotten how democracy crumbles. My Turkish friends know all the signs| Carolin Würfel",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/08/in-germany-weve-forgotten-how-democracy-crumbles-my-turkish-friends-know-all-the-signs",
+    "source": "The Guardian",
+    "published": "2026-12-08T05:00:51+00:00",
+    "summary": "The far right is on the cusp of power in a German state for the first time since the Nazi era. But the political class is panicking about a left wing mayor I had after-work drinks with a friend one evening a while ago which turned into dinner, dancing, meeting other friends, hopping from one place t"
+   },
+   {
+    "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+    "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+    "source": "The Guardian",
+    "published": "2026-12-08T05:00:51+00:00",
+    "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told th"
+   },
+   {
+    "title": "More than half of asylum seekers in UK said to have been targeted by far right",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report",
+    "source": "The Guardian",
+    "published": "2026-12-08T05:00:51+00:00",
+    "summary": "Two-fifths of asylum seekers now too scared to access services, with frontline NGOs also targeted, report finds More than half of asylum seekers have been directly targeted by the far right, with two in five now too afraid to access support services, according to research. It also found that almost "
+   },
+   {
+    "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+    "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+    "source": "The Guardian",
+    "published": "2026-12-08T05:00:50+00:00",
+    "summary": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to protest, speak freely and organise is now "
+   },
+   {
+    "title": "Live: Cummins speaks to media ahead of first Test since Sandpaper saga reignited",
+    "link": "https://www.abc.net.au/news/2026-12-08/australia-cricket-captain-pat-cummins-speaks-to-media/107475562",
+    "source": "ABC Australia",
+    "published": "2026-12-08T05:00:25+00:00",
+    "summary": "Australia's men's Test cricket captain Pat Cummins will be addressing the media from Perth ahead of the first Test match against New Zealand, which begins tomorrow. Follow live."
+   },
+   {
+    "title": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
+    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
+    "source": "Tagesschau",
+    "published": "2026-12-08T05:00:07+00:00",
+    "summary": "Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel."
+   },
+   {
+    "title": "How A.I. Is Transforming Schools in China",
+    "link": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+    "source": "The New York Times",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning."
+   },
+   {
+    "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
+    "source": "The Guardian",
+    "published": "2026-12-08T04:59:41+00:00",
+    "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial Alan Jones sponsored a young athlete from “No 1 struggle street”, introducing him to luminaries including"
+   },
+   {
+    "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+    "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "published": "2026-12-08T04:53:00+00:00",
+    "summary": "US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming."
+   },
+   {
+    "title": "Trump threatens Ukraine, NATO and rest of world – if Democrats allow shutdown over Iran war",
+    "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ukraine-nato-iran-war-democrats-government-shutdown-b3098484.html",
+    "source": "The Independent",
+    "published": "2026-12-08T04:52:02+00:00",
+    "summary": "Funding for the federal government expires at midnight on Friday"
+   },
+   {
+    "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+    "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+    "source": "The Guardian",
+    "published": "2026-12-08T04:47:01+00:00",
+    "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring them wealth"
+   },
+   {
+    "title": "Syrian parliament's ambitions left dashed two years after Assad's ouster",
+    "link": "https://www.lemonde.fr/en/international/article/2026/12/08/syrian-parliament-s-ambitions-left-dashed-two-years-after-assad-s-ouster_6798211_4.html",
+    "source": "Le Monde",
+    "published": "2026-12-08T04:45:01+00:00",
+    "summary": "Tasked with reforming the legislative framework Syria inherited from Bashar al-Assad's dictatorship, MPs have been stymied by their limited powers, lack of resources and the concentration of power in the president's hands."
+   },
+   {
+    "title": "India news: Bangladesh claims Indian drones violated its airspace",
+    "link": "https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "published": "2026-12-08T04:45:00+00:00",
+    "summary": "Dhaka said its air force detected UAVs suspected to be Indian drones. It said that any violation of Bangladeshi airspace was \"unacceptable.\" DW has the lastest."
+   },
+   {
+    "title": "Australian Arrested on Suspicion of Collecting Information for China",
+    "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+    "source": "The New York Times",
+    "published": "2026-12-08T04:44:52+00:00",
+    "summary": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency."
+   },
+   {
+    "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+    "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-08T04:43:57+00:00",
+    "summary": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes."
+   },
+   {
+    "title": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington",
+    "link": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
+    "source": "Euronews",
+    "published": "2026-12-08T04:40:52+00:00",
+    "summary": "Trump has launched multiple projects without seeking approval or funding from Congress as he tries to remake the nation’s capital, including a proposed 76-metre triumphal arch. Other projects include a massive new White House ballroom and renovations to a historic public golf course."
+   },
+   {
+    "title": "Trump threatens Ukraine funding cuts if US government shuts down",
+    "link": "https://www.lemonde.fr/en/international/article/2026/12/08/trump-threatens-ukraine-funding-cuts-if-us-government-shuts-down_6798178_4.html",
+    "source": "Le Monde",
+    "published": "2026-12-08T04:39:46+00:00",
+    "summary": "US lawmakers are scrambling to reach a deal on federal government funding before a Friday deadline."
+   },
+   {
+    "title": "Sports lawyers slam sandpaper forum as wait for answers drags on",
+    "link": "https://www.abc.net.au/news/2026-12-08/cricket-australia-sandpaper-forum-legal-cummins-bancroft/107473236",
+    "source": "ABC Australia",
+    "published": "2026-12-08T04:38:42+00:00",
+    "summary": "As the Australian Cricketers Association waits for answers on Cricket Australia's sandpaper forum almost two weeks after it was announced, leading sports lawyers believe the forum lacks rigour and legal protection for players."
+   },
+   {
+    "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+    "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-08T04:32:37+00:00",
+    "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows."
+   },
+   {
+    "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: Wie Ulrich Siegmund heute Ministerpräsident werden könnte",
+    "link": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-spd",
+    "source": "Die Zeit",
+    "published": "2026-12-08T04:30:11+00:00",
+    "summary": "Im Landtag von Magdeburg könnte der erste AfD-Ministerpräsident gewählt werden. Aber die Mehrheiten sind kompliziert, die Szenarien zahlreich. Darauf kommt es an."
+   },
+   {
+    "title": "«Abblocker, Verteidiger, Kämpfer»: Michael Waltz kehrt nach knapp 20 Monaten bei der Uno als Pressesprecher ins Weisse Haus zurück",
+    "link": "https://www.nzz.ch/international/michael-waltz-vom-uno-botschafter-zum-sprecher-von-donald-trump-ld.10085521",
+    "source": "NZZ",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Zuerst war er Trumps Berater für nationale Sicherheit, dann musste er wegen eines Chat-Skandals abtreten und wurde Uno-Botschafter. Nun soll er die Politik des Präsidenten erklären. Skizze einer interessanten Regierungskarriere."
+   },
+   {
+    "title": "«Im Herzen immer noch Russin»: Eine eingebürgerte Tennisspielerin bringt Österreich gegen sich auf",
+    "link": "https://www.nzz.ch/international/anastasia-potapowa-kontroverse-um-oesterreichs-eingebuergerte-tennisspielerin-ld.10085306",
+    "source": "NZZ",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Die Russin Anastasia Potapowa hat wenig mit Österreich zu tun und erhielt dennoch den Pass. Das sorgt für Kritik an ihr, aber auch am System der «Promi-Einbürgerungen»."
+   },
+   {
+    "title": "INTERVIEW - Völkerrechtler Philippe Sands zum Genozid-Urteil im Fall der Rohingya: «Wenn das kein Völkermord ist, ist nichts ein Völkermord»",
+    "link": "https://www.nzz.ch/international/voelkerrechtler-philippe-sands-was-das-genozid-urteil-gegen-myanmar-fuer-israel-bedeutet-ld.10075977",
+    "source": "NZZ",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Mit Myanmar hat der Internationale Gerichtshof zum ersten Mal einen Staat des Völkermords verurteilt. Der Anwalt und Autor Philippe Sands erklärt, was ein Genozid tatsächlich ist, wieso der Vorwurf so oft erhoben wird und was das Urteil für Israel bedeutet."
+   },
+   {
+    "title": "Schweizer Schokolade made in Ghana? Das afrikanische Land will Kakaobohnen bald selber verarbeiten",
+    "link": "https://www.nzz.ch/wirtschaft/schweizer-schokolade-bald-made-in-ghana-das-afrikanische-land-liefert-die-bohnen-fuer-die-schokolade-nun-will-es-sie-selber-verarbeiten-ld.10078374",
+    "source": "NZZ",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Ghana ist mit Abstand der wichtigste Kakaolieferant der Schweiz. Nun will das Land eigene Fabriken für die Verarbeitung der Bohnen bauen. Was bedeutet das für die Produzenten in der Schweiz?"
+   },
+   {
+    "title": "Eisenkots Aussenpolitik: Weniger Krieg, mehr Diplomatie",
+    "link": "https://www.nzz.ch/pro/israel-was-eine-eisenkot-regierung-fuer-die-aussenpolitik-bedeutet-ld.10085379",
+    "source": "NZZ",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "In Israel könnte eine neue Regierung unter Gadi Eisenkot für mehr Pragmatismus in internationalen Belangen sorgen. Doch ein Aufbruch zum Frieden mit den Palästinensern ist das noch nicht."
+   },
+   {
+    "title": "«Aktien erreichen gut 5 Jahre nach dem Durchbruch der Technologie ihren Höchststand», sagt Top-Ökonom Jim Reid",
+    "link": "https://www.nzz.ch/wirtschaft/aktien-erreichen-gut-5-jahre-nach-dem-durchbruch-der-technologie-ihren-hoechststand-sagt-top-oekonom-jim-reid-ld.10081174",
+    "source": "NZZ",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Kann das Börsenrally vier Jahre nach dem Aufkommen von Chat-GPT weitergehen? Gemäss Jim Reid von der Deutschen Bank haben Investoren einen Grossteil der Gewinne bereits eingepreist."
+   },
+   {
+    "title": "Die Revolution und ihre Enkelkinder: Ist Gaza das Vietnam der Generation Z?",
+    "link": "https://www.nzz.ch/feuilleton/die-revolution-und-ihre-enkelkinder-ist-gaza-das-vietnam-der-generation-z-ld.10067437",
+    "source": "NZZ",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "Die gegenwärtigen Jugendproteste werden oft mit der 68er-Bewegung verglichen. War die damalige Zeit so schrill und ungewiss wie die heutige? Tatsächlich gibt es Parallelen. Und grosse Unterschiede."
+   },
+   {
+    "title": "Zelensky was asked if Trump was his friend. His six-word answer was brutal",
+    "link": "https://www.independent.co.uk/news/world/americas/us-politics/trump-zelensky-uk-visit-russia-putin-ukraine-war-b3098478.html",
+    "source": "The Independent",
+    "published": "2026-12-08T04:27:09+00:00",
+    "summary": "Zelensky also stopped short of saying he trusted the US, but did trust allies such as the UK because of its consistent support during the war against Russia"
+   },
+   {
+    "title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
+    "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+    "source": "France 24",
+    "published": "2026-12-08T04:23:41+00:00",
+    "summary": "US President Donald Trump threatened Monday to pull American troops from Asia and Europe and to further cut funding to Ukraine if Congress fails to avert a government shutdown over Christmas."
+   },
+   {
+    "title": "Chemical contaminants in food: New study confirms health risks",
+    "link": "https://www.lemonde.fr/en/environment/article/2026/12/08/chemical-contaminants-in-food-new-study-confirms-health-risks_6798145_114.html",
+    "source": "Le Monde",
+    "published": "2026-12-08T04:16:13+00:00",
+    "summary": "Exposure to food contaminants from processing methods or packaging increases the risk of chronic diseases such as hypertension or type 2 diabetes, according to a French study."
+   },
+   {
+    "title": "UK social media ban for under-16s set for May 2027",
+    "link": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027",
+    "source": "Euronews",
+    "published": "2026-12-08T04:15:59+00:00",
+    "summary": "The government said the rules will target platforms where users view other people's content and which use features designed to keep them online, such as infinite scrolling, displaying likes, or time-limited content such as stories."
+   },
+   {
+    "title": "New York subway teens face murder over Chinese immigrant death",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-08T04:08:12+00:00",
+    "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’."
+   },
+   {
+    "title": "Iran: Junger Iraner laut Aktivisten von Polizei zu Tode geprügelt",
+    "link": "https://www.faz.net/aktuell/politik/ausland/junger-iraner-laut-aktivisten-von-polizei-zu-tode-gepruegelt-accg-201754154.html",
+    "source": "FAZ",
+    "published": "2026-12-08T04:02:42+00:00",
+    "summary": "Nach einer Razzia bei einer Feier mit Männern und Frauen ist in Iran ein junger Mann gestorben. Aktivisten werfen der Polizei Misshandlung vor. Die Behörden sprechen von einem Unfall."
+   },
+   {
+    "title": "Brazilian scientists discover world’s largest tropical marine forest",
+    "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-08T04:00:16+00:00",
+    "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast."
+   },
+   {
+    "title": "Ministerpräsidentenwahl Sachsen-Anhalt: Drei Stimmen bis zur historischen Zäsur",
+    "link": "https://www.tagesschau.de/inland/regional/sachsen-anhalt-afd-regierung-analyse-bohmann,ministerpraesident-wahl-114.html",
+    "source": "Tagesschau",
+    "published": "2026-12-08T04:00:01+00:00",
+    "summary": "Sachsen-Anhalt könnte zum bundespolitischen Präzedenzfall werden: für die AfD, aber auch für die CDU und ihren strategischen Umgang mit der Partei. Ein Überblick über die Rolle der Parteien und mögliche Folgen für die Bundespolitik."
+   },
+   {
+    "title": "Cruise: A driving force in Europe’s blue economy",
+    "link": "https://www.politico.eu/sponsored-content/cruise-a-driving-force-in-europes-blue-economy/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "Europe's new tourism, maritime and ports strategies offer an opportunity to strengthen the connections between industrial competitiveness, innovation, infrastructure and coastal prosperity in 2027 and beyond."
+   },
+   {
+    "title": "Der Magdeburg-Krimi",
+    "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/der-magdeburg-krimi/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "source": "Politico Europe",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "Es wird ein historischer Tag in Sachsen-Anhalt. Während die anderen Parteien den AfD-Kandidaten Ulrich Siegmund als Ministerpräsidenten verhindern wollen, fehlt eine sichere Mehrheit für die Gegenkandidatinnen. Pauline von Pezold vom POLITICO-Podcast „Inside AfD“ analysiert die Szenarien. Vom möglic"
+   },
+   {
+    "title": "Die Huang-Affäre ist eine Trump-Affäre – und könnte ihn den Job kosten",
+    "link": "https://www.derstandard.at/story/3000000352873/die-huang-affaere-ist-eine-trump-affaere-und-koennte-ihn-den-job-kosten?ref=rss",
+    "source": "Der Standard",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "Auch Republikaner sind über die Gefährdung der nationalen Sicherheit durch Nvidia empört. Die Causa bietet die beste Chance, sich vom Präsidenten zu distanzieren"
+   },
+   {
+    "title": "Gemischte Bilanz zwei Jahre nach dem Sturz des Assad-Regimes",
+    "link": "https://www.derstandard.at/story/3000000352200/gemischte-bilanz-zwei-jahre-nach-dem-sturz-des-assad-regimes?ref=rss",
+    "source": "Der Standard",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "Interimspräsident Ahmed al-Sharaa hat das vom Bürgerkrieg zerstörte Land auf die internationale Bühne zurückgebracht. Aber im Inneren steigen Armut und Frustration"
+   },
    {
     "title": "tagesschau in 100 Sekunden",
     "link": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1697166.html",
@@ -1281,8 +1682,8 @@
     "summary": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way."
    },
    {
-    "title": "We are currently experiencing issues with the DW app",
-    "link": "https://www.dw.com/en/we-are-currently-experiencing-issues-with-the-dw-app/a-80163820?maca=en-rss-en-all-1573-rdf",
+    "title": "We are experiencing issues with the DW app",
+    "link": "https://www.dw.com/en/we-are-experiencing-issues-with-the-dw-app/a-80163820?maca=en-rss-en-all-1573-rdf",
     "source": "DW",
     "published": "2026-12-08T03:37:00+00:00",
     "summary": "DW is working to resolve the issue as soon as possible. We apologize for the inconvenience."
@@ -1293,13 +1694,6 @@
     "source": "Tagesschau",
     "published": "2026-12-08T03:36:10+00:00",
     "summary": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen."
-   },
-   {
-    "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Acma finds",
-    "link": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
-    "source": "The Guardian",
-    "published": "2026-12-08T03:29:31+00:00",
-    "summary": "September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams Get our breaking news email , free app or daily news podcast An anti-Islam diatribe by a guest wearing bacon rashers on a Sky After Dark program has breached a television code of prac"
    },
    {
     "title": "UK to enforce under-16 social media ban from May 2027",
@@ -1330,27 +1724,6 @@
     "summary": "Ukrainian President Volodymyr Zelensky urged Washington on Monday to pressure Moscow to end the war as US President Donald Trump threatened to cut aid to Kyiv. Zelensky is seeking European support after being excluded from next week’s G20 summit, amid concerns that warming US-Russian ties could side"
    },
    {
-    "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-    "source": "The Guardian",
-    "published": "2026-12-08T03:03:06+00:00",
-    "summary": "This live blog is now closed. Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US popula"
-   },
-   {
-    "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
-    "link": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting",
-    "source": "The Guardian",
-    "published": "2026-12-08T03:01:54+00:00",
-    "summary": "The Bexar county will work with San Antonio police to investigate whether the agent was justified in shooting José Marcos Izaguirre The district attorney for Bexar county in Texas said on Monday his office will launch a separate investigation to ⁠determine whether a US Immigration and Customs Enforc"
-   },
-   {
-    "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-    "source": "The Guardian",
-    "published": "2026-12-08T03:01:40+00:00",
-    "summary": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Australian leaders and "
-   },
-   {
     "title": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
     "link": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
     "source": "Tagesschau",
@@ -1372,377 +1745,55 @@
     "summary": "The Cannes mayor’s surge faces a test this week as he fields questions on his platform and holds his first major rally."
    },
    {
-    "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-    "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-    "source": "The Guardian",
-    "published": "2026-12-08T02:59:17+00:00",
-    "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensio"
-   },
-   {
     "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
     "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
     "source": "The New York Times",
     "published": "2026-12-08T02:57:18+00:00",
     "summary": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity."
-   },
-   {
-    "title": "India’s Modi mocked over staged ‘act of devotion’",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T02:51:36+00:00",
-    "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements."
-   },
-   {
-    "title": "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of ‘critical’ weeks",
-    "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html",
-    "source": "The Independent",
-    "published": "2026-12-08T02:49:26+00:00",
-    "summary": "Zelensky is in UK for two-day visit ahead of Crimea summit at which dozens of parliamentarians are expected to show solidarity with Kyiv"
-   },
-   {
-    "title": "Man charged with domestic violence murder of partner, 23, in Brisbane CBD to remain behind bars",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-    "source": "The Guardian",
-    "published": "2026-12-08T02:47:30+00:00",
-    "summary": "Queensland police allege Lim Pedro Molita, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email , free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday will remain behind bars. Lim"
-   },
-   {
-    "title": "Medienberichte: Rentenpaket offenbar verschoben",
-    "link": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-    "source": "Tagesschau",
-    "published": "2026-12-08T02:47:30+00:00",
-    "summary": "Anders als von Kanzler Merz gewünscht, soll der Beschluss zur Reform erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise haben entsprechende Medienberichte dazu bestätigt."
-   },
-   {
-    "title": "French billionaire Vincent Bollore slapped at opening of graft trial",
-    "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "published": "2026-12-08T02:41:00+00:00",
-    "summary": "The assailant appeared to reference an old dispute between the media tycoon and a former French prime minister after they fell out over a West African railway project."
-   },
-   {
-    "title": "Australian Arrested on Suspicion of Collecting Information for China",
-    "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-    "source": "The New York Times",
-    "published": "2026-12-08T02:36:29+00:00",
-    "summary": "The police said the 40-year-old man assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency."
-   },
-   {
-    "title": "European Commission changes merger and acquisition rules to foster 'global champions'",
-    "link": "https://www.lemonde.fr/en/economy/article/2026/12/08/european-commission-changes-merger-and-acquisition-rules-to-foster-global-champions_6798081_19.html",
-    "source": "Le Monde",
-    "published": "2026-12-08T02:31:47+00:00",
-    "summary": "Brussels unveiled a major overhaul of its competition policy on Monday, December 7. From now on, the competitiveness of companies, their capacity for innovation and the continent's resilience will weigh more heavily in corporate merger reviews."
-   },
-   {
-    "title": "Australian police arrest citizen accused of spying for China",
-    "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T02:29:42+00:00",
-    "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security."
-   },
-   {
-    "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
-    "source": "The Guardian",
-    "published": "2026-12-08T02:25:18+00:00",
-    "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email , free app or daily news podcast Police suspected Dezi Freeman sexually abused a child and was attempting to involve the alleged victim "
-   },
-   {
-    "title": "Climate change adaptation: The French government's accounting sleight of hand behind its €50 billion plan",
-    "link": "https://www.lemonde.fr/en/environment/article/2026/12/08/climate-change-adaptation-the-french-government-s-accounting-sleight-of-hand-behind-its-50-billion-plan_6798080_114.html",
-    "source": "Le Monde",
-    "published": "2026-12-08T02:23:45+00:00",
-    "summary": "The environment minister announced a five-year plan on Monday, with no additional budget allocations for 2027 and dependent on the outcome of the coming year's elections."
-   },
-   {
-    "title": "Reports of up to 100 killed in southern Somalia",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T02:14:29+00:00",
-    "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader"
-   },
-   {
-    "title": "Australia charges man over allegedly helping Chinese spy agency",
-    "link": "https://www.channelnewsasia.com/asia/man-arrested-australia-accused-spying-china-6618846",
-    "source": "Channel NewsAsia",
-    "published": "2026-12-08T02:12:00+00:00",
-    "summary": "The 40-year-old man allegedly hired a private investigator to collect information on an Australian resident who was a known pro-Hong Kong democracy activist."
-   },
-   {
-    "title": "How to watch and follow Test cricket this summer with all the start times",
-    "link": "https://www.abc.net.au/news/2026-12-08/australia-new-zealand-cricket-test-start-time-how-to-watch/107473932",
-    "source": "ABC Australia",
-    "published": "2026-12-08T02:10:26+00:00",
-    "summary": "Here is what you need to know about the four-Test series between Australia and New Zealand, which begins tomorrow in Perth."
-   },
-   {
-    "title": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
-    "link": "https://www.tagesschau.de/inland/gesellschaft/proteste-ministerpraesidentenwahl-magdeburg-100.html",
-    "source": "Tagesschau",
-    "published": "2026-12-08T01:55:29+00:00",
-    "summary": "Zur Ministerpräsidentenwahl in Magdeburg sind zahlreiche Proteste angekündigt. In Sachsen-Anhalts Landeshauptstadt werden neben Demonstranten auch Bundestagsabgeordnete und prominente Gäste erwartet."
-   },
-   {
-    "title": "Nvidia agreed to undisclosed Chinese conditions to secure key technology",
-    "link": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology",
-    "source": "France 24",
-    "published": "2026-12-08T01:52:27+00:00",
-    "summary": "Nvidia agreed to undisclosed conditions with Chinese regulators to secure approval for a key deal, according to congressional testimony released on Monday. The disclosure comes days before CEO Jensen Huang faces further questioning over national security concerns surrounding his relationship with an"
-   },
-   {
-    "title": "The Nigerian girls filming their way back to school",
-    "link": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T01:52:11+00:00",
-    "summary": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls."
-   },
-   {
-    "title": "Central Tokyo logs record annual rainfall: Japan weather agency",
-    "link": "https://www.channelnewsasia.com/east-asia/tokyo-rainfall-japan-weather-6618986",
-    "source": "Channel NewsAsia",
-    "published": "2026-12-08T01:48:00+00:00",
-    "summary": "Tokyo experienced its wettest year since records began in 1875."
-   },
-   {
-    "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
-    "link": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T01:44:35+00:00",
-    "summary": "Teter's testimony to members of the US House included information about how Nvidia vetted the computing firm Megaspeed."
-   },
-   {
-    "title": "German parties back unified candidate in state vote to block far-right AfD",
-    "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T01:27:35+00:00",
-    "summary": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power."
-   },
-   {
-    "title": "Bundespolitik: Rentenpaket wird verschoben – erst nächstes Jahr im Kabinett",
-    "link": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-rentenpaket-friedrich-merz-bundeskabinett-liveblog-li.3587609",
-    "source": "Süddeutsche Zeitung",
-    "published": "2026-12-08T01:26:40+00:00",
-    "summary": "Der Bundeskanzler hatte das Paket eigentlich noch vor Weihnachten zur Abstimmung bringen wollen. Doch der Zeitplan wurde nun gekippt."
-   },
-   {
-    "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
-    "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-    "source": "The Guardian",
-    "published": "2026-12-08T01:19:54+00:00",
-    "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its ta"
-   },
-   {
-    "title": "Iraner nach Razzia bei Party offenbar von Polizei zu Tode geprügelt",
-    "link": "https://www.spiegel.de/ausland/iraner-nach-razzia-bei-party-offenbar-von-polizei-zu-tode-gepruegelt-a-e0023cee-991d-45f9-93dd-bea27c132663#ref=rss",
-    "source": "Der Spiegel",
-    "published": "2026-12-08T01:09:00+00:00",
-    "summary": "Im Westen Irans haben Sicherheitskräfte ein Event gestürmt, bei dem Frauen und Männer zusammen feierten. Dabei wurde ein männlicher Partygast tödlich verletzt. Die Behörden sprechen von einem »Unfall«."
-   },
-   {
-    "title": "Anthony Loke to resume duties as Malaysia’s transport minister following king’s decree",
-    "link": "https://www.channelnewsasia.com/asia/malaysia-anthony-loke-resume-transport-minister-king-order-6618881",
-    "source": "Channel NewsAsia",
-    "published": "2026-12-08T00:59:00+00:00",
-    "summary": "The Democratic Action Party secretary-general will donate his ministerial salary and allowances towards educational purposes for the remainder of his term, the party said in a statement on Dec 7."
-   },
-   {
-    "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
-    "link": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
-    "source": "The New York Times",
-    "published": "2026-12-08T00:52:05+00:00",
-    "summary": "An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass."
-   },
-   {
-    "title": "Erneut Hackerangriffe auf große Unternehmen",
-    "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
-    "source": "Tagesschau",
-    "published": "2026-12-08T00:48:33+00:00",
-    "summary": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise."
-   },
-   {
-    "title": "Murderer escapes prison after swapping clothes with daughter",
-    "link": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
-    "source": "Sky News",
-    "published": "2026-12-08T00:42:00+00:00",
-    "summary": "A convicted murderer has been placed on Europe's most-wanted list after she escaped from a prison in Belgium by swapping clothes with her teenage daughter."
-   },
-   {
-    "title": "Rente: Bundesregierung verschiebt Rentenreform offenbar ins kommende Jahr",
-    "link": "https://www.zeit.de/politik/deutschland/2026-12/rentenreform-zeitplan-kapitalrente-alterssicherungskommission",
-    "source": "Die Zeit",
-    "published": "2026-12-08T00:32:39+00:00",
-    "summary": "Bundeskanzler Friedrich Merz wollte die Rentenreform im Kabinett noch vor Weihnachten beschlossen haben. Dieser Zeitplan ist nach weiteren Gesprächen wohl gekippt worden."
-   },
-   {
-    "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-    "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-08T00:26:24+00:00",
-    "summary": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies."
-   },
-   {
-    "title": "Teens charged with murder in killing of Chinese chef on NYC subway",
-    "link": "https://www.lemonde.fr/en/international/article/2026/12/08/teens-charged-with-murder-in-killing-of-chinese-chef-on-nyc-subway_6798079_4.html",
-    "source": "Le Monde",
-    "published": "2026-12-07T23:54:20+00:00",
-    "summary": "Two boys, 13 and 17, are charged with murder for allegedly beating Liang Jiecai to death on November 25. The attacks have sparked protests in New York and a demand for punishment from Beijing."
-   },
-   {
-    "title": "tagesschau",
-    "link": "https://www.tagesschau.de/tagesschau/ts-82516.html",
-    "source": "Tagesschau",
-    "published": "2026-12-07T23:36:57+00:00",
-    "summary": "tagesschau"
-   },
-   {
-    "title": "Democrat turncoat Haley Stevens to meet with Trump this week, becomes pals with a one-time MAGA diehard",
-    "link": "https://www.independent.co.uk/news/world/americas/us-politics/haley-stevens-trump-meeting-lauren-boebert-podcast-b3098433.html",
-    "source": "The Independent",
-    "published": "2026-12-07T23:33:09+00:00",
-    "summary": "Trump had commended Stevens’ decision to back Republican Senate candidate Mike Rogers in the midterms, saying, ‘It’s a thing called bravery’"
-   },
-   {
-    "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: AfD-Landtagspräsident ordnet Einlasskontrollen vor Wahl an",
-    "link": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live",
-    "source": "Die Zeit",
-    "published": "2026-12-07T23:25:47+00:00",
-    "summary": "Vor der Ministerpräsidentenwahl soll es Kontrollen geben – auch für Abgeordnete. Der CDU-Landesvize stellt den Unvereinbarkeitsbeschluss mit der AfD infrage. Das Liveblog"
-   },
-   {
-    "title": "Germany on the brink of historic vote that could bring first far-right regional leader to power",
-    "link": "https://www.lemonde.fr/en/international/article/2026/12/08/germany-on-the-brink-of-historic-vote-that-could-bring-first-far-right-regional-leader-to-power_6798046_4.html",
-    "source": "Le Monde",
-    "published": "2026-12-07T23:25:41+00:00",
-    "summary": "After leading in regional elections on September 6, the Alternative für Deutschland candidate could be elected 'minister-president' of Saxony-Anhalt on Tuesday, December 8."
-   },
-   {
-    "title": "Krieg gegen die Ukraine: Großbritannien will Ukraine weitreichende Marschflugkörper liefern",
-    "link": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-    "source": "Die Zeit",
-    "published": "2026-12-07T23:22:41+00:00",
-    "summary": "Der britische Premier Andy Burnham kündigt die Lieferung von Marschflugkörpern an die Ukraine an. Russland verbietet die Veröffentlichung von Stromdaten. Das Liveblog"
-   },
-   {
-    "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
-    "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-    "source": "The New York Times",
-    "published": "2026-12-07T23:10:10+00:00",
-    "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history."
-   },
-   {
-    "title": "UN-Wasserkonferenz in Abu Dhabi: Deutschland startet Initiative für mehr Wassersicherheit",
-    "link": "https://www.zeit.de/politik/deutschland/2026-12/un-wasserkonferenz-abu-dhabi-wassersicherheit-initiative-deutschland",
-    "source": "Die Zeit",
-    "published": "2026-12-07T23:03:47+00:00",
-    "summary": "Klimawandel und Verschmutzung belasten Wasserressourcen. Bei der UN-Wasserkonferenz in Abu Dhabi stellt Deutschland eine Initiative vor, die Konflikten vorbeugen soll."
-   },
-   {
-    "title": "UK sets May 2027 start date for sweeping social media ban on under-16s",
-    "link": "https://www.france24.com/en/europe/20261207-uk-may-2027-social-media-ban-under-16s",
-    "source": "France 24",
-    "published": "2026-12-07T22:52:37+00:00",
-    "summary": "Britain will ban children under 16 from accessing social media from May 26, 2027, the government said on Monday, joining a growing number of countries restricting children's access to online platforms. The ban will cover platforms including TikTok, Instagram, Facebook and YouTube, targeting features"
-   },
-   {
-    "title": "Belgian murderer escapes prison by swapping clothes with teen daughter",
-    "link": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "published": "2026-12-07T22:46:00+00:00",
-    "summary": "A Belgian prisoner has been added to the country's \"most wanted\" list after she escaped prison during an unsupervised family visit. Her 15-year-old daughter has been taken for questioning."
-   },
-   {
-    "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-    "link": "https://www.independent.co.uk/news/world/americas/nvidia-donald-trump-chinese-china-jd-vance-b3098414.html",
-    "source": "The Independent",
-    "published": "2026-12-07T22:39:38+00:00",
-    "summary": "Nvidia agreed to “non public” conditions with Chinese regulators in order to get them to approve a key deal for the U.S. company"
-   },
-   {
-    "title": "NASA’s Roman Space Telescope reveals the universe in first images",
-    "link": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images",
-    "source": "France 24",
-    "published": "2026-12-07T22:38:52+00:00",
-    "summary": "NASA released the first images from its Nancy Grace Roman Space Telescope on Monday, revealing the centre of the Milky Way and galaxies near and far. Launched in August, the flagship observatory aims to search for planets beyond our solar system, investigate dark energy and dark matter, and study gr"
-   },
-   {
-    "title": "Brazil proposes new tax on big tech companies",
-    "link": "https://www.lemonde.fr/en/economy/article/2026/12/07/brazil-proposes-new-tax-on-big-tech-companies_6798013_19.html",
-    "source": "Le Monde",
-    "published": "2026-12-07T22:37:54+00:00",
-    "summary": "The tax is one of several proposals in a fiscal reform package presented by President Luiz Inacio Lula da Silva's government, which is under pressure to curb spending and improve public finances."
-   },
-   {
-    "title": "LIVE-TICKER - Die USA nach den Midterms: Trump droht wegen US-Haushaltskrach mit Truppenabzug aus Europa",
-    "link": "https://www.nzz.ch/international/die-usa-nach-den-midterms-trump-droht-wegen-us-haushaltskrach-mit-truppenabzug-aus-europa-ld.10056111",
-    "source": "NZZ",
-    "published": "2026-12-07T22:31:38+00:00",
-    "summary": "Die neuesten Meldungen aus den USA während der zweiten Amtszeit von Präsident Donald Trump."
-   },
-   {
-    "title": "The UK social media ban kicks in on May 26. Here’s what to expect.",
-    "link": "https://www.politico.eu/article/the-uk-social-media-ban-kicks-in-on-may-26-heres-what-to-expect/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "source": "Politico Europe",
-    "published": "2026-12-07T22:30:00+00:00",
-    "summary": "In an initial tranche of regulations, the government says it wants kids off YouTube, Instagram, TikTok, and more."
-   },
-   {
-    "title": "tagesthemen",
-    "link": "https://www.tagesschau.de/tagesthemen/tt-13040.html",
-    "source": "Tagesschau",
-    "published": "2026-12-07T22:29:22+00:00",
-    "summary": "tagesthemen"
-   },
-   {
-    "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
-    "link": "https://www.euronews.com/video/2026/12/07/vatican-lights-up-christmas-tree-and-unveils-nativity-scene-in-st-peters-square",
-    "source": "Euronews",
-    "published": "2026-12-07T22:26:10+00:00",
-    "summary": "Thousands gathered in St Peter's Square on Monday evening, 7 December 2026, for the lighting of the Vatican's giant Christmas tree and the unveiling of its traditional Nativity scene.. Hospitalised children and prisoners contributed to the decorations."
-   },
-   {
-    "title": "What's behind growing warnings about AI and quantum risks?",
-    "link": "https://www.france24.com/en/tv-shows/business/20261207-what-s-behind-growing-warnings-about-ai-and-quantum-risks",
-    "source": "France 24",
-    "published": "2026-12-07T22:19:06+00:00",
-    "summary": "Over the past week, government agencies and major tech firms have warned that advances in AI and quantum computing could eventually threaten existing encryption systems, urging businesses to immediately adopt “post-quantum” cryptography. Cybersecurity expert Rob Demain, CEO at e2e-assure, tells Fran"
-   },
-   {
-    "title": "US flu case numbers just jumped again. Here’s where is most impacted",
-    "link": "https://www.independent.co.uk/news/health/flu-cases-us-cdc-states-south-carolina-b3098272.html",
-    "source": "The Independent",
-    "published": "2026-12-07T22:08:14+00:00",
-    "summary": "Nearly 5,000 deaths reported since August in US"
-   },
-   {
-    "title": "Military exemptions demand by ultra-Orthodox places Eisenkot in bind",
-    "link": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind",
-    "source": "France 24",
-    "published": "2026-12-07T22:07:32+00:00",
-    "summary": "Deeply controversial demands to preserve military service exemptions for Israel's burgeoning ultra-Orthodox Jewish community had for years plagued the government of Benjamin Netanyahu. Now, the man seeking to replace the veteran prime minister is also beholden in part to the deliberations of ageing "
-   },
-   {
-    "title": "Malaysia makes efforts to crack its sweet tooth, but is removing sugar subsidies the answer?",
-    "link": "https://www.channelnewsasia.com/asia/malaysia-sugar-subsidy-anwar-ibrahim-6609536",
-    "source": "Channel NewsAsia",
-    "published": "2026-12-07T22:00:00+00:00",
-    "summary": "Health experts say keeping sugar artificially cheap undercuts Malaysia’s anti-diabetes drive, even as Putrajaya warns that cutting the RM504 million subsidy would burden low-income households."
-   },
-   {
-    "title": "Boy, 17, indicted over killing of Chinese chef after thousands-strong protest and Trump's offer to NYC",
-    "link": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360",
-    "source": "Sky News",
-    "published": "2026-12-07T21:57:00+00:00",
-    "summary": "A 17-year-old boy has been indicted on a murder charge after Chinese chef Liang Jie Cai, also known as Jacky, died after being severely beaten in a New York City subway station."
    }
   ],
   "web": [
+   {
+    "title": "Live-Blog aus Magdeburg: Warum wir heute aus Sachsen-Anhalt berichten",
+    "link": "https://netzpolitik.org/2026/live-blog-aus-magdeburg-ticker-von-der-ministerpraesidentenwahl-sachsen-anhalt/",
+    "source": "netzpolitik.org",
+    "published": "2026-12-08T05:31:01+00:00",
+    "summary": "Heute könnte das erste Mal seit 1945 ein Rechtsextremist zum Ministerpräsidenten gewählt werden. Wir sind mit zwei Reporter:innen in Magdeburg und begleiten den Tag mit einem Live-Blog von den Protesten."
+   },
+   {
+    "title": "Analogue Pocket: Firmware 3.0 bringt DAC-Aus­ga­be auf Röhrenbild­schirme",
+    "link": "https://www.computerbase.de/news/gaming/analogue-pocket-firmware-3-0-bringt-dac-ausgabe-auf-roehrenbildschirme.100711/",
+    "source": "ComputerBase",
+    "published": "2026-12-08T05:30:00+00:00",
+    "summary": "Mit Firmware 3.0 kann der Analogue Pocket nun Bild und Ton über den Analogue DAC ausgeben. Sync Lock passt zudem das Video-Timing an die meisten Cores an, sodass die Darstellung auf Röhrenbildschirmen nahezu verzögerungsfrei sein soll. Das Dock erhält einen latenzarmen USB-Modus und unterstützt nun "
+   },
+   {
+    "title": "SNESMaker: Eigene SNES-Spiele per visuellem Skripting erstellen",
+    "link": "https://www.computerbase.de/news/apps/snesmaker-eigene-snes-spiele-per-visuellem-skripting-erstellen.100710/",
+    "source": "ComputerBase",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Mit dem SNESMaker lassen sich unter Windows eigene Spiele für das Super Nintendo entwickeln. Die Spiellogik entsteht per visuellem Skripting, sodass für den Einstieg keine Programmierkenntnisse nötig sind. Fertige Spiele lassen sich als ROM exportieren, per Flashcart auf der Konsole spielen und auch"
+   },
+   {
+    "title": "Ex-Darknet-Pionier warnt: „Ein Betrüger braucht 15 Minuten, um Ihr Unternehmen zu kopieren“",
+    "link": "https://www.derstandard.at/story/3000000352941/ex-darknet-pionier-warnt-ein-betrueger-braucht-15-minuten-um-ihr-unternehmen-zu-kopieren?ref=rss",
+    "source": "Der Standard",
+    "published": "2026-12-08T04:00:00+00:00",
+    "summary": "KI hat uns darauf trainiert, sofort auf Nachrichten und Links zu reagieren. Genau das nutzen Kriminelle aus – von manipulierten Krypto-Gruppen bis zu täuschend echten Fake-Websites"
+   },
    {
     "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
     "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
     "source": "Ars Technica",
     "published": "2026-12-08T02:25:21+00:00",
     "summary": "\"I think you'll just be left in a state of wonder at what is out there.\""
+   },
+   {
+    "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+    "link": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+    "source": "The Register",
+    "published": "2026-12-08T01:44:54+00:00",
+    "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud"
    },
    {
     "title": "One WhatsApp setting could be slowly filling up your phone",
@@ -2025,13 +2076,6 @@
     "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
    },
    {
-    "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
-    "link": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
-    "source": "The Register",
-    "published": "2026-12-07T19:02:00+00:00",
-    "summary": "Race to patch before attackers develop exploits is on"
-   },
-   {
     "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
     "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
     "source": "TechCrunch",
@@ -2130,13 +2174,6 @@
     "summary": "Schon 2025 fiel Astronom:innen auf Infrarotbildern ein winziger roter Lichtpunkt auf, dessen Entfernung sie nur schätzen konnten. Nun haben Forscher:innen sein Licht in einzelne Wellenlängen zerlegt, um zu prüfen, aus welcher Epoche des Kosmos es stammt. weiterlesen auf t3n.de"
    },
    {
-    "title": "The Game Awards: Hype-Trailer heizt die Vorfreude weiter an",
-    "link": "https://www.computerbase.de/news/gaming/the-game-awards-hype-trailer-heizt-die-vorfreude-weiter-an.100705/",
-    "source": "ComputerBase",
-    "published": "2026-12-07T16:20:00+00:00",
-    "summary": "Am Freitag startet die große Gaming-Show The Game Awards 2026. Mit dem kürzlich veröffentlichten „Hype Trailer“ werden die Nominierten in Szene gesetzt. Bei der diesjährigen Preisverleihung gibt es 30 Kategorien."
-   },
-   {
     "title": "Do you hear what I hear?",
     "link": "https://www.404media.co/do-you-hear-what-i-hear/",
     "source": "404 Media",
@@ -2186,6 +2223,13 @@
     "summary": "Nach rechtlichen Drohungen gegen seinen quelloffenen Linux-Treiber fordert der Entwickler Mike Lothian Synaptics zu einer Verzichtserklärung auf. ( Open Source , Treiber )"
    },
    {
+    "title": "Metas KI-Agent Muse startet in Deutschland",
+    "link": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "source": "heise",
+    "published": "2026-12-07T15:36:00+00:00",
+    "summary": "Metas persönlicher KI-Agent Muse arbeitet Aufgaben selbstständig ab und ist ab sofort in Deutschland verfügbar."
+   },
+   {
     "title": "Freelancer-Kompass 2027: Warum Selbstständige jetzt auch KI-Agenten als Zielgruppe mitbedenken müssen",
     "link": "https://t3n.de/news/freelancer-kompass-2027-warum-selbststaendige-jetzt-auch-ki-agenten-als-zielgruppe-mitbedenken-muessen-1777292/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
     "source": "t3n",
@@ -2198,37 +2242,23 @@
     "source": "t3n",
     "published": "2026-12-07T15:15:07+00:00",
     "summary": "Deutsche User:innen mussten sich eine Weile gedulden, jetzt ist es soweit. Metas KI-Assistent Muse startet hierzulande durch. Wie du auf die Künstliche Intelligenz zugreifen kannst. weiterlesen auf t3n.de"
-   },
-   {
-    "title": "Künstliche Intelligenz: Metas KI-Assistent Muse in Deutschland gestartet",
-    "link": "https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html",
-    "source": "Golem",
-    "published": "2026-12-07T15:11:01+00:00",
-    "summary": "Muse kann Reisen buchen, Einkäufe erledigen und E-Mails verschicken. Zum Start sind unter anderem Sixt und Media Markt Saturn angebunden. ( KI , Datenschutz )"
-   },
-   {
-    "title": "4 Weltraumteleskope im All: Wie unterscheiden sich Hubble, Webb, Euclid und Grace voneinander?",
-    "link": "https://t3n.de/news/4-weltraumteleskope-im-all-wie-unterscheiden-sich-hubble-webb-euclid-und-grace-voneinander-1776769/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
-    "source": "t3n",
-    "published": "2026-12-07T15:00:41+00:00",
-    "summary": "Am 26. August ist das Nancy-Grace-Roman-Weltraumteleskop ins All gestartet, ab dem Abend des 7. Dezembers liefert es die ersten Bilder. Was ist das Besondere an diesem Teleskop – und wie unterscheidet es sich von den anderen? weiterlesen auf t3n.de"
-   },
-   {
-    "title": "IT Thinks!: In diesem Spiel bauen wir einen Grafikchip",
-    "link": "https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html",
-    "source": "Golem",
-    "published": "2026-12-07T14:43:02+00:00",
-    "summary": "Vom Logikgatter und Segmentzähler führt das Game IT Thinks! bis zu einer GPU-Simulation. Dabei werden Komponenten gebaut und programmiert. ( Spiele , Grafikkarten )"
-   },
-   {
-    "title": "100 Mio. Dollar geboten: eBay stoppt Auktion des riesigen Game-Informer-Archivs",
-    "link": "https://www.computerbase.de/news/gaming/100-mio-dollar-geboten-ebay-stoppt-auktion-des-riesigen-game-informer-archivs.100702/",
-    "source": "ComputerBase",
-    "published": "2026-12-07T14:30:00+00:00",
-    "summary": "Die US-Einzelhandelskette GameStop wollte das verbliebene Archiv des Spielemagazins Game Informer versteigern. Für die stattliche Sammlung mit über 14.000 Artikeln (Spiele, Magazine, Hardware) wurden binnen kürzester Zeit 100 Millionen US-Dollar geboten. Doch eBay entfernte das Angebot wegen eines a"
    }
   ],
   "tech": [
+   {
+    "title": "Analogue Pocket: Firmware 3.0 bringt DAC-Aus­ga­be auf Röhrenbild­schirme",
+    "link": "https://www.computerbase.de/news/gaming/analogue-pocket-firmware-3-0-bringt-dac-ausgabe-auf-roehrenbildschirme.100711/",
+    "source": "ComputerBase",
+    "published": "2026-12-08T05:30:00+00:00",
+    "summary": "Mit Firmware 3.0 kann der Analogue Pocket nun Bild und Ton über den Analogue DAC ausgeben. Sync Lock passt zudem das Video-Timing an die meisten Cores an, sodass die Darstellung auf Röhrenbildschirmen nahezu verzögerungsfrei sein soll. Das Dock erhält einen latenzarmen USB-Modus und unterstützt nun "
+   },
+   {
+    "title": "SNESMaker: Eigene SNES-Spiele per visuellem Skripting erstellen",
+    "link": "https://www.computerbase.de/news/apps/snesmaker-eigene-snes-spiele-per-visuellem-skripting-erstellen.100710/",
+    "source": "ComputerBase",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Mit dem SNESMaker lassen sich unter Windows eigene Spiele für das Super Nintendo entwickeln. Die Spiellogik entsteht per visuellem Skripting, sodass für den Einstieg keine Programmierkenntnisse nötig sind. Fertige Spiele lassen sich als ROM exportieren, per Flashcart auf der Konsole spielen und auch"
+   },
    {
     "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
     "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
@@ -2608,13 +2638,6 @@
     "summary": "Schon 2025 fiel Astronom:innen auf Infrarotbildern ein winziger roter Lichtpunkt auf, dessen Entfernung sie nur schätzen konnten. Nun haben Forscher:innen sein Licht in einzelne Wellenlängen zerlegt, um zu prüfen, aus welcher Epoche des Kosmos es stammt. weiterlesen auf t3n.de"
    },
    {
-    "title": "The Game Awards: Hype-Trailer heizt die Vorfreude weiter an",
-    "link": "https://www.computerbase.de/news/gaming/the-game-awards-hype-trailer-heizt-die-vorfreude-weiter-an.100705/",
-    "source": "ComputerBase",
-    "published": "2026-12-07T16:20:00+00:00",
-    "summary": "Am Freitag startet die große Gaming-Show The Game Awards 2026. Mit dem kürzlich veröffentlichten „Hype Trailer“ werden die Nominierten in Szene gesetzt. Bei der diesjährigen Preisverleihung gibt es 30 Kategorien."
-   },
-   {
     "title": "Ars Live: How to make sure AI benefits society",
     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
     "source": "Ars Technica",
@@ -2634,6 +2657,13 @@
     "source": "Golem",
     "published": "2026-12-07T15:36:01+00:00",
     "summary": "Nach rechtlichen Drohungen gegen seinen quelloffenen Linux-Treiber fordert der Entwickler Mike Lothian Synaptics zu einer Verzichtserklärung auf. ( Open Source , Treiber )"
+   },
+   {
+    "title": "Metas KI-Agent Muse startet in Deutschland",
+    "link": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+    "source": "heise",
+    "published": "2026-12-07T15:36:00+00:00",
+    "summary": "Metas persönlicher KI-Agent Muse arbeitet Aufgaben selbstständig ab und ist ab sofort in Deutschland verfügbar."
    },
    {
     "title": "Freelancer-Kompass 2027: Warum Selbstständige jetzt auch KI-Agenten als Zielgruppe mitbedenken müssen",
@@ -2671,13 +2701,6 @@
     "summary": "Vom Logikgatter und Segmentzähler führt das Game IT Thinks! bis zu einer GPU-Simulation. Dabei werden Komponenten gebaut und programmiert. ( Spiele , Grafikkarten )"
    },
    {
-    "title": "100 Mio. Dollar geboten: eBay stoppt Auktion des riesigen Game-Informer-Archivs",
-    "link": "https://www.computerbase.de/news/gaming/100-mio-dollar-geboten-ebay-stoppt-auktion-des-riesigen-game-informer-archivs.100702/",
-    "source": "ComputerBase",
-    "published": "2026-12-07T14:30:00+00:00",
-    "summary": "Die US-Einzelhandelskette GameStop wollte das verbliebene Archiv des Spielemagazins Game Informer versteigern. Für die stattliche Sammlung mit über 14.000 Artikeln (Spiele, Magazine, Hardware) wurden binnen kürzester Zeit 100 Millionen US-Dollar geboten. Doch eBay entfernte das Angebot wegen eines a"
-   },
-   {
     "title": "Zulassungsstatistik: Mercedes profitiert stark vom Elektroauto-Boom",
     "link": "https://www.golem.de/news/zulassungsstatistik-mercedes-profitiert-stark-vom-elektroauto-boom-2612-216089.html",
     "source": "Golem",
@@ -2711,16 +2734,44 @@
     "source": "MIT Technology Review",
     "published": "2026-12-07T13:10:00+00:00",
     "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more "
-   },
-   {
-    "title": "Teilautomatisiertes Fahren: BMWs Autobahnassistent fährt in mehr Ländern",
-    "link": "https://www.golem.de/news/teilautomatisiertes-fahren-bmw-autobahnassisten-faehrt-nun-in-mehr-laendern-2612-216087.html",
-    "source": "Golem",
-    "published": "2026-12-07T13:07:01+00:00",
-    "summary": "BMW erweitert den Autobahnassistenten per Software-Update. Neu sind weitere Länder, zusätzliche Straßen in Deutschland und eine 3D-Ansicht. ( BMW , Auto )"
    }
   ],
   "music": [
+   {
+    "title": "ALBUM-Adventkalender, Tür 8: Wenn das Dorf die Welt spiegelt",
+    "link": "https://www.derstandard.at/story/3000000350642/album-adventkalender-tuer-8-wenn-das-dorf-die-welt-spiegelt?ref=rss",
+    "source": "Der Standard",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "In seinem jüngsten Roman \"Querfeldein\" lässt der Schweizer Autor Alex Capus einen Gasthof an der Grenze zum Treffpunkt verschiedener Temperamente und zum Widerstandsnest werden"
+   },
+   {
+    "title": "Mike Love’s Cause of Death Revealed",
+    "link": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
+    "source": "Rolling Stone",
+    "published": "2026-12-08T04:04:00+00:00",
+    "summary": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85"
+   },
+   {
+    "title": "Mariah Carey Set to Sing National Anthem at 2027 Super Bowl",
+    "link": "https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/",
+    "source": "Billboard",
+    "published": "2026-12-08T04:02:19+00:00",
+    "summary": "The performance will mark Carey’s return to the Super Bowl national anthem stage 25 years after she first sang it in 2002."
+   },
+   {
+    "title": "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s",
+    "link": "https://www.billboard.com/photos/zhang-hanrui-billboard-china-global-no-1s-1236397685/",
+    "source": "Billboard",
+    "published": "2026-12-08T04:00:39+00:00",
+    "summary": "Released on Oct. 18, Zhang’s birthday, “Baby's Horizon” wasted little time making its mark."
+   },
+   {
+    "title": "All of Hollywood Apparently Passed on Jeffrey Epstein Miniseries",
+    "link": "https://consequence.net/2026/12/jeffrey-epstein-miniseries-hollywood-passed/",
+    "source": "Consequence",
+    "published": "2026-12-08T03:59:20+00:00",
+    "summary": "\"Every single studio, streamer, network passed,\" says executive producer Adam McKay. All of Hollywood Apparently Passed on Jeffrey Epstein Miniseries Alex Young"
+   },
    {
     "title": "Mariah Carey to Sing National Anthem at Super Bowl LXI",
     "link": "https://consequence.net/2026/12/mariah-carey-to-sing-national-anthem-at-super-bowl-lxi/",
@@ -2785,25 +2836,11 @@
     "summary": "Mariah Carey is back on top of the Hot 100 with her Christmas classic, as several other holiday favorites from Wham!, Brenda Lee, Ariana Grande and Kelly Clarkson round out the top 10. Tetris Kelly: There’s a new No.1 in town and I bet you can guess which one Santa sent to the top. This […]"
    },
    {
-    "title": "Ryan Murphy & Lea Michele Already ‘Talking About’ Rachel Berry Singing Olivia Rodrigo’s Songs on ‘Glee’ Reboot",
-    "link": "https://www.billboard.com/music/music-news/ryan-murphy-rachel-berry-sing-olivia-rodrigo-glee-reboot-1236398053/",
-    "source": "Billboard",
-    "published": "2026-12-07T23:00:54+00:00",
-    "summary": "The screenwriter also revealed that the revamped show will start shooting this spring."
-   },
-   {
     "title": "NTS Launches London Festival With Atlas Sound, Still House Plants, More",
     "link": "https://pitchfork.com/story/nts-launches-london-festival-with-atlas-sound-still-house-plants-more/",
     "source": "Pitchfork",
     "published": "2026-12-07T22:42:37+00:00",
     "summary": "Also catch Heavensouls, Helen, Klein, Merzbow, and Vashti Bunyan at venues across the city in April"
-   },
-   {
-    "title": "Lil Nas X Is Coming for the Dance Floor in New Music Teaser: ‘OK I’m Ready’",
-    "link": "https://www.billboard.com/music/rb-hip-hop/lil-nas-x-new-music-teaser-dreamboy-1236397887/",
-    "source": "Billboard",
-    "published": "2026-12-07T22:31:03+00:00",
-    "summary": "Dreamboy 2027."
    },
    {
     "title": "The White Lotus’s Final Season Might Feature an “All-Stars” Cast",
@@ -2888,13 +2925,6 @@
     "source": "Pitchfork",
     "published": "2026-12-07T19:29:16+00:00",
     "summary": "She’d postponed a chunk of her North American tour to open for Charli xcx"
-   },
-   {
-    "title": "Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
-    "link": "https://consequence.net/2026/12/mark-lanegan-seattle-tribute-concerts-josh-homme-dave-gahan/",
-    "source": "Consequence",
-    "published": "2026-12-07T19:10:15+00:00",
-    "summary": "The Paramount Theatre shows will feature Soulsavers as the house band, with a rotating cast of Lanegan’s friends and collaborators. Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More Alex Krinsky"
    },
    {
     "title": "Cleo Reed, Kelly Moran, & More Artists Protest Pioneer Works After Palantir Party",
@@ -3156,25 +3186,11 @@
     "summary": "Britische Schauspielerin an neuen 007-Regisseur: \"Irgendwelche Bösewichte in der Größe einer 1,63 Meter großen Frau?\""
    },
    {
-    "title": "Carinthischer Sommer 2027 mit Beethoven, Bernstein und viel Literatur",
-    "link": "https://www.derstandard.at/story/3000000352979/carinthischer-sommer-2027-mit-beethoven-bernstein-und-viel-literatur?ref=rss",
-    "source": "Der Standard",
-    "published": "2026-12-07T10:46:38+00:00",
-    "summary": "Mit 96 Prozent Auslastung heuer geht Nadja Kayali 2027 unter dem Motto \"rundherum und weiter\" ins vierte Jahr ihrer Intendanz beim Carinthischen Sommer"
-   },
-   {
     "title": "Tributes paid after 10cc legend and music video pioneer Kevin Godley dies, aged 81: “A true Pop visionary who touched so many great records”",
     "link": "https://www.nme.com/news/music/tributes-paid-10cc-legend-music-video-pioneer-kevin-godley-dies-aged-81-3977958",
     "source": "NME",
     "published": "2026-12-07T09:57:56+00:00",
     "summary": "He co-wrote classic songs like ‘Cry’, and helped make the music videos for The Police's ‘Every Breath You Take’, Duran Duran's ‘Girls on Film’ and more The post Tributes paid after 10cc legend and music video pioneer Kevin Godley dies, aged 81: “A true Pop visionary who touched so many great records"
-   },
-   {
-    "title": "Kevin Godley, 10cc Drummer and Founding Member, Dead at 81",
-    "link": "https://www.rollingstone.com/music/music-news/kevin-godley-10cc-obituary-1235670736/",
-    "source": "Rolling Stone",
-    "published": "2026-12-07T08:16:21+00:00",
-    "summary": "The English musician also directed music videos for Duran Duran, Elton John, the Police, and Frankie Goes to Hollywood"
    },
    {
     "title": "‘She baptised us all’: the debt Björk – and half of Iceland – owes to this ‘miraculous’ chorister",
@@ -3214,6 +3230,41 @@
   ],
   "art": [
    {
+    "title": "Jeanne Pruett, Grand Ole Opry Star Behind ‘Satin Sheets,’ Dies at 91",
+    "link": "https://www.nytimes.com/2026/12/08/arts/jeanne-pruett-dead.html",
+    "source": "The New York Times",
+    "published": "2026-12-08T05:32:18+00:00",
+    "summary": "Ms. Pruett was also an accomplished songwriter and a member of the Grand Ole Opry for more than five decades."
+   },
+   {
+    "title": "ALBUM-Adventkalender, Tür 8: Wenn das Dorf die Welt spiegelt",
+    "link": "https://www.derstandard.at/story/3000000350642/album-adventkalender-tuer-8-wenn-das-dorf-die-welt-spiegelt?ref=rss",
+    "source": "Der Standard",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "In seinem jüngsten Roman \"Querfeldein\" lässt der Schweizer Autor Alex Capus einen Gasthof an der Grenze zum Treffpunkt verschiedener Temperamente und zum Widerstandsnest werden"
+   },
+   {
+    "title": "Vermland designs modular flat-pack cabinetry system using Autodesk Fusion",
+    "link": "https://www.dezeen.com/2026/12/08/vermland-flat-pack-cabinetry-system-autodesk-fusion/",
+    "source": "Dezeen",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "Copenhagen-based Vermland has developed a modular flat-pack cabinetry system that can be adapted to individual projects. The post Vermland designs modular flat-pack cabinetry system using Autodesk Fusion appeared first on Dezeen ."
+   },
+   {
+    "title": "At Kennedy Center Honors, Trump Celebrates the Arts and His Court Win",
+    "link": "https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html",
+    "source": "The New York Times",
+    "published": "2026-12-08T04:54:48+00:00",
+    "summary": "The president noted how his repair plan could now move forward as he attended the awards show that recognized five celebrated American artists."
+   },
+   {
+    "title": "When Acting Means Refusing to Fake It",
+    "link": "https://www.nytimes.com/2026/12/07/movies/pedro-pascal-behemoth-cello.html",
+    "source": "The New York Times",
+    "published": "2026-12-08T04:53:56+00:00",
+    "summary": "In their commitment to a role, actors have tackled skills like figure skating and helicopter flying. The results can include banged-up bodies and Oscar nominations."
+   },
+   {
     "title": "Leader of Canadian Museum for Human Rights resigns amid scandal over Palestine exhibition",
     "link": "https://www.theartnewspaper.com/2026/12/07/isha-khan-resigns-leader-canadian-museum-human-rights-palestine-exhibition-scandal",
     "source": "The Art Newspaper",
@@ -3226,13 +3277,6 @@
     "source": "The Art Newspaper",
     "published": "2026-12-08T02:45:57+00:00",
     "summary": "As freelancing becomes more prevalent in the art world, working artists face financial risks that the country's social safety net is not prepared to meet"
-   },
-   {
-    "title": "At Kennedy Center Honors, Trump Celebrates the Arts and His Court Win",
-    "link": "https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html",
-    "source": "The New York Times",
-    "published": "2026-12-08T02:30:06+00:00",
-    "summary": "The president noted how his repair plan could now move forward as he attended the awards show that recognized five celebrated American artists."
    },
    {
     "title": "Leonardo DiCaprio, Clavicular, Playboy Bunnies, and More: It’s Wet Paint at Miami Basel!",
@@ -3352,20 +3396,6 @@
     "source": "ARTnews",
     "published": "2026-12-07T18:51:42+00:00",
     "summary": "His work with long, sustained tones can reconfigure conceptions of time."
-   },
-   {
-    "title": "La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91",
-    "link": "https://www.nytimes.com/2026/12/06/arts/music/la-monte-young-dead.html",
-    "source": "The New York Times",
-    "published": "2026-12-07T18:45:56+00:00",
-    "summary": "He and his droning Theater of Eternal Music ensemble emerged from influences that included blues, jazz, cowboy tunes, Mormon hymns and Hindustani music."
-   },
-   {
-    "title": "Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More",
-    "link": "https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html",
-    "source": "The New York Times",
-    "published": "2026-12-07T18:40:15+00:00",
-    "summary": "Timothée Chalamet, his cast mates and his director, Denis Villeneuve were overlooked. The surprises included a strong showing by Olivia Wilde."
    },
    {
     "title": "Vandal Scratches Baroque Painting with Key at Italian Museum",
@@ -3529,13 +3559,6 @@
     "summary": "Britische Schauspielerin an neuen 007-Regisseur: \"Irgendwelche Bösewichte in der Größe einer 1,63 Meter großen Frau?\""
    },
    {
-    "title": "Carinthischer Sommer 2027 mit Beethoven, Bernstein und viel Literatur",
-    "link": "https://www.derstandard.at/story/3000000352979/carinthischer-sommer-2027-mit-beethoven-bernstein-und-viel-literatur?ref=rss",
-    "source": "Der Standard",
-    "published": "2026-12-07T10:46:38+00:00",
-    "summary": "Mit 96 Prozent Auslastung heuer geht Nadja Kayali 2027 unter dem Motto \"rundherum und weiter\" ins vierte Jahr ihrer Intendanz beim Carinthischen Sommer"
-   },
-   {
     "title": "Wo die Kunst Pirouetten dreht",
     "link": "https://www.monopol-magazin.de/tanz-kunsthalle-mannheim",
     "source": "Monopol",
@@ -3620,13 +3643,6 @@
     "summary": "Türchen auf, Film ab: 7. Dezember Daniel Völzke Mon, 12/07/2026 - 06:53"
    },
    {
-    "title": "Occupancy analytics help to create offices that are “worth the commute”",
-    "link": "https://www.dezeen.com/2026/12/07/framery-office-occupancy-industry/",
-    "source": "Dezeen",
-    "published": "2026-12-07T05:00:00+00:00",
-    "summary": "Integrating occupancy analytics and digital signage into office interiors can offer designers and office managers a smarter way to deal with the unpredictability of accommodating hybrid work schedules. The post Occupancy analytics help to create offices that are “worth the commute” appeared first on"
-   },
-   {
     "title": "Composer La Monte Young, Cornerstone of Minimal Music and Immersive Art, Dies at 91",
     "link": "https://news.artnet.com/art-world/la-monte-young-dead-2846011",
     "source": "Artnet",
@@ -3649,6 +3665,13 @@
    }
   ],
   "gaming": [
+   {
+    "title": "Sega Explains The \"Biggest Factors\" When Selecting Character Collabs For Sonic Racing: CrossWorlds",
+    "link": "https://www.nintendolife.com/news/2026/12/sega-explains-the-biggest-factors-when-selecting-character-collabs-for-sonic-racing-crossworlds",
+    "source": "Nintendo Life",
+    "published": "2026-12-08T04:30:00+00:00",
+    "summary": "\"We're always looking for ways to capture what makes each IP special\". Sonic Racing: CrossWorlds is now into its second year of DLC and it seems like there are almost no limits when it comes to crossovers and collaborations. Read the full article on nintendolife.com"
+   },
    {
     "title": "Onimusha: Way Of The Sword Slices Past Two Million Sales Worldwide",
     "link": "https://www.nintendolife.com/news/2026/12/onimusha-way-of-the-sword-slices-past-two-million-sales-worldwide",
@@ -3937,13 +3960,6 @@
     "summary": "Namin' and shamin' the programs holding you back."
    },
    {
-    "title": "UK Charts: Rayman Makes An Honest Start, But It's Not Enough To Trouble The Big Boys",
-    "link": "https://www.nintendolife.com/news/2026/12/uk-charts-rayman-makes-an-honest-start-but-its-not-enough-to-trouble-the-big-boys",
-    "source": "Nintendo Life",
-    "published": "2026-12-07T17:30:00+00:00",
-    "summary": "The Legend of Rayman. After a week away, the latest look at the UK charts is in, and it's a familiar picture at the top of the table. Naturally, Grand Theft Auto 6 is still the fairest of them all, followed by EA Sports FC 27 , Ocarina of Time , Switch Sports Resort and Mario Kart World (in the exac"
-   },
-   {
     "title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
     "link": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
     "source": "GamesIndustry.biz",
@@ -4093,6 +4109,34 @@
   ],
   "pop": [
    {
+    "title": "Jon Stewart Slams Nvidia CEO Jensen Huang and Performs ‘Oppenheimer’-Inspired AI Monologue: It May ‘Destroy the World,’ But We ‘Have Quarterly Earnings Reports to Think About’",
+    "link": "https://variety.com/2026/tv/news/jon-stewart-daily-show-jensen-huang-nvidia-oppenheimer-1236968472/",
+    "source": "Variety",
+    "published": "2026-12-08T05:14:27+00:00",
+    "summary": "On Monday night’s episode of “The Daily Show,” Jon Stewart once again took aim at Nvidia CEO Jensen Huang, this time focusing on the ousted-then-reinstated exec’s recent congressional hearing. “The country still finds itself immersed in the scandal of one video founder Jensen Huang, who runs a trill"
+   },
+   {
+    "title": "‘Reagan can go to hell’: the riveting film revealing the fierce and furious side of archbishop Desmond Tutu",
+    "link": "https://www.theguardian.com/film/2026/dec/08/reagan-fierce-furious-archbishop-desmond-tutu-apartheid-south-africa",
+    "source": "The Guardian",
+    "published": "2026-12-08T05:00:50+00:00",
+    "summary": "He was a man of the cloth, devoted to his family. But as a trove of never-before-seen footage shows, Tutu was also a vehement, aggressive ‘man of steel’ – ready to lay down his life in the fight to end apartheid in South Africa In 1984, Desmond Tutu travelled to the White House for an audience with "
+   },
+   {
+    "title": "ALBUM-Adventkalender, Tür 8: Wenn das Dorf die Welt spiegelt",
+    "link": "https://www.derstandard.at/story/3000000350642/album-adventkalender-tuer-8-wenn-das-dorf-die-welt-spiegelt?ref=rss",
+    "source": "Der Standard",
+    "published": "2026-12-08T05:00:00+00:00",
+    "summary": "In seinem jüngsten Roman \"Querfeldein\" lässt der Schweizer Autor Alex Capus einen Gasthof an der Grenze zum Treffpunkt verschiedener Temperamente und zum Widerstandsnest werden"
+   },
+   {
+    "title": "Harrison Ford On Leaving Acting: “When I’m Gone, I’ll Be Retired”",
+    "link": "https://deadline.com/2026/12/harrison-ford-retiring-acting-1237243936/",
+    "source": "Deadline",
+    "published": "2026-12-08T04:03:36+00:00",
+    "summary": "Harrison Ford is not thinking about leaving the acting world anytime soon, following a long and prosperous career. The Star Wars and Indiana Jones star was recently honored with the Legendary Actor award and revealed what it meant to him to be called a legend. “I suppose it means that you don’t have"
+   },
+   {
     "title": "Super Bowl LXI: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup",
     "link": "https://deadline.com/2026/12/super-bowl-lxi-mariah-carey-national-anthem-lainey-wilson-john-legend-1237243873/",
     "source": "Deadline",
@@ -4135,25 +4179,11 @@
     "summary": "Mariah Carey will perform the National Anthem at Super Bowl LXI, taking place on February 14, 2027, at SoFi Stadium in Inglewood, California. The announcement was made during Monday Night Football and marks a return to the Super Bowl field for Carey, who sang “The Star-Spangled Banner” at the Louisi"
    },
    {
-    "title": "George R.R. Martin’s 10-Episode Sci-Fi Series Is a Thriller From Start to Finish",
-    "link": "https://collider.com/nightflyers-george-rr-martin-sci-fi-thriller/",
-    "source": "Collider",
-    "published": "2026-12-08T02:52:12+00:00",
-    "summary": "George R.R. Martin's lesser-known sci-fi horror series Nightflyers was adapted by SYFY a year before Game of Thrones' controversial finale."
-   },
-   {
     "title": "As Kennedy Center Honors Shifts To Sports Arena After Closure, Donald Trump Insists Arts Institution Was “Dead,” But That His Administration Saved It",
     "link": "https://deadline.com/2026/12/trump-kennedy-center-closure-3-1237243782/",
     "source": "Deadline",
     "published": "2026-12-08T02:38:56+00:00",
     "summary": "Donald Trump arrived on the red carpet on Monday for a very different Kennedy Center Honors. For the first time, the ceremony was not being held at the arts institution on the banks of the Potomac, as it remains closed in advance of renovations, but instead was held at the much larger Capital One Ar"
-   },
-   {
-    "title": "81 Years Later, John Wayne's WWII Drama Is Still His Greatest War Movie",
-    "link": "https://collider.com/john-wayne-they-were-expendable-best-ww2-movie-tubi-streaming-free-december-2026/",
-    "source": "Collider",
-    "published": "2026-12-08T02:38:12+00:00",
-    "summary": "John Ford directed John Wayne in 1945's They Were Expendable, a WWII film that dramatized early US involvement in the war, now streaming free on Tubi."
    },
    {
     "title": "Adam McKay Says His Jeffrey Epstein TV Series Was Rejected By ‘Every Single’ Studio, Streamer and Network: ‘There Is a Minefield of Subjects In Hollywood You Have to Avoid’",
@@ -4177,39 +4207,11 @@
     "summary": "The Hollywood Reporter's executive editor of awards coverage provides his latest assessment of the race overall — and ranks the contenders in all 24 categories."
    },
    {
-    "title": "Brandon Sanderson Officially Expands His Bestselling Fantasy Universe This Week",
-    "link": "https://collider.com/brandon-sanderson-the-fires-of-december-cosmere-release/",
-    "source": "Collider",
-    "published": "2026-12-08T02:15:12+00:00",
-    "summary": "Brandon Sanderson officially expands his Cosmere universe with the hardcover release of The Fires of December on December 8."
-   },
-   {
-    "title": "31 Years Later, Mel Gibson’s Best Picture Winner Heads to HBO Max This Winter",
-    "link": "https://collider.com/mel-gibson-streaming-on-pluto-historical-epic-braveheart/",
-    "source": "Collider",
-    "published": "2026-12-08T02:11:12+00:00",
-    "summary": "Mel Gibson pulled double duty as actor and director in one of the most iconic war epics of all time, Braveheart."
-   },
-   {
-    "title": "3 Elite Prime Video Series to Binge This Week (Dec 7-Dec 11)",
-    "link": "https://collider.com/prime-video-shows-binge-week-december-7-2026/",
-    "source": "Collider",
-    "published": "2026-12-08T02:11:12+00:00",
-    "summary": "Nikita, Freaks and Geeks, and Secret Level make up our list of the best shows to binge on Prime Video this week."
-   },
-   {
     "title": "‘The Gilded Age’s Gladys Is “Channeling Her Inner Big Bertha” Says Carrie Coon, & Taissa Farmiga Calls The Comparison “A Compliment”",
     "link": "https://deadline.com/2026/12/the-gilded-age-taissa-farmiga-mini-bertha-season-4-1237242898/",
     "source": "Deadline",
     "published": "2026-12-08T01:58:32+00:00",
     "summary": "Gladys Russell (Taissa Farmiga) has definitely embraced her elevated position in society as well as her place in the Russell family as of the sixth episode of The Gilded Age Season 4, in which she appears more like her mother than she ever has before, much to her brother’s chagrin. Following George "
-   },
-   {
-    "title": "Netflix Officially Removes All 5 Seasons of One of the Greatest Historical Action Series Ever Made",
-    "link": "https://collider.com/the-last-kingdom-netflix-removal-all-five-seasons-december-2026/",
-    "source": "Collider",
-    "published": "2026-12-08T01:45:12+00:00",
-    "summary": "Netflix is removing all five seasons of Alexander Dreymon's acclaimed historical action series The Last Kingdom from its US streaming library."
    },
    {
     "title": "Jeff Bridges Starred In A Failed Hollywood Remake Of One Of The Best '80s Thrillers",
@@ -4224,20 +4226,6 @@
     "source": "Deadline",
     "published": "2026-12-08T01:33:16+00:00",
     "summary": "As the end looms for the current Congress, Donald Trump tonight seemed confident that the proposed federal film and TV tax incentive would become law, eventually. Praising the merits of “divided government” as Democrats prepare to take over both the House of Representatives and Senate next month, th"
-   },
-   {
-    "title": "'High Potential' Has Failed To Solve Its Biggest Problem for 2 Seasons",
-    "link": "https://collider.com/high-potentials-biggest-problem-is-one-it-cant-really-solve/",
-    "source": "Collider",
-    "published": "2026-12-08T01:24:12+00:00",
-    "summary": "High Potential will risk losing viewers if it keeps dragging out the Roman Sinquerra storyline as it heads into Season 3."
-   },
-   {
-    "title": "After James Gunn’s DC Exit, This 6-Season DC Show Is Flying Into Apple TV’s Top 10",
-    "link": "https://collider.com/supergirl-cw-apple-tv-top-10-dc-james-gunn/",
-    "source": "Collider",
-    "published": "2026-12-08T01:18:12+00:00",
-    "summary": "The Supergirl television series is currently racing up Apple TV’s charts, introducing fans to Melissa Benoist’s take on the Maid of Might."
    },
    {
     "title": "Who’s to Blame for Los Angeles’ Production Crisis?",
@@ -4296,13 +4284,6 @@
     "summary": "Emmy Rossum received her second Golden Globe nomination this morning, for her portrayal of FBI Agent Alice Black in Hulu’s Furious. The Elizabeth Meriwether crime drama series was recently renewed for a second season, which Rossum confirms will begin shooting in a few weeks. To celebrate her nod for"
    },
    {
-    "title": "Kate O’Flynn Explains How Christmas Came Early With Golden Globe Nominations For Her Roles In ‘Widow’s Bay’ And ‘Tender Loving Care’",
-    "link": "https://deadline.com/2026/12/kate-o-flynn-golden-globes-widows-bay-tender-loving-care-1237243697/",
-    "source": "Deadline",
-    "published": "2026-12-08T00:06:22+00:00",
-    "summary": "Last night, actress Kate O’Flynn was at the British Independent Film Awards in London, where she took the stage with her co-stars from Tender Loving Care to accept the award for Best Ensemble. Today was even better; despite the horrors of an early start, O’Flynn was stunned to see her name on the Go"
-   },
-   {
     "title": "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
     "link": "https://variety.com/2026/tv/news/culinary-class-wars-season-3-team-based-january-premiere-1236967509/",
     "source": "Variety",
@@ -4315,13 +4296,6 @@
     "source": "Variety",
     "published": "2026-12-08T00:00:00+00:00",
     "summary": "Imax has promoted its China CEO Daniel Manwaring to managing director, Asia-Pacific. He takes charge of the company’s business across a broader swath of the region and keeps running its Chinese operation. His new territories are Southeast Asia, South Korea, Australia and New Zealand. There he will w"
-   },
-   {
-    "title": "Blizzard’s Franchise Chief Holly Longdale on ‘World of Warcraft: Forever’ Launch Success, Allowing Community Demand to Drive ‘Time Bubble’ Updates",
-    "link": "https://variety.com/2026/gaming/news/world-of-warcraft-forever-updates-future-holly-longdale-1236967159/",
-    "source": "Variety",
-    "published": "2026-12-08T00:00:00+00:00",
-    "summary": "Since “World of Warcraft: Forever” launched last month, there have been more than 15 million characters created, more than 1.4 billion quests completed and more than 71 million parties formed within the Blizzard Entertainment-created game, according to the Xbox-owned company. The stats prove that th"
    },
    {
     "title": "Kate O’Flynn Absolutely Knows She’s Having a Breakout Moment, and “20 Years of Hard Graft in Subsidized Theater” Prepared Her For It",
@@ -4506,6 +4480,13 @@
     "summary": "The non-profit event space has cancelled its annual Press Play festival after over 30 exhibitors pulled out A Brooklyn non-profit venue is facing backlash after hosting a holiday party for the data company Palantir . The live music and art exhibition space Pioneer Works has seen events cancelled inc"
    },
    {
+    "title": "Golden Globes 2027: full list of nominations",
+    "link": "https://www.theguardian.com/film/2026/dec/07/golden-globes-2027-full-list-of-nominations",
+    "source": "The Guardian",
+    "published": "2026-12-07T14:37:12+00:00",
+    "summary": "All the nominees for the first big awards ceremony of the year, due to take place on 10 January, the 84th edition of the film and television gongs The Odyssey leads the pack with nine as Digger scores a surprise two Peter Bradshaw: Christopher Nolan’s The Odyssey takes command of awards season with "
+   },
+   {
     "title": "Golden Globe nominations 2027: The Odyssey leads the pack with nine as Digger unearths a surprise pair",
     "link": "https://www.theguardian.com/film/2026/dec/07/golden-globe-nominations-2027-the-odyssey-you-can-see-everything",
     "source": "The Guardian",
@@ -4574,13 +4555,6 @@
     "source": "Der Standard",
     "published": "2026-12-07T10:51:40+00:00",
     "summary": "Britische Schauspielerin an neuen 007-Regisseur: \"Irgendwelche Bösewichte in der Größe einer 1,63 Meter großen Frau?\""
-   },
-   {
-    "title": "Carinthischer Sommer 2027 mit Beethoven, Bernstein und viel Literatur",
-    "link": "https://www.derstandard.at/story/3000000352979/carinthischer-sommer-2027-mit-beethoven-bernstein-und-viel-literatur?ref=rss",
-    "source": "Der Standard",
-    "published": "2026-12-07T10:46:38+00:00",
-    "summary": "Mit 96 Prozent Auslastung heuer geht Nadja Kayali 2027 unter dem Motto \"rundherum und weiter\" ins vierte Jahr ihrer Intendanz beim Carinthischen Sommer"
    }
   ],
   "cycling": [
@@ -4979,8 +4953,8 @@
   ]
  },
  "feed_status": {
-  "ok": 112,
-  "total": 119,
+  "ok": 111,
+  "total": 118,
   "failed": [
    {
     "section": "austria",
@@ -5036,7 +5010,7 @@
     "url": "https://www.bikeradar.com/feed",
     "ok": false,
     "items": 0,
-    "error": "HTTP 406"
+    "error": "HTTP 404"
    }
   ]
  }

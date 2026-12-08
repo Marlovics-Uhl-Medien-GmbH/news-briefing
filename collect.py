@@ -379,6 +379,91 @@ def fetch_weather(target_date):
     return out
 
 
+KOTTKE_FEED = "https://feeds.kottke.org/main"
+
+
+def kottke_month_posts(sess, year, month):
+    """Posts listed on a kottke.org monthly archive page (https://kottke.org/YY/MM/)."""
+    yy, mm = f"{year % 100:02d}", f"{month:02d}"
+    url = f"https://kottke.org/{yy}/{mm}/"
+    r = sess.get(url, timeout=TIMEOUT, headers={"Accept": "text/html,*/*"})
+    if r.status_code != 200:
+        return url, [], f"HTTP {r.status_code}"
+    page = r.text
+    pat = re.compile(
+        r'<a[^>]+href="((?:https?://(?:www\.)?kottke\.org)?/' + yy + "/" + mm
+        + r'/[^"#?]+)"[^>]*>(.*?)</a>', re.S | re.I)
+    posts, seen = [], set()
+    matches = list(pat.finditer(page))
+    for i, m in enumerate(matches):
+        nxt = matches[i + 1].start() if i + 1 < len(matches) else len(page)
+        link = m.group(1)
+        if link.startswith("/"):
+            link = "https://kottke.org" + link
+        link = link.replace("http://", "https://").replace("://www.", "://")
+        title = clean(m.group(2), 200)
+        if link in seen or len(title) < 8 or title.lower() in ("permalink", "link", "more"):
+            continue
+        seen.add(link)
+        context = clean(page[m.end():min(nxt, m.end() + 3000)], 300)
+        posts.append({"title": title, "link": link, "summary": context,
+                      "month": datetime(year, month, 1).strftime("%B %Y")})
+    return url, posts, ""
+
+
+def fetch_kottke(now):
+    """kottke.org: 10 newest feed entries plus 10 random archive posts.
+
+    Fetched here because the Claude routine's shell cannot reach kottke.org."""
+    import random
+    sess = session()
+    out = {"latest": [], "archive": [], "status": {}}
+    try:
+        r = sess.get(KOTTKE_FEED, timeout=TIMEOUT)
+        if r.status_code != 200:
+            raise RuntimeError(f"HTTP {r.status_code}")
+        d = feedparser.parse(r.content)
+        items = []
+        for e in d.entries:
+            pub = e.get("published_parsed")
+            link = (e.get("link") or "").strip()
+            title = clean(e.get("title"), 300)
+            if not pub or not link or not title:
+                continue
+            t = datetime(*pub[:6], tzinfo=timezone.utc)
+            if t < now - timedelta(days=21) or t > now + timedelta(hours=1):
+                continue  # skips old posts that were only re-published
+            items.append({"title": title, "link": link, "published": t.isoformat(),
+                          "summary": clean(e.get("summary") or e.get("content", [{}])[0].get("value", ""), 300)})
+        items.sort(key=lambda x: x["published"], reverse=True)
+        out["latest"] = items[:10]
+        out["status"]["feed"] = f"ok, {len(items)} recent entries"
+    except Exception as ex:  # noqa: BLE001
+        out["status"]["feed"] = str(ex)[:120]
+
+    rng = random.Random()
+    last = (now.astimezone(VIENNA).replace(day=1) - timedelta(days=1))
+    months, tried, logs = set(), 0, []
+    while len(out["archive"]) < 10 and tried < 6:
+        y = rng.randint(1998, last.year)
+        mth = rng.randint(1, 12 if y < last.year else last.month)
+        if (y, mth) in months:
+            continue
+        months.add((y, mth))
+        tried += 1
+        try:
+            url, posts, err = kottke_month_posts(sess, y, mth)
+        except Exception as ex:  # noqa: BLE001
+            logs.append(f"{y}-{mth:02d}: {str(ex)[:80]}")
+            continue
+        logs.append(f"{url}: {err or str(len(posts)) + ' posts'}")
+        good = [p for p in posts if len(p["summary"]) >= 40] or posts
+        rng.shuffle(good)
+        out["archive"].extend(good[:4][: 10 - len(out["archive"])])
+    out["status"]["archive"] = logs
+    return out
+
+
 def main():
     now = datetime.now(timezone.utc)
     vienna = now.astimezone(VIENNA)
@@ -394,6 +479,7 @@ def main():
     news, statuses = collect_news(now)
     trends = {geo: fetch_trends(geo, now) for geo in ("AT", "GB", "US")}
     weather = fetch_weather(target.isoformat())
+    kottke = fetch_kottke(now)
 
     ok = sum(1 for s in statuses if s["ok"])
     payload = {
@@ -404,6 +490,7 @@ def main():
         "weather": weather,
         "trends": trends,
         "news": news,
+        "kottke": kottke,
         "feed_status": {"ok": ok, "total": len(statuses), "failed": [s for s in statuses if not s["ok"]]},
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -412,6 +499,7 @@ def main():
     print(f"feeds ok {ok}/{len(statuses)}; items per section {counts}")
     print("trends fresh:", {g: t["fresh"] for g, t in trends.items()})
     print("weather ok:", {p: bool(w) for p, w in weather.items()})
+    print("kottke:", len(kottke["latest"]), "latest,", len(kottke["archive"]), "archive,", kottke["status"])
     return 0
 
 

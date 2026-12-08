@@ -156,7 +156,6 @@ FEEDS = {
         ("The Guardian", "https://www.theguardian.com/film/rss"),
         ("The Guardian", "https://www.theguardian.com/tv-and-radio/rss"),
         ("The Guardian", "https://www.theguardian.com/culture/rss"),
-        ("Collider", "https://collider.com/feed/"),
         ("SlashFilm", "https://www.slashfilm.com/feed/"),
         ("The A.V. Club", "https://www.avclub.com/rss"),
         ("Der Standard", "https://www.derstandard.at/rss/kultur"),

@@ -393,21 +393,34 @@ def kottke_month_posts(sess, year, month):
     pat = re.compile(
         r'<a[^>]+href="((?:https?://(?:www\.)?kottke\.org)?/' + yy + "/" + mm
         + r'/[^"#?]+)"[^>]*>(.*?)</a>', re.S | re.I)
-    posts, seen = [], set()
+    date_re = re.compile(r"^(?:[A-Z][a-z]{2} \d{1,2}, \d{4}|older posts|newer posts|permalink|link|more)$", re.I)
     matches = list(pat.finditer(page))
+    by_link = {}
     for i, m in enumerate(matches):
-        nxt = matches[i + 1].start() if i + 1 < len(matches) else len(page)
         link = m.group(1)
         if link.startswith("/"):
             link = "https://kottke.org" + link
         link = link.replace("http://", "https://").replace("://www.", "://")
-        title = clean(m.group(2), 200)
-        if link in seen or len(title) < 8 or title.lower() in ("permalink", "link", "more"):
-            continue
-        seen.add(link)
-        context = clean(page[m.end():min(nxt, m.end() + 3000)], 300)
-        posts.append({"title": title, "link": link, "summary": context,
-                      "month": datetime(year, month, 1).strftime("%B %Y")})
+        if re.search(r"^\d+/?$", link.split(f"/{yy}/{mm}/", 1)[1] if f"/{yy}/{mm}/" in link else ""):
+            continue  # pagination ("Older posts")
+        nxt = matches[i + 1].start() if i + 1 < len(matches) else len(page)
+        text = clean(m.group(2), 200)
+        context = clean(page[m.end():min(nxt, m.end() + 3000)], 400)
+        context = re.sub(r"^(?:by Jason Kottke\s*·?\s*)?(?:gift link\s*)?", "", context)
+        context = re.split(r"\s(?:Fave\s*·|Tags?:|Share\s*·|×\s)", context)[0].strip()
+        post = by_link.setdefault(link, {"title": "", "link": link, "summary": "",
+                                         "month": datetime(year, month, 1).strftime("%B %Y")})
+        if text and not date_re.match(text) and len(text) >= 8 and len(text) > len(post["title"]):
+            post["title"] = text
+        if len(context) > len(post["summary"]):
+            post["summary"] = context[:300]
+    posts = []
+    for post in by_link.values():
+        if not post["title"]:
+            first = re.split(r"(?<=[.!?…])\s", post["summary"], maxsplit=1)[0]
+            post["title"] = first[:120].rstrip(" .")
+        if len(post["title"]) >= 8:
+            posts.append(post)
     return url, posts, ""
 
 

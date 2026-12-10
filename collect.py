@@ -164,7 +164,6 @@ FEEDS = {
         ("Escape Collective", "https://escapecollective.com/feed/"),
         ("The Radavist", "https://theradavist.com/feed/"),
         ("Bikepacking.com", "https://bikepacking.com/feed/"),
-        ("Cyclingnews", "https://www.cyclingnews.com/feeds.xml"),
         ("VeloNews", "https://velo.outsideonline.com/feed/"),
         ("road.cc", "https://road.cc/rss"),
         ("BikeRadar", "https://www.bikeradar.com/feed"),

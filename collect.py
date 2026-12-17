@@ -476,6 +476,87 @@ def fetch_kottke(now):
     return out
 
 
+WIKI_API = "https://en.wikipedia.org/w/api.php"
+WIKI_SUMMARY = "https://en.wikipedia.org/api/rest_v1/page/summary/"
+WIKI_SOURCES = [
+    "Wikipedia:Unusual articles",
+    "Wikipedia:Unusual articles/Mathematics and numbers",
+    "Wikipedia:Unusual articles/Language",
+    "List of paradoxes",
+    "List of eponymous laws",
+    "List of cognitive biases",
+]
+
+
+def wiki_candidates(sess, page, log):
+    """Article titles linked from a Wikipedia page (main namespace only)."""
+    r = sess.get(WIKI_API, params={"action": "parse", "page": page, "prop": "links",
+                                   "format": "json", "formatversion": "2"}, timeout=TIMEOUT)
+    if r.status_code != 200:
+        log.append(f"{page}: HTTP {r.status_code}")
+        return []
+    links = r.json().get("parse", {}).get("links", [])
+    titles = [l["title"] for l in links if l.get("ns") == 0 and l.get("exists", True)]
+    log.append(f"{page}: {len(titles)} links")
+    return titles
+
+
+def wiki_summary(sess, title):
+    r = sess.get(WIKI_SUMMARY + requests.utils.quote(title.replace(" ", "_"), safe=""), timeout=TIMEOUT)
+    if r.status_code != 200:
+        return None
+    j = r.json()
+    extract = clean(j.get("extract"), 400)
+    link = (j.get("content_urls") or {}).get("desktop", {}).get("page")
+    if j.get("type") != "standard" or len(extract) < 80 or not link:
+        return None
+    return {"title": j.get("title") or title, "link": link,
+            "description": clean(j.get("description"), 120), "summary": extract}
+
+
+def safe_call(fn, *a):
+    try:
+        return fn(*a)
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def fetch_wikipedia(now):
+    """Quirky Wikipedia articles ("rabbit holes"): ~15 candidates with title, exact URL and
+    lead-paragraph summary, picked at random from curated 'unusual' pages.
+
+    Fetched here because the Claude routine cannot fetch Wikipedia unattended."""
+    import random
+    sess = session()
+    rng = random.Random()
+    out = {"items": [], "status": []}
+    pool = []
+    sources = WIKI_SOURCES[:]
+    rng.shuffle(sources)
+    for page in sources[:4]:
+        try:
+            titles = wiki_candidates(sess, page, out["status"])
+        except Exception as ex:  # noqa: BLE001
+            out["status"].append(f"{page}: {str(ex)[:80]}")
+            continue
+        rng.shuffle(titles)
+        pool.extend((page, t) for t in titles[:12])
+    seen, picks = set(), []
+    for page, t in pool:
+        if t not in seen:
+            seen.add(t)
+            picks.append((page, t))
+    rng.shuffle(picks)
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        results = list(ex.map(lambda pt: (pt[0], safe_call(wiki_summary, sess, pt[1])), picks[:40]))
+    for page, item in results:
+        if item and len(out["items"]) < 15:
+            item["list"] = page
+            out["items"].append(item)
+    out["status"].append(f"{len(out['items'])} usable articles")
+    return out
+
+
 def main():
     now = datetime.now(timezone.utc)
     vienna = now.astimezone(VIENNA)
@@ -492,6 +573,7 @@ def main():
     trends = {geo: fetch_trends(geo, now) for geo in ("AT", "GB", "US")}
     weather = fetch_weather(target.isoformat())
     kottke = fetch_kottke(now)
+    wikipedia = fetch_wikipedia(now)
 
     ok = sum(1 for s in statuses if s["ok"])
     payload = {
@@ -503,6 +585,7 @@ def main():
         "trends": trends,
         "news": news,
         "kottke": kottke,
+        "wikipedia": wikipedia,
         "feed_status": {"ok": ok, "total": len(statuses), "failed": [s for s in statuses if not s["ok"]]},
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -512,6 +595,7 @@ def main():
     print("trends fresh:", {g: t["fresh"] for g, t in trends.items()})
     print("weather ok:", {p: bool(w) for p, w in weather.items()})
     print("kottke:", len(kottke["latest"]), "latest,", len(kottke["archive"]), "archive,", kottke["status"])
+    print("wikipedia:", len(wikipedia["items"]), "articles,", wikipedia["status"])
     return 0
 
 

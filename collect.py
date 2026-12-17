@@ -510,6 +510,9 @@ def wiki_summary(sess, title):
     link = (j.get("content_urls") or {}).get("desktop", {}).get("page")
     if j.get("type") != "standard" or len(extract) < 80 or not link:
         return None
+    if re.search(r"massacre|murder|shooting|suicide|rape|sexual abuse|terroris|genocide|holocaust|\\bkilled\\b",
+                 j.get("title", "") + " " + extract, re.I):
+        return None  # keep the rabbit holes light
     return {"title": j.get("title") or title, "link": link,
             "description": clean(j.get("description"), 120), "summary": extract}
 

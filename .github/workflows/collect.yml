@@ -44,4 +44,23 @@ jobs:
           git config user.name "briefing-bot"
           git config user.email "briefing-bot@users.noreply.github.com"
           git add data/briefing.json
-          git diff --cached --quiet || (git commit -m "Update briefing data" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Update briefing data"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 10
+            done
+          fi
+
+      # Fails the run (GitHub then sends a failure e-mail) if the data in the
+      # repository is older than 14 hours, so a silent stop is noticed at once.
+      - name: Check data freshness
+        run: |
+          python - <<'PY'
+          import json, sys
+          from datetime import datetime, timezone, timedelta
+          d = json.load(open("data/briefing.json", encoding="utf-8"))
+          age = datetime.now(timezone.utc) - datetime.fromisoformat(d["generated_at"])
+          print(f"briefing.json age: {age}")
+          sys.exit(1 if age > timedelta(hours=14) else 0)
+          PY

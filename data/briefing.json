@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T05:22:27.294098+00:00",
- "generated_vienna": "2026-12-21 06:22",
+ "generated_at": "2026-12-21T05:33:36.063655+00:00",
+ "generated_vienna": "2026-12-21 06:33",
  "run": "morning",
  "weather_date": "2026-12-21",
  "weather": {
@@ -59,7 +59,7 @@
     "icon": "cloudy"
    },
    "min_c": 6.0,
-   "max_c": 10.5,
+   "max_c": 10.1,
    "source": "Bright Sky (DWD)"
   },
   "Villach": {
@@ -209,45 +209,23 @@
     },
     {
      "term": "russland",
-     "traffic": "5000+",
+     "traffic": "1000+",
      "published": "2026-12-20T22:50:00+00:00",
      "news": [
       {
-       "title": "Explosion in Serbien: US-Geheimdienste verdächtigen Moskau",
+       "title": "Verkehr lahmgelegt: Kiew behält Krim-Brücke im Visier",
        "source": "ORF",
-       "url": "https://orf.at/stories/3451540/"
+       "url": "https://orf.at/stories/3451584/"
       },
       {
-       "title": "Explosion in Sprengstofffabrik: Wer der Ukraine hilft, wird zur Zielscheibe",
-       "source": "DIE ZEIT",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/russland-putin-serbien-explosion-sprengstofffabrik-ukraine-krieg"
+       "title": "Angriff auf Krim-Brücke: Verkehr laut Ukraine \"vollständig zum Stillstand gekommen\"",
+       "source": "Der Standard",
+       "url": "https://www.derstandard.at/jetzt/livebericht/3000000355167/krim-bruecke-von-ukraine-mit-drohnen-und-raketen-angegriffen"
       },
       {
-       "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
-       "source": "tagesschau.de",
-       "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html"
-      }
-     ]
-    },
-    {
-     "term": "lotto ziehung",
-     "traffic": "1000+",
-     "published": "2026-12-20T22:20:00+00:00",
-     "news": [
-      {
-       "title": "Lotto-Dreifach-Jackpot: Es geht um 3,1 Millionen Euro",
-       "source": "5 Minuten",
-       "url": "https://www.5min.at/oesterreich/5202612201928/lotto-dreifach-jackpot-es-geht-um-31-millionen-euro/"
-      },
-      {
-       "title": "3 Millionen Euro zu gewinnen: Die Lottozahlen vom 19. Dezember",
-       "source": "FOCUS online",
-       "url": "https://www.focus.de/panorama/lotto/3-millionen-euro-zu-gewinnen-die-lottozahlen-vom-19-dezember_23db7b0e-f21a-4064-9b78-db3b60ae18fd.html"
-      },
-      {
-       "title": "Lottozahlen 19.12.26: So lauten die Gewinnzahlen zur Ziehung am Samstag",
-       "source": "swp.de",
-       "url": "https://www.swp.de/panorama/lottozahlen-heute-am-19-12-26-das-sind-die-gewinnzahlen-zur-ziehung-am-samstag-79853005.html"
+       "title": "Ukrainische Angriffe legen Verkehr auf Krim-Brücke lahm",
+       "source": "DiePresse.com",
+       "url": "https://www.diepresse.com/41566797/ukrainische-angriffe-legen-verkehr-auf-krim-bruecke-lahm"
       }
      ]
     },
@@ -316,6 +294,28 @@
        "url": "https://www.razonysaber.com/en/2026/laliga/rayo-malaga-match-report-december-20-2026/"
       }
      ]
+    },
+    {
+     "term": "sport1",
+     "traffic": "200+",
+     "published": "2026-12-20T21:50:00+00:00",
+     "news": [
+      {
+       "title": "Bühne gestürmt - Halbnackte Frauen protestieren im „Doppelpass“",
+       "source": "Kronen Zeitung",
+       "url": "https://www.krone.at/4420803"
+      },
+      {
+       "title": "Protest-Aktion in Live-TV-Sendung \"Doppelpass\"",
+       "source": "oe24",
+       "url": "https://www.oe24.at/a/protest-aktion-in-live-tv-sendung-doppelpass-900143342"
+      },
+      {
+       "title": "\"Bitte keine Gewalt!\" – Halbnackte Frauen stürmen Fußball-Sendung im Live-TV",
+       "source": "Heute",
+       "url": "https://www.heute.at/s/halbnackte-frauen-stuermen-fussball-sendung-im-live-tv-120299374"
+      }
+     ]
     }
    ]
   },
@@ -323,28 +323,6 @@
    "fresh": true,
    "attempt": 1,
    "items": [
-    {
-     "term": "andrew scott",
-     "traffic": "1000+",
-     "published": "2026-12-21T04:40:00+00:00",
-     "news": [
-      {
-       "title": "Andrew Scott & Olivia Colman’s New R-Rated Drama Removed From 768 Theaters",
-       "source": "ScreenRant",
-       "url": "https://screenrant.com/elsinore-box-office-theater-removal-week-5/"
-      },
-      {
-       "title": "Pedro Pascal’s Awards Season Contender Removed From 1,800 Theaters as ‘Doomsday’ Dominates",
-       "source": "Collider",
-       "url": "https://collider.com/pedro-pascal-behemoth-removed-from-1800-theaters-box-office/"
-      },
-      {
-       "title": "Andrew Scott's R-Rated Movie Officially Expands to 970+ Theaters After Scoring Big With Audiences",
-       "source": "IMDb",
-       "url": "https://www.imdb.com/news/ni66161401/?ref_=ttnw_art_perm"
-      }
-     ]
-    },
     {
      "term": "nepal vs kuwait",
      "traffic": "200+",
@@ -378,14 +356,36 @@
        "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
       },
       {
-       "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
+       "title": "Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop | Alexis Petridis",
        "source": "The Guardian",
-       "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92"
+       "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-four-seasons-tribute"
       },
       {
        "title": "Frankie Valli, 92, Hospitalized in Los Angeles amid Ongoing Health Concerns: Report",
        "source": "People.com",
        "url": "https://people.com/frankie-valli-92-hospitalized-in-los-angeles-amid-ongoing-health-concerns-12373963"
+      }
+     ]
+    },
+    {
+     "term": "sean dyche",
+     "traffic": "100+",
+     "published": "2026-12-21T04:20:00+00:00",
+     "news": [
+      {
+       "title": "Sean Dyche tipped to become next manager of club in huge danger",
+       "source": "talkSPORT",
+       "url": "https://talksport.com/football/4779111/sean-dyche-tipped-next-ipswich-manager-gary-oneil/"
+      },
+      {
+       "title": "‘Call him’ – Pundit backs early favourite to take Town job",
+       "source": "Suffolk News",
+       "url": "https://www.suffolknews.co.uk/ipswich/sport/call-him-pundit-backs-early-favourite-to-take-town-job-9496379/"
+      },
+      {
+       "title": "Sean Dyche is 'front-runner' to be next Ipswich Town manager - Expert",
+       "source": "Football Insider",
+       "url": "https://www.footballinsider247.com/premier-league-news/sean-dyche-is-front-runner-to-be-next-ipswich-town-manager-expert"
       }
      ]
     },
@@ -444,14 +444,14 @@
        "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/"
       },
       {
-       "title": "Lance Henriksen, star of 'Aliens' and 'Millennium,' dead at 86",
-       "source": "WLOS",
-       "url": "https://wlos.com/news/entertainment/lance-henriksen-star-of-aliens-and-millennium-dead-at-86"
+       "title": "Lance Henriksen, veteran actor in ‘Aliens’ and ‘Millennium,’ dies at 86",
+       "source": "KCRA",
+       "url": "https://www.kcra.com/article/lance-henriksen-actor-alien-millennium-tarzan-dead/74755255"
       },
       {
-       "title": "Lance Henriksen, actor in ‘Alien’ franchise and TV’s ‘Millennium,’ dies at 86",
-       "source": "Entertainment Weekly",
-       "url": "https://ew.com/lance-henriksen-alien-franchise-millennium-dies-at-86-12401457"
+       "title": "Lance Henriksen, Disney’s Kerchak and Mass Effect’s Admiral Hackett, Dies at 86",
+       "source": "www.voiceoverherald.com",
+       "url": "https://www.voiceoverherald.com/lance-henriksen-dies-kerchak-admiral-hackett-voice/"
       }
      ]
     },
@@ -522,24 +522,24 @@
      ]
     },
     {
-     "term": "white",
-     "traffic": "200+",
+     "term": "king charles christmas speech location",
+     "traffic": "100+",
      "published": "2026-12-21T01:30:00+00:00",
      "news": [
       {
-       "title": "Democratic women have the yips about a White House run",
-       "source": "CNN",
-       "url": "https://www.cnn.com/2026/12/20/politics/2028-presidential-race-democratic-women"
+       "title": "King's Christmas message to come from Highgrove for first time",
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o"
       },
       {
-       "title": "Poll: Is America ready for a female president?",
-       "source": "Politico",
-       "url": "https://www.politico.com/news/2026/12/16/poll-woman-president-2028-democrats-01213480"
+       "title": "King Charles to give Christmas message from Highgrove home for first time",
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time"
       },
       {
-       "title": "Poll: Half of Voters Say Woman Could Be Elected President",
-       "source": "Newser",
-       "url": "https://www.newser.com/story/401989/poll-finds-more-voters-say-us-would-accept-female-president.html"
+       "title": "King to deliver Christmas speech from private Highgrove home for first time",
+       "source": "Sky News",
+       "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
       }
      ]
     }
@@ -550,9 +550,114 @@
    "attempt": 1,
    "items": [
     {
-     "term": "jazzy davidson",
+     "term": "jeremiah fears",
      "traffic": "200+",
-     "published": "2026-12-21T05:00:00+00:00",
+     "published": "2026-12-21T05:20:00+00:00",
+     "news": [
+      {
+       "title": "Spurs Pelicans Basketball",
+       "source": "Corsicana Daily Sun",
+       "url": "https://www.corsicanadailysun.com/sports/national_sports/spurs-pelicans-basketball/image_12abacc2-17c0-5d30-9385-42d8426d60b6.html"
+      },
+      {
+       "title": "Spurs Cavaliers Basketball",
+       "source": "Bluefield Daily Telegraph",
+       "url": "https://www.bdtonline.com/sports/national_sports/spurs-cavaliers-basketball/image_5b0b2559-2b32-5ff3-8252-e04c3662f128.html"
+      },
+      {
+       "title": "Bulls Spurs Basketball",
+       "source": "Idaho Press",
+       "url": "https://www.idahopress.com/sports/national/bulls-spurs-basketball/image_32ed6f4c-1508-5d81-b1d6-6f54d7b317da.html"
+      }
+     ]
+    },
+    {
+     "term": "janelle brown",
+     "traffic": "200+",
+     "published": "2026-12-21T05:20:00+00:00",
+     "news": [
+      {
+       "title": "‘Sister Wives’: Janelle Brown Says She Didn’t Tell Ex Kody About Event Honoring Their Late Son Garrison",
+       "source": "People.com",
+       "url": "https://people.com/sister-wives-janelle-brown-didnt-tell-kody-brown-event-late-son-12393573"
+      },
+      {
+       "title": "Sister Wives’ Janelle Brown Recalls ‘1st Thoughts’ After Son Garrison’s Death: ‘He Was Struggling’",
+       "source": "Us Weekly",
+       "url": "https://www.usmagazine.com/entertainment/news/sister-wives-janelle-recalls-thoughts-after-garrison-died/"
+      },
+      {
+       "title": "What did Janelle Brown first think after son Garrison's death? Sister Wives star shares emotional response",
+       "source": "The Economic Times",
+       "url": "https://m.economictimes.com/world/us/what-did-janelle-brown-first-think-after-son-garrisons-death-sister-wives-star-shares-emotional-response/articleshow/136744992.cms"
+      }
+     ]
+    },
+    {
+     "term": "pike",
+     "traffic": "500+",
+     "published": "2026-12-21T05:10:00+00:00",
+     "news": [
+      {
+       "title": "Christa Pike’s sister reveals lasting injuries after botched execution",
+       "source": "NewsNation",
+       "url": "https://www.newsnationnow.com/crime/christa-pike-sister-injuries-botched-execution-nerve-damage/"
+      },
+      {
+       "title": "Christa Pike survived a botched execution. Now her lawyers and Tennessee are fighting over who gets to evaluate her",
+       "source": "CNN",
+       "url": "https://www.cnn.com/2026/12/15/us/christa-pike-hearing"
+      },
+      {
+       "title": "Christa Pike's attorneys fight restrictions on mental healthcare access after botched execution",
+       "source": "ABC News - Breaking News, Latest News and Videos",
+       "url": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690"
+      }
+     ]
+    },
+    {
+     "term": "pge power outage",
+     "traffic": "200+",
+     "published": "2026-12-21T05:10:00+00:00",
+     "news": [
+      {
+       "title": "Power outage affects several PG&E customers in San Francisco",
+       "source": "NBC Bay Area",
+       "url": "https://www.nbcbayarea.com/news/local/power-outage-san-francisco-pge/4193824/"
+      },
+      {
+       "title": "SF says kicking out PG&E could lower bills. PG&E says it’ll cost $22.5B",
+       "source": "SFGATE",
+       "url": "https://www.sfgate.com/bayarea/article/san-francisco-pge-takeover-22580564.php"
+      }
+     ]
+    },
+    {
+     "term": "brad bird",
+     "traffic": "2000+",
+     "published": "2026-12-21T05:10:00+00:00",
+     "news": [
+      {
+       "title": "‘Ray Gunn’ Sets New Rotten Tomatoes Audience Score Record For Brad Bird",
+       "source": "Forbes",
+       "url": "https://www.forbes.com/sites/timlammers/2026/12/19/ray-gunn-sets-new-rotten-tomatoes-audience-score-record-for-brad-bird/"
+      },
+      {
+       "title": "‘Ray Gunn’ Rockets onto Netflix with Barrage of Character Posters & New Pics",
+       "source": "Animation Magazine",
+       "url": "https://www.animationmagazine.net/2026/12/ray-gunn-rockets-onto-netflix-with-barrage-of-character-posters-new-pics/"
+      },
+      {
+       "title": "‘Ray Gunn’ Review: Welcome to the Future",
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html"
+      }
+     ]
+    },
+    {
+     "term": "saniyah hall",
+     "traffic": "200+",
+     "published": "2026-12-21T05:10:00+00:00",
      "news": [
       {
        "title": "Ranking the 10 best freshmen in women's college basketball so far",
@@ -568,6 +673,28 @@
        "title": "How USC Women’s Basketball Has Rebounded Since South Carolina Loss",
        "source": "Sports Illustrated",
        "url": "https://www.si.com/college/usc/basketball/usc-trojans-womens-basketball-rebounded-since-south-carolina-gamecocks-loss"
+      }
+     ]
+    },
+    {
+     "term": "내일 날씨",
+     "traffic": "500+",
+     "published": "2026-12-21T05:00:00+00:00",
+     "news": [
+      {
+       "title": "올해 ‘화이트 크리스마스’ 없다...주말 서울 영하 10도 한파",
+       "source": "조선일보",
+       "url": "https://www.chosun.com/national/transport-environment/2026/12/21/YPKIVUAAWND6XDCU3N6NT5OY64/"
+      },
+      {
+       "title": "[날씨] 아침 기온 낮아 추워‥풍랑·너울 유의",
+       "source": "MBC 뉴스",
+       "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001990_37012.html"
+      },
+      {
+       "title": "전국 아침 추위 이어져…곳곳에 비·눈 소식",
+       "source": "연합뉴스",
+       "url": "https://www.yna.co.kr/view/AKR20261221003100034"
       }
      ]
     },
@@ -594,24 +721,24 @@
      ]
     },
     {
-     "term": "내일 날씨",
-     "traffic": "500+",
+     "term": "reno weather",
+     "traffic": "200+",
      "published": "2026-12-21T05:00:00+00:00",
      "news": [
       {
-       "title": "영하권 추위 이어져… 동해·경남은 아침까지 눈·비",
-       "source": "Chosunbiz",
-       "url": "https://biz.chosun.com/topics/topics_social/2026/12/20/AQ7QV4TTWNF4JKGVHFLC6OFBYY/"
+       "title": "Bad weather in Bologna puts the Reno and Savena rivers on watch",
+       "source": "inITALY",
+       "url": "https://www.initaly.it/en/articolo/maltempo-a-bologna-reno-e-savena-sotto-osservazione-48504"
       },
       {
-       "title": "밤 긴 동짓날 아침 서울이 부산만큼 ‘따뜻’…53년만에 처음",
-       "source": "동아일보",
-       "url": "https://www.donga.com/news/Society/article/all/20261221/135237186/1"
+       "title": "Orange alert in Calabria and Basilicata - travel tips",
+       "source": "KarloBag.eu",
+       "url": "https://karlobag.eu/en/travel/orange-weather-alert-for-calabria-and-basilicata-heavy-rain-thunderstorms-and-pr-39xsa/"
       },
       {
-       "title": "낮 최고기온 1~9도‥곳곳 약한 비·눈",
-       "source": "MBC 뉴스",
-       "url": "https://imnews.imbc.com/replay/2026/nw930/article/10002007_36996.html"
+       "title": "Bad weather, rain, and snow are on the way in Italy: an orange alert is in effect today for Friuli-Venezia Giulia and Emilia-Romagna. Schools are closed in Campania",
+       "source": "jiji press",
+       "url": "https://jen.jiji.com/partners/adnkronos/20261221KRONOS-202612121861170012_eng/"
       }
      ]
     },
@@ -634,123 +761,6 @@
        "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
        "source": "NFL.com",
        "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games"
-      }
-     ]
-    },
-    {
-     "term": "nfl playoff odds",
-     "traffic": "10000+",
-     "published": "2026-12-21T04:50:00+00:00",
-     "news": [
-      {
-       "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
-       "source": "ESPN",
-       "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15"
-      },
-      {
-       "title": "Examining AFC North Playoff Picture After Week 15",
-       "source": "CBS Sports",
-       "url": "https://www.cbssports.com/watch/general/video/examining-afc-north-playoff-picture-after-week-15"
-      },
-      {
-       "title": "Jaguars, Panthers clinch their divisions in Week 15 while Cowboys, 4 other teams were eliminated from playoff contention",
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nfl/breaking-news/article/jaguars-panthers-clinch-their-divisions-in-week-15-while-cowboys-4-other-teams-were-eliminated-from-playoff-contention-002203808.html"
-      }
-     ]
-    },
-    {
-     "term": "síndrome respiratorio de oriente medio",
-     "traffic": "200+",
-     "published": "2026-12-21T04:50:00+00:00",
-     "news": [
-      {
-       "title": "China confirma los primeros casos de MERS desde 2015; hay al menos una persona muerta",
-       "source": "CNN en Español",
-       "url": "https://cnnespanol.cnn.com/2026/12/20/salud/china-casos-mers-muerto-trax"
-      },
-      {
-       "title": "La OMS confirma tres casos del coronavirus MERS en China: ¿qué se sabe de él?",
-       "source": "El Espectador",
-       "url": "https://www.elespectador.com/salud/la-oms-confirma-tres-casos-del-coronavirus-mers-en-china-que-se-sabe-de-el/"
-      },
-      {
-       "title": "Detectan tres casos de la \"gripe del camello\", un coronavirus con una letalidad del 36%",
-       "source": "Antena 3 Noticias",
-       "url": "https://www.antena3.com/noticias/mundo/detectan-tres-casos-gripe-camello-coronavirus-letalidad-36_202612196b26d200182d56027db4f630.html"
-      }
-     ]
-    },
-    {
-     "term": "baba miller",
-     "traffic": "200+",
-     "published": "2026-12-21T04:40:00+00:00",
-     "news": [
-      {
-       "title": "LAC starts Garland, Sanders, Ingram, Miller, Lopez",
-       "source": "NBC Sports",
-       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/lac-starts-garland-sanders-ingram-miller-lopez"
-      },
-      {
-       "title": "Clippers' Baba Miller: Starting versus Pacers",
-       "source": "CBS Sports",
-       "url": "https://www.cbssports.com/fantasy/basketball/news/clippers-baba-miller-starting-versus-pacers/"
-      }
-     ]
-    },
-    {
-     "term": "xcel power outage",
-     "traffic": "200+",
-     "published": "2026-12-21T04:40:00+00:00",
-     "news": [
-      {
-       "title": "Colorado weather: Planned power outages to impact nearly 12,000 customers in Boulder, Jefferson counties",
-       "source": "The Denver Post",
-       "url": "https://www.denverpost.com/2026/12/20/denver-weather-wind-xcel-power-outages/"
-      },
-      {
-       "title": "Xcel Energy plans power shutoff for 11,800 customers because of Monday’s high winds",
-       "source": "KDVR",
-       "url": "https://kdvr.com/news/local/xcel-energy-plans-power-shutoff-for-11800-customers-because-of-mondays-high-winds/"
-      },
-      {
-       "title": "Xcel plans power shutoff Monday to reduce wildfire risk",
-       "source": "9News",
-       "url": "https://www.9news.com/article/weather/weather-impact/xcel-warns-of-possible-power-shutoffs-monday-to-reduce-wildfire-risk/73-a9a1575f-57e5-4d3e-a988-c5dec75526c6"
-      }
-     ]
-    },
-    {
-     "term": "meg ryan",
-     "traffic": "200+",
-     "published": "2026-12-21T04:40:00+00:00",
-     "news": [
-      {
-       "title": "Meg Ryan Haircuts That Just Didn't Work For The Icon",
-       "source": "Glam",
-       "url": "https://www.glam.com/2334275/meg-ryan-haircuts-didnt-work-for-icon/"
-      }
-     ]
-    },
-    {
-     "term": "nfl standings lions",
-     "traffic": "20000+",
-     "published": "2026-12-21T04:30:00+00:00",
-     "news": [
-      {
-       "title": "The NFC North standings look a lot different after Sunday night’s Lions vs. Vikings game",
-       "source": "Pride Of Detroit",
-       "url": "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/185602/lions-playoff-picture-sunday-night-football-nfc-north-wild-card-standings-week-15"
-      },
-      {
-       "title": "Lions clinching scenarios: How Detroit can earn playoff berth in Week 15",
-       "source": "The Detroit News",
-       "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/19/nfl-playoff-picture-how-the-detroit-lions-can-clinch-a-playoff-spot/93296131007/"
-      },
-      {
-       "title": "How Packers Win, Bears Loss Impact Detroit Lions Playoff Odds",
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/nfl/lions/onsi/how-packers-win-bears-loss-impact-detroit-lions-playoff-odds"
       }
      ]
     }
@@ -851,6 +861,27 @@
     "summary": "Eine Kritik an den fragwürdigen Begründungen der derzeitigen Unterfangen zur weltweiten Aufrüstung."
    },
    {
+    "title": "ÖVP-Finanzlandesrat Kasser über Hergovich: „Schwierig“",
+    "link": "https://kurier.at/chronik/niederoesterreich/noe-interview-anton-kasser-oevp-schulden-hergovich/403214460",
+    "source": "Kurier",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "ÖVP-Finanzlandesrat Anton Kasser hat die größten Baustellen im Land zu bewältigen – und ärgert sich über den SPÖ-Chef."
+   },
+   {
+    "title": "Warnung: Diese Weihnachtsbräuche können Haustiere gefährden",
+    "link": "https://kurier.at/freizeit/hund-katze-weihnachten-gefahr-deko-kerze-pflanze-gift-birkenzucker-reitl-zoodoc/403213711",
+    "source": "Kurier",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "Der KURIER-Tiercoach erklärt, worauf Halter zu den Feiertagen achten sollten."
+   },
+   {
+    "title": "Nach der Flut: Millionenprojekt soll St. Pölten künftig schützen",
+    "link": "https://kurier.at/chronik/niederoesterreich/hochwasser-nadelbach-pernkopf-stadler-oevp-spoe/403214150",
+    "source": "Kurier",
+    "published": "2026-12-21T05:00:00+00:00",
+    "summary": "Die Überschwemmungen vor zwei Jahren haben gezeigt, wie gefährlich der Nadelbach werden kann. Nun wird der Hochwasserschutz ausgebaut."
+   },
+   {
     "title": "Designerin Elva Blau: „Schmuckstücke sind wie Düfte“ [premium]",
     "link": "https://www.diepresse.com/41556083/designerin-elva-blau-schmuckstuecke-sind-wie-duefte",
     "source": "Die Presse",
@@ -893,6 +924,20 @@
     "summary": "Die aus Russland stammende Kunsthistorikerin und Kuratorin Ekaterina Degot (68) hat sich in den acht Jahren ihrer Intendanz beim steirischen herbst selten ein Blatt vor den Mund genommen. Das tut sie auch ein Jahr vor ihrem Ausscheiden aus dieser Position im APA-Interview nicht."
    },
    {
+    "title": "Wo Rapid auch noch Erster und Salzburg in der Bundesliga am besten ist",
+    "link": "https://kurier.at/sport/fussball/rapid-salzburg-bundesliga-herbstmeister-winterkoenig-thalhammer/403214537",
+    "source": "Kurier",
+    "published": "2026-12-21T04:45:00+00:00",
+    "summary": "Rapid ist so effizient wie kaum ein anderer Klub in Europa und hat die Marktwerte seiner Spieler gesteigert. In einem Punkt ist Salzburg noch besser."
+   },
+   {
+    "title": "Pflegeverein SMIR: „Leichte Hoffnung auf Rettung“",
+    "link": "https://kurier.at/chronik/wien/pflegeverein-smir-leichte-hoffnung-auf-rettung/403214456",
+    "source": "Kurier",
+    "published": "2026-12-21T04:45:00+00:00",
+    "summary": "Der gemeinnützige Pflegeverein SMIR hat dem Fonds Soziales Wien ein Konzept zur Umstrukturierung vorgelegt. Bezirksvertretung für Aufrechterhalten der Förderung."
+   },
+   {
     "title": "Zur Sonne, Brüder, Schwestern, Mütter nach: Steyr!",
     "link": "https://www.falter.at/seuchenkolumne/20261221/zur-sonne-brueder-schwestern-muetter-nach-steyr",
     "source": "Falter",
@@ -914,20 +959,6 @@
     "summary": "Die Salzburger Futsalkicker verloren das Heimspiel nach einer Pausenführung klar gegen Spitzenreiter Liberta Legion. Der Aufstieg rückt in weite Ferne."
    },
    {
-    "title": "Ein Viertel der Österreicher glaubt an eine „geheime Weltregierung“",
-    "link": "https://kurier.at/politik/inland/oeaw-weltregierung-umfrage-wissenschaft-wissenschaftsfeindlichkeit/403213809",
-    "source": "Kurier",
-    "published": "2026-12-21T04:30:00+00:00",
-    "summary": "Österreich vertraut der Wissenschaft so stark wie kaum je zuvor, nur die Skepsis zur KI steigt."
-   },
-   {
-    "title": "Geheimregierung und KI-Fakes: Das Land im Kontrollverlust",
-    "link": "https://kurier.at/meinung/leitartikel/ki-deepfaktes-umfrage-geheime-regierung-akademie-der-wissenschaften/403214546",
-    "source": "Kurier",
-    "published": "2026-12-21T04:30:00+00:00",
-    "summary": "Österreich vertraut der Wissenschaft – und doch sieht sich jeder Vierte von geheimen Mächten regiert. Das ist ein Denkzettel für die Regierenden."
-   },
-   {
     "title": "Explosion in Serbien: Wie das Bundesheer helfen soll",
     "link": "https://kurier.at/politik/ausland/serbien-baric-explosion-hilfe-sabotage/403213810",
     "source": "Kurier",
@@ -942,25 +973,11 @@
     "summary": "Dem Präsidenten der Akademie der Wissenschaften, Heinz Faßmann, geben die Ergebnisse der Umfrage zu denken, er sieht Wissensvermittlung als beständige „Sisyphusarbeit, die wir machen müssen“."
    },
    {
-    "title": "Mehr als jeder Vierte glaubt an „geheime Weltregierung“",
-    "link": "https://kurier.at/politik/inland/wissenschaftsbarometer-akademie-der-wissenschaften-weltverschwoerung-ki-fakes/403214554",
+    "title": "Geheimregierung und KI-Fakes: Das Land im Kontrollverlust",
+    "link": "https://kurier.at/meinung/leitartikel/ki-deepfaktes-umfrage-geheime-regierung-akademie-der-wissenschaften/403214546",
     "source": "Kurier",
     "published": "2026-12-21T04:30:00+00:00",
-    "summary": "Österreich interessiert sich sehr für Wissenschaft und vertraut ihr. Zugleich zeigt sich eine tiefe Bruchlinie bei Verschwörungsdenken und KI."
-   },
-   {
-    "title": "Eine Aktie mit mehr als 3.000 Prozent Gewinn in diesem Jahr",
-    "link": "https://kurier.at/wirtschaft/aktie-gewinn-geldanlage-boerse-spacex-zulieferer-chips-solar/403214569",
-    "source": "Kurier",
-    "published": "2026-12-21T04:30:00+00:00",
-    "summary": "Das Papier des deutschen Maschinenbauunternehmens ist heuer nach einem Auftrag von Elon Musks SpaceX so richtig abgehoben. Jetzt noch einzusteigen, gilt als sehr spekulativ."
-   },
-   {
-    "title": "Millionenpleite eines bekannten Spezialisten für sauberes Trinkwasser",
-    "link": "https://kurier.at/wirtschaft/millionenpleite-eines-bekannten-spezialisten-fuer-sauberes-trinkwasser/403214553",
-    "source": "Kurier",
-    "published": "2026-12-21T04:30:00+00:00",
-    "summary": "Das Unternehmen soll fortgeführt und saniert werden."
+    "summary": "Österreich vertraut der Wissenschaft – und doch sieht sich jeder Vierte von geheimen Mächten regiert. Das ist ein Denkzettel für die Regierenden."
    },
    {
     "title": "Figlmüller & Co.: Das sind die längsten Warteschlangen Wiens",
@@ -989,13 +1006,6 @@
     "source": "Der Standard",
     "published": "2026-12-21T04:00:00+00:00",
     "summary": "Bis 2040 könnten deutlich weniger Menschen Österreich Skigebiete besuchen, zeigt eine Erhebung. Nur 100 Tage entscheiden über das Geschäft der Seilbahnen. Die Branche will gegensteuern"
-   },
-   {
-    "title": "Best of both worlds: Die Top 5 Spa-Hotels mit guter Küche",
-    "link": "https://kurier.at/leben/essen-trinken/top-5-spa-hotel-kueche/403213769",
-    "source": "Kurier",
-    "published": "2026-12-21T04:00:00+00:00",
-    "summary": "Wellness für Körper und Seele, Genuss für den Gaumen: Diese fünf Spa-Hotels verbinden wohltuende Auszeiten mit ausgezeichneter Küche."
    },
    {
     "title": "Wien sammelt die meisten Pfandflaschen",
@@ -1209,6 +1219,27 @@
    }
   ],
   "world": [
+   {
+    "title": "Death toll in coastal town in western Ecuador battered by El Niño rises to 19 as more victims are located",
+    "link": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict",
+    "source": "Euronews",
+    "published": "2026-12-21T05:31:37+00:00",
+    "summary": "The death toll from the latest wave of torrential rains and flash floods stood at nine, but authorities uncovered another 10 bodies on Sunday. Local officials have warned that the death toll may continue to climb."
+   },
+   {
+    "title": "Zwei Schiffe in Straße von Hormus getroffen",
+    "link": "https://www.derstandard.at/story/3000000355263/zwei-schiffe-in-strasse-von-hormus-getroffen?ref=rss",
+    "source": "Der Standard",
+    "published": "2026-12-21T05:30:10+00:00",
+    "summary": "Auf beiden Schiffen ist Feuer ausgebrochen, Informationen über Verletzte gibt es keine. Der Brand ist mittlerweile gelöscht"
+   },
+   {
+    "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "link": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-21T05:20:53+00:00",
+    "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris."
+   },
    {
     "title": "Christmas shopping: Which European countries are set to spend more this year?",
     "link": "https://www.euronews.com/2026/12/21/christmas-shopping-which-european-countries-are-set-to-spend-more-this-year",
@@ -1651,13 +1682,6 @@
     "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips."
    },
    {
-    "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-    "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-21T01:19:57+00:00",
-    "summary": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January."
-   },
-   {
     "title": "Netflix France helps digitize diary and music scores of Adèle Hugo, daughter of author Victor Hugo",
     "link": "https://www.lemonde.fr/en/culture/article/2026/12/21/netflix-france-helps-digitize-diary-and-music-scores-of-adele-hugo-daughter-of-author-victor-hugo_6809201_30.html",
     "source": "Le Monde",
@@ -1684,20 +1708,6 @@
     "source": "Die Zeit",
     "published": "2026-12-21T01:00:17+00:00",
     "summary": "Sonja Eichwede schlägt im Streit über die Prüfung eines Verbotsverfahrens einen Kompromiss vor. Die AfD müsse nicht Teil der Arbeitsgruppe sein, sagt die SPD-Politikerin."
-   },
-   {
-    "title": "Brisante Wende im griechischen Abhörskandal",
-    "link": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
-    "source": "Tagesschau",
-    "published": "2026-12-21T00:58:49+00:00",
-    "summary": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Max Pompl."
-   },
-   {
-    "title": "Mutmaßliche russische Sabotage: Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-    "link": "https://www.zeit.de/politik/deutschland/2026-12/russische-sabotage-infrastruktur-gru-serbien-thomas-roewekamp-agnieszka-brugger",
-    "source": "Die Zeit",
-    "published": "2026-12-21T00:53:27+00:00",
-    "summary": "Nach den Explosionen in Serbien dringt der Vorsitzende des Verteidigungsausschusses auf ein gemeinsames Lagezentrum. Die Grünen sehen die Rüstungsindustrie gefährdet."
    }
   ],
   "web": [
@@ -4811,188 +4821,188 @@
   ],
   "archive": [
    {
-    "title": "Why isn’t the sky blue?",
-    "link": "https://kottke.org/12/07/why-isnt-the-sky-blue",
-    "summary": "This segment of the most recent episode of Radiolab about color is super interesting. It seems that people haven’t always seen colors in the same way we do today. What is the color of honey, and “faces pale with fear”? If you’re Homer—one of the most influential poets in human history—that color is ",
-    "month": "July 2012"
+    "title": "Halt and Catch Fire season four starts Aug 19th",
+    "link": "https://kottke.org/17/06/halt-and-catch-fire-season-four-starts-aug-19th",
+    "summary": "The fourth (and sadly final) season of Halt and Catch Fire starts this August. The show has followed a core cast through the personal computer revolution, through the rise of online service companies, and into Silicon Valley. As teased last season , the action in this final season focuses on the Wor",
+    "month": "June 2017"
    },
    {
-    "title": "NYC locations of Annie Hall, then and now",
-    "link": "https://kottke.org/12/07/nyc-locations-of-annie-hall-then-and-now",
-    "summary": "Scouting NY takes a look at some filming locations used by Woody Allen for Annie Hall to see how they’ve changed in the past 36 years . The most unexpected thing about looking at old photos of NYC is how many fewer trees there were than there are now. (via ★spavis ) Annie Hall movies NYC Woody Allen",
-    "month": "July 2012"
+    "title": "The view from Mars",
+    "link": "https://kottke.org/17/06/the-view-from-mars",
+    "summary": "NASA’s Opportunity rover started exploring the surface of Mars in January 2004. Its mission was supposed to last about 90 days, but over 13 years later , Opportunity is still rolling around the red planet, doing science and taking photos. Jason Major processed a few of Opportunity’s most recent snap",
+    "month": "June 2017"
    },
    {
-    "title": "Six policies economists love that politicians hate",
-    "link": "https://kottke.org/12/07/six-policies-economists-love-that-politicians-hate",
-    "summary": "A list of economic policies that, according to economists, would benefit the economy but would never fly for political reasons. Four: Eliminate all income and payroll taxes. All of them. For everyone. Taxes discourage whatever you’re taxing, but we like income, so why tax it? Payroll taxes discourag",
-    "month": "July 2012"
+    "title": "What if animals were round?",
+    "link": "https://kottke.org/17/06/what-if-animals-were-round",
+    "summary": "An outfit called Rollin’ Wild makes these fun videos imagining if animals were super round, like balloons. (via swissmiss ) video",
+    "month": "June 2017"
    },
    {
-    "title": "Can I interest you in a 24-horsepower Yoda?",
-    "link": "https://kottke.org/12/07/can-i-interest-you-in-a-24-horsepower-yoda",
-    "summary": "Ignoring the prequels (of course), how much power does Yoda put out when he’s using the Force? It’s perhaps less than you’d realize. Yoda’s greatest display of raw power in the original trilogy came when he lifted Luke’s X-Wing from the swamp. As far as physically moving objects around goes, this wa",
-    "month": "July 2012"
+    "title": "An Atlas for the End of the World",
+    "link": "https://kottke.org/17/06/an-atlas-for-the-end-of-the-world",
+    "summary": "The Atlas for the End of the World is a project started by Penn architect Richard Weller to highlight the effects of human civilization and urbanization on our planet’s biodiversity. Coming almost 450 years after the world’s first Atlas, this Atlas for the End of the World audits the status of land ",
+    "month": "June 2017"
+   },
+   {
+    "title": "Jonathan Ive profile",
+    "link": "https://kottke.org/11/03/jonathan-ive-profile",
+    "summary": "The Daily Mail has a profile of Apple’s lead designer, Jony Ive …some bits in there that I hadn’t read before, including this strange anecdote about a bad meeting that may have led to Ive’s departure to Apple: ‘We lost a great talent,’ says Grinyer. ‘We virtually created our own consultancy, Tangeri",
+    "month": "March 2011"
+   },
+   {
+    "title": "Japan’s Dark Spring",
+    "link": "https://kottke.org/11/03/japans-dark-spring",
+    "summary": "Lovely Japan-themed New Yorker cover this week by Christoph Niemann . (via stellar ) Christoph Niemann Japan The New Yorker",
+    "month": "March 2011"
+   },
+   {
+    "title": "The story of Oregon Trail",
+    "link": "https://kottke.org/11/03/the-story-of-oregon-trail",
+    "summary": "Oregon Trail is one of the most-played video games in history, and certainly one of the most popular educational games. Here’s the history of how the game was developed . Forty years and ten iterations later, the Oregon Trail has sold over 65 million copies worldwide, becoming the most widely distri",
+    "month": "March 2011"
+   },
+   {
+    "title": "kottke.org on Jeopardy",
+    "link": "https://kottke.org/11/03/kottkeorg-on-jeopardy",
+    "summary": "On Jeopardy today, a contestant named Ethan responded incorrectly to a $1000 clue with “What is kottke.org?” The best part is how disgusted the viewer is…”Are you freaking kidding me? Oh jeeezz…” Ethan, if you’re out there and if there was actually such an item, I would totally send you a kottke.org",
+    "month": "March 2011"
    },
    {
     "title": "Open post",
-    "link": "https://kottke.org/04/08/olympic-transcript-of-the-800-meter-sideways-cobblestick-shuttlerun",
-    "summary": "Olympic transcript of the 800 meter sideways cobblestick shuttlerun . I don’t think they gave the American enough coverage…",
-    "month": "August 2004"
-   },
-   {
-    "title": "Open post",
-    "link": "https://kottke.org/04/08/panel-of-experts-ranks-the-top-ten-scifi-films",
-    "summary": "Panel of experts ranks the top ten sci-fi films . Any of your top ten missing from this list?",
-    "month": "August 2004"
-   },
-   {
-    "title": "Open post",
-    "link": "https://kottke.org/04/08/bikes-against-bush-is-gearing-up-to",
-    "summary": "Bikes Against Bush is gearing up to do its thing during the RNC . Submit a message to be written by the bike; each message written will be photographed and marked on a map (using GPS).",
-    "month": "August 2004"
-   },
-   {
-    "title": "Open post",
-    "link": "https://kottke.org/04/08/washingtonienne-in-playboy",
-    "summary": "Washingtonienne in Playboy . Still waiting for hot Wonkette on Cutler action photos. NSFW, duh.",
-    "month": "August 2004"
-   },
-   {
-    "title": "Open post",
-    "link": "https://kottke.org/03/02/cdrs-that-look-like-vinyl-records",
+    "link": "https://kottke.org/00/04/carl-on-naming-your-company",
     "summary": "Translate Bluesky Mastodon Reddit Threads Email Text/SMS WhatsApp posted",
-    "month": "February 2003"
+    "month": "April 2000"
    },
    {
     "title": "Open post",
-    "link": "https://kottke.org/03/02/george-bush-meetup",
-    "summary": "Translate Bluesky Mastodon Reddit Threads Email Text/SMS WhatsApp posted",
-    "month": "February 2003"
+    "link": "https://kottke.org/00/04/sucks-piece-on-skins-is",
+    "summary": "Suck’s piece on skins is so right on it hurts me….and I thought so even before I saw that Greg had written it. I have more thoughts on how customization and user controlled interfaces on the Web are not always such a good idea, but work beckons.",
+    "month": "April 2000"
    }
   ],
   "status": {
    "feed": "ok, 60 recent entries",
    "archive": [
-    "https://kottke.org/12/07/: 50 posts",
-    "https://kottke.org/04/08/: 51 posts",
-    "https://kottke.org/03/02/: 50 posts"
+    "https://kottke.org/17/06/: 50 posts",
+    "https://kottke.org/11/03/: 50 posts",
+    "https://kottke.org/00/04/: 50 posts"
    ]
   }
  },
  "wikipedia": {
   "items": [
    {
-    "title": "Grossman–Stiglitz paradox",
-    "link": "https://en.wikipedia.org/wiki/Grossman%E2%80%93Stiglitz_paradox",
-    "description": "Economic paradox on market efficiency",
-    "summary": "The Grossman–Stiglitz Paradox is a paradox introduced by Sanford J. Grossman and Joseph Stiglitz in a joint publication in American Economic Review in 1980 that argues perfectly informationally efficient markets are an impossibility since, if prices perfectly reflected available information, there is no profit to gathering information, in which case there would be little reason to trade and market",
+    "title": "Self-serving bias",
+    "link": "https://en.wikipedia.org/wiki/Self-serving_bias",
+    "description": "Distortion to enhance self-esteem, or to see oneself overly favorably",
+    "summary": "A self-serving bias is any cognitive or perceptual process that is distorted by the need to maintain and enhance self-esteem, or the tendency to perceive oneself in an overly favorable manner. It is the belief that individuals tend to ascribe success to their own abilities and efforts, but ascribe failure to external factors. When individuals reject the validity of negative feedback, focus on thei",
+    "list": "List of cognitive biases"
+   },
+   {
+    "title": "Picture superiority effect",
+    "link": "https://en.wikipedia.org/wiki/Picture_superiority_effect",
+    "description": "Psychological phenomenon",
+    "summary": "The picture superiority effect refers to the phenomenon in which pictures and images are more likely to be remembered than words. This effect has been demonstrated in numerous experiments using different methods. It is based on the notion that \"human memory is extremely sensitive to the symbolic modality of presentation of event information.\" Explanations for the picture superiority effect are not",
+    "list": "List of cognitive biases"
+   },
+   {
+    "title": "St. Petersburg paradox",
+    "link": "https://en.wikipedia.org/wiki/St._Petersburg_paradox",
+    "description": "Paradox involving a game with repeated coin flipping",
+    "summary": "The St. Petersburg paradox or St. Petersburg lottery is a paradox involving the game of flipping a coin where the expected payoff of the lottery game is infinite but nevertheless seems to be worth only a very small amount to the participants. The St. Petersburg paradox is a situation where a naïve decision criterion that takes only the expected value into account predicts a course of action that p",
     "list": "List of paradoxes"
    },
    {
-    "title": "Gay Nigger Association of America",
-    "link": "https://en.wikipedia.org/wiki/Gay_Nigger_Association_of_America",
-    "description": "Defunct internet trolling group",
-    "summary": "The Gay Nigger Association of America (GNAA) was an Internet trolling group known for targeting several prominent websites and internet personalities, including Slashdot, Wikipedia, CNN, Barack Obama, Alex Jones, and prominent members of the blogosphere. They also released software products, and leaked screenshots and information about upcoming operating systems. In addition, they maintained a sof",
+    "title": "In Soviet Russia",
+    "link": "https://en.wikipedia.org/wiki/In_Soviet_Russia",
+    "description": "Form of joke",
+    "summary": "\"In Soviet Russia\", also called the Russian reversal, is a joke template taking the general form \"In America you do X; in Soviet Russia X does you\". Typically the American clause describes a harmless ordinary activity and the inverted Soviet form something menacing or dysfunctional, satirizing life under communist rule, or in the \"old country\". Sometimes the first clause is omitted.",
     "list": "Wikipedia:Unusual articles"
    },
    {
-    "title": "Extinction paradox",
-    "link": "https://en.wikipedia.org/wiki/Extinction_paradox",
-    "description": "",
-    "summary": "In the small wavelength limit, the total scattering cross-section of an impenetrable sphere is twice its geometrical cross-sectional area.",
+    "title": "The Green Paradox",
+    "link": "https://en.wikipedia.org/wiki/The_Green_Paradox",
+    "description": "Book by economist Hans-Werner Sinn",
+    "summary": "The Green Paradox is a controversial book by German economist, Hans-Werner Sinn, describing the observation that an environmental policy that becomes greener with the passage of time acts like an announced expropriation for the owners of fossil fuel resources, inducing them to accelerate resource extraction and hence to accelerate global warming.",
     "list": "List of paradoxes"
    },
    {
-    "title": "UK singles chart",
-    "link": "https://en.wikipedia.org/wiki/UK_singles_chart",
-    "description": "British singles sales chart",
-    "summary": "The UK singles chart is compiled by the Official Charts Company (OCC), on behalf of the British record industry, listing the top-selling singles in the United Kingdom, based upon physical sales, paid-for downloads and streaming. The Official Chart, broadcast on BBC Radio 1 and formerly MTV, is the UK music industry's recognised official measure of singles and albums popularity because it is the mo",
-    "list": "Wikipedia:Unusual articles"
-   },
-   {
-    "title": "Anomalous cosmic ray",
-    "link": "https://en.wikipedia.org/wiki/Anomalous_cosmic_ray",
-    "description": "Cosmic rays inside the heliosphere",
-    "summary": "Anomalous cosmic rays (ACRs), or the anomalous component of cosmic rays, are energetic ions of interstellar origin that are observed inside the heliosphere. Interstellar neutral atoms drift inward, become ionized by solar ultraviolet photons, electron impact, or charge exchange, are picked up by the solar wind, and are then accelerated—mainly near the solar-wind termination shock and throughout th",
+    "title": "Lucas paradox",
+    "link": "https://en.wikipedia.org/wiki/Lucas_paradox",
+    "description": "Economic observation that capital does not flow from rich to poor countries",
+    "summary": "In economics, the Lucas paradox or the Lucas puzzle is the observation that capital does not flow from developed countries to developing countries despite the fact that developing countries have lower levels of capital per worker.",
     "list": "List of paradoxes"
    },
    {
-    "title": "The O.C.",
-    "link": "https://en.wikipedia.org/wiki/The_O.C.",
-    "description": "2003 American teen drama television series",
-    "summary": "The O.C. is an American teen drama television series created by Josh Schwartz that originally aired on Fox in the United States from August 5, 2003, to February 22, 2007, with a total of four seasons consisting of 92 episodes. The series title, \"O.C.\", is an initialism of Orange County, the location in Southern California in which the series is set.",
+    "title": "Funding bias",
+    "link": "https://en.wikipedia.org/wiki/Funding_bias",
+    "description": "Tendency of a scientific study to support the interests of its funder",
+    "summary": "Funding bias, also known as sponsorship bias, funding outcome bias, funding publication bias, and funding effect, is a tendency of a scientific study to support the interests of the study's financial sponsor. This phenomenon is recognized sufficiently that researchers undertake studies to examine bias in past published studies. Funding bias has been associated, in particular, with research into ch",
+    "list": "List of cognitive biases"
+   },
+   {
+    "title": "Acosmism",
+    "link": "https://en.wikipedia.org/wiki/Acosmism",
+    "description": "Philosophical belief",
+    "summary": "Acosmism, held in contrast or equivalent to pantheism, denies the reality of the universe, seeing it as ultimately illusory. Only the infinite unmanifest Absolute is regarded as real. Conceptual versions of Acosmism are found in eastern and western philosophies.",
+    "list": "List of paradoxes"
+   },
+   {
+    "title": "Self-handicapping",
+    "link": "https://en.wikipedia.org/wiki/Self-handicapping",
+    "description": "Cognitive strategy",
+    "summary": "Self-handicapping is a cognitive strategy by which people avoid effort in the hopes of keeping potential failure from hurting self-esteem. It was first theorized by Edward E. Jones and Steven Berglas, according to whom self-handicaps are obstacles created, or claimed, by the individual in anticipation of failing performance.",
+    "list": "List of cognitive biases"
+   },
+   {
+    "title": "Numberphile",
+    "link": "https://en.wikipedia.org/wiki/Numberphile",
+    "description": "UK educational YouTube web series (2011–present)",
+    "summary": "Numberphile is an educational YouTube channel and web series featuring videos that explore topics from a variety of fields of mathematics. In the early days of the channel, each video focused on a specific number, but the series has since expanded its scope, featuring videos on more advanced mathematical concepts such as Fermat's Last Theorem, the Riemann hypothesis and Kruskal's tree theorem. The",
     "list": "Wikipedia:Unusual articles/Mathematics and numbers"
    },
    {
-    "title": "Utah",
-    "link": "https://en.wikipedia.org/wiki/Utah",
-    "description": "U.S. state",
-    "summary": "Utah is a landlocked state in the Mountain West subregion of the Western United States. It is one of the Four Corners states, sharing a border with Arizona, Colorado, and New Mexico. It also borders Wyoming to the northeast, Idaho to the north, and Nevada to the west. In comparison to all the U.S. states and territories, Utah, with a population of just over three million, is the 13th-largest by ar",
-    "list": "Wikipedia:Unusual articles"
-   },
-   {
-    "title": "G.I. Jane",
-    "link": "https://en.wikipedia.org/wiki/G.I._Jane",
-    "description": "1997 film by Ridley Scott",
-    "summary": "G.I. Jane is a 1997 American action drama film directed by Ridley Scott and starring Demi Moore, Viggo Mortensen, and Anne Bancroft. The film tells the fictional story of the first woman to undergo special operations training similar to the U.S. Navy SEALs.",
-    "list": "Wikipedia:Unusual articles"
-   },
-   {
-    "title": "Grelling–Nelson paradox",
-    "link": "https://en.wikipedia.org/wiki/Grelling%E2%80%93Nelson_paradox",
-    "description": "Semantic self-referential paradox",
-    "summary": "The Grelling–Nelson paradox arises from the question of whether the term non-self-descriptive is self-descriptive. It was formulated in 1908 by Kurt Grelling and Leonard Nelson, and is sometimes mistakenly attributed to the German philosopher and mathematician Hermann Weyl thus occasionally called Weyl's paradox or Grelling's paradox. It is closely related to several other well-known paradoxes, in",
-    "list": "List of paradoxes"
-   },
-   {
-    "title": "Bronkie the Bronchiasaurus",
-    "link": "https://en.wikipedia.org/wiki/Bronkie_the_Bronchiasaurus",
-    "description": "1995 video game",
-    "summary": "Bronkie the Bronchiasaurus is an educational platform video game developed by American studio WaveQuest and published by Raya Systems for the Super Nintendo Entertainment System. It is a part of educational video game series from Raya that includes Captain Novolin, Rex Ronan: Experimental Surgeon and Packy and Marlon.",
-    "list": "Wikipedia:Unusual articles"
-   },
-   {
-    "title": "Apollo 13",
-    "link": "https://en.wikipedia.org/wiki/Apollo_13",
-    "description": "Aborted Moon landing mission in the Apollo program",
-    "summary": "Apollo 13 was the seventh crewed mission in the Apollo space program and would have been the third Moon landing. The craft was launched from Kennedy Space Center on April 11, 1970, but the landing was aborted after an oxygen tank in the service module (SM) exploded two days into the mission, disabling its electrical and life-support system. The crew, supported by backup systems on the Apollo Lunar",
+    "title": "Year zero",
+    "link": "https://en.wikipedia.org/wiki/Year_zero",
+    "description": "Year used in some calendars",
+    "summary": "A year zero is a date where the current year for a given calendar system is zero. In systems which include a year zero, this year would be the epoch. Year zero does not exist in the Anno Domini (AD) calendar year system commonly used to number years in the Gregorian calendar and Julian calendar. Instead, AD 1 is treated as the epoch, so that the year 1 BC is followed directly by year AD 1. However",
     "list": "Wikipedia:Unusual articles/Mathematics and numbers"
    },
    {
-    "title": "Undecimber",
-    "link": "https://en.wikipedia.org/wiki/Undecimber",
-    "description": "13th month",
-    "summary": "Undecimber or Undecember is a name for a thirteenth month in a calendar that normally has twelve months.",
+    "title": "Graham's number",
+    "link": "https://en.wikipedia.org/wiki/Graham's_number",
+    "description": "Large number coined by Ronald Graham",
+    "summary": "Graham's number is an immense number that arose as an upper bound on the answer of a problem in the mathematical field of Ramsey theory. It is much larger than many other large numbers introduced as effective bounds in mathematics, such as Skewes's bound, which in turn is much larger than a googolplex. Graham's number is so large that the observable universe is far too small to contain its ordinar",
     "list": "Wikipedia:Unusual articles/Mathematics and numbers"
    },
    {
-    "title": "List of individual trees",
-    "link": "https://en.wikipedia.org/wiki/List_of_individual_trees",
-    "description": "",
-    "summary": "The following is a list of individual trees. Trees listed here are regarded as important or specific by their historical, national, locational, natural or mythological context. The list includes actual trees located throughout the world, as well as trees from myths and religions.",
+    "title": "Women-are-wonderful effect",
+    "link": "https://en.wikipedia.org/wiki/Women-are-wonderful_effect",
+    "description": "Psychological and sociological phenomenon",
+    "summary": "The women-are-wonderful effect is the phenomenon found in psychological and sociological research which suggests that people associate more positive attributes with women than with men. This bias reflects an emotional bias toward women as a general case. The phrase was coined by Alice Eagly and Antonio Mladinic in 1994 after finding that both female and male participants tend to assign positive tr",
     "list": "Wikipedia:Unusual articles"
    },
    {
-    "title": "King Kong vs. Godzilla",
-    "link": "https://en.wikipedia.org/wiki/King_Kong_vs._Godzilla",
-    "description": "1962 film directed by Ishirō Honda",
-    "summary": "King Kong vs. Godzilla is a 1962 Japanese kaiju film directed by Ishirō Honda, with special effects by Eiji Tsuburaya. Produced and distributed by Toho Co., Ltd, it is the third film in both the Godzilla and King Kong franchises, as well as the first Toho-produced film featuring King Kong. It is also the first time that each character appeared on film in color and widescreen. The film stars Shoich",
-    "list": "Wikipedia:Unusual articles"
+    "title": "List of maladaptive schemas",
+    "link": "https://en.wikipedia.org/wiki/List_of_maladaptive_schemas",
+    "description": "List on psychotherapy topic",
+    "summary": "This is a list of maladaptive schemas, often called early maladaptive schemas, in schema therapy, a theory and method of psychotherapy. An early maladaptive schema is a pervasive self-defeating or dysfunctional theme or pattern of memories, emotions, and physical sensations, developed during childhood or adolescence and elaborated throughout one's lifetime, that often has the form of a belief abou",
+    "list": "List of cognitive biases"
    },
    {
-    "title": "Jay Leiderman",
-    "link": "https://en.wikipedia.org/wiki/Jay_Leiderman",
-    "description": "American lawyer (1971–2021)",
-    "summary": "Jason Scott \"Jay\" Leiderman was an American criminal defense lawyer based in Ventura, California. The Atlantic Magazine called Leiderman the \"Hacktivist's Advocate\" for his work defending hacktivists accused of computer crimes, Including persons associated with Anonymous. BuzzFeed called Leiderman \"The Maserati-Driving Deadhead Lawyer Who Stands Between Hackers And Prison\" and stated he was \"A med",
-    "list": "Wikipedia:Unusual articles"
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "link": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy",
+    "description": "Science fiction series",
+    "summary": "The Hitchhiker's Guide to the Galaxy is a comedy science fiction franchise created by Douglas Adams. Originally a radio sitcom broadcast over two series on BBC Radio 4 between 1978 and 1980, it was soon adapted to other formats, including both novels and comic books, a 1981 BBC television series, a 1984 text adventure game, stage shows and a 2005 feature film.",
+    "list": "Wikipedia:Unusual articles/Mathematics and numbers"
    }
   ],
   "status": [
-   "List of eponymous laws: 1 links",
-   "Wikipedia:Unusual articles/Mathematics and numbers: 155 links",
-   "Wikipedia:Unusual articles: 7728 links",
    "List of paradoxes: 535 links",
+   "Wikipedia:Unusual articles: 7728 links",
+   "Wikipedia:Unusual articles/Mathematics and numbers: 155 links",
+   "List of cognitive biases: 711 links",
    "15 usable articles"
   ]
  },

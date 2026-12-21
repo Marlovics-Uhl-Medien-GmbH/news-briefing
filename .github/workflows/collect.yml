@@ -2,10 +2,11 @@ name: collect-briefing-data
 
 on:
   schedule:
-    # Two UTC hours per run to cover summer/winter time; collect.py only proceeds
-    # when it is 04:xx (morning) or 17:xx (evening) in Vienna.
-    - cron: "0 2,3 * * *"
-    - cron: "0 15,16 * * *"
+    # GitHub starts scheduled runs late and sometimes drops them, so each window
+    # gets several attempts (off the full hour, which is the most congested).
+    # collect.py lets only the first run per window (04-10 / 17-22 Vienna) collect.
+    - cron: "17 2-5 * * *"
+    - cron: "17 15-18 * * *"
   workflow_dispatch: {}   # manual run: "Run workflow" button (always collects)
   push:                   # also runs right after this file or collect.py is changed
     branches: [main]

@@ -563,11 +563,21 @@ def fetch_wikipedia(now):
 def main():
     now = datetime.now(timezone.utc)
     vienna = now.astimezone(VIENNA)
-    # The workflow fires at two UTC hours per run to cover summer/winter time.
-    # Only the run that lands on the intended Vienna hour proceeds (unless forced).
-    if not os.environ.get("FORCE") and vienna.hour not in (4, 17):
-        print(f"Vienna time {vienna:%H:%M} - not a collection hour, exiting.")
-        return 0
+    # GitHub starts scheduled runs late (often 30+ min, sometimes hours), so the
+    # workflow fires several times per window. A scheduled run proceeds when it
+    # is inside the morning (04-10) or evening (17-22) window in Vienna AND the
+    # existing data is older than 5 hours - i.e. the first run per window wins.
+    if not os.environ.get("FORCE"):
+        if not (4 <= vienna.hour <= 10 or 17 <= vienna.hour <= 22):
+            print(f"Vienna time {vienna:%H:%M} - outside the collection windows, exiting.")
+            return 0
+        try:
+            last = datetime.fromisoformat(json.loads(OUT.read_text(encoding="utf-8"))["generated_at"])
+            if now - last < timedelta(hours=5):
+                print(f"Data from {last:%Y-%m-%d %H:%M} UTC is fresh enough, exiting.")
+                return 0
+        except Exception:
+            pass  # no or unreadable data: collect
 
     run = "morning" if vienna.hour < 12 else "evening"
     target = vienna.date() if run == "morning" else (vienna + timedelta(days=1)).date()

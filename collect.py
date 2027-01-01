@@ -30,6 +30,8 @@ WINDOWS = {
     "music": 72, "art": 72, "gaming": 72, "pop": 72, "cycling": 96,
 }
 PER_SOURCE_CAP = 8
+# Michael has Guardian and NYT subscriptions: let more of their items through.
+SOURCE_CAPS = {"The Guardian": 14, "The New York Times": 14}
 PER_SECTION_CAP = 70
 
 # (source name, url)
@@ -45,7 +47,7 @@ FEEDS = {
         ("profil", "https://www.profil.at/xml/rss"),
         ("APA-OTS Parlamentskorrespondenz", "https://www.ots.at/rss/index"),
         ("Falter", "https://www.falter.at/rss"),
-        ("Wiener Zeitung", "https://www.wienerzeitung.at/rss"),
+        ("The Guardian", "https://www.theguardian.com/world/austria/rss"),
     ],
     "world": [
         ("The Guardian", "https://www.theguardian.com/world/europe-news/rss"),
@@ -55,7 +57,6 @@ FEEDS = {
         ("BBC News", "https://feeds.bbci.co.uk/news/world/rss.xml"),
         ("The Economist", "https://www.economist.com/latest/rss.xml"),
         ("The Economist", "https://www.economist.com/international/rss.xml"),
-        ("Politico Europe", "https://www.politico.eu/feed/"),
         ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
         ("Le Monde", "https://www.lemonde.fr/en/rss/une.xml"),
         ("DW", "https://rss.dw.com/rdf/rss-en-all"),
@@ -73,9 +74,13 @@ FEEDS = {
         ("ABC Australia", "https://www.abc.net.au/news/feed/2942460/rss.xml"),
         ("Channel NewsAsia", "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511"),
         ("The Independent", "https://www.independent.co.uk/news/world/rss"),
-        ("Irish Times", "https://www.irishtimes.com/arc/outboundfeeds/feed/?outputType=xml"),
-        ("CBC", "https://www.cbc.ca/webfeed/rss/rss-world"),
         ("The Guardian (Reuters-Themen)", "https://www.theguardian.com/business/rss"),
+        ("The Guardian", "https://www.theguardian.com/us-news/rss"),
+        ("The Guardian", "https://www.theguardian.com/environment/rss"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml"),
     ],
     "web": [
         ("heise", "https://www.heise.de/rss/heise-top-atom.xml"),
@@ -92,6 +97,9 @@ FEEDS = {
         ("Engadget", "https://www.engadget.com/rss.xml"),
         ("The Guardian", "https://www.theguardian.com/uk/technology/rss"),
         ("The Register", "https://www.theregister.com/headlines.atom"),
+        ("The Guardian", "https://www.theguardian.com/media/rss"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/PersonalTech.xml"),
     ],
     "tech": [
         ("heise", "https://www.heise.de/rss/heise-top-atom.xml"),
@@ -106,6 +114,9 @@ FEEDS = {
         ("Rest of World", "https://restofworld.org/feed/latest"),
         ("TechCrunch", "https://techcrunch.com/feed/"),
         ("Engadget", "https://www.engadget.com/rss.xml"),
+        ("The Guardian", "https://www.theguardian.com/technology/rss"),
+        ("The Guardian", "https://www.theguardian.com/science/rss"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml"),
     ],
     "music": [
         ("Pitchfork", "https://pitchfork.com/rss/news/"),
@@ -114,25 +125,28 @@ FEEDS = {
         ("Music Business Worldwide", "https://www.musicbusinessworldwide.com/feed/"),
         ("NME", "https://www.nme.com/news/music/feed"),
         ("Stereogum", "https://www.stereogum.com/feed/"),
-        ("Resident Advisor", "https://ra.co/xml/news.xml"),
         ("Billboard", "https://www.billboard.com/feed/"),
         ("Rolling Stone", "https://www.rollingstone.com/music/music-news/feed/"),
         ("Consequence", "https://consequence.net/feed/"),
         ("DIY", "https://diymag.com/feed"),
         ("Mixmag", "https://mixmag.net/rss.xml"),
         ("Der Standard", "https://www.derstandard.at/rss/kultur"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Music.xml"),
     ],
     "art": [
         ("The Art Newspaper", "https://www.theartnewspaper.com/rss.xml"),
         ("Artnet", "https://news.artnet.com/feed"),
         ("ARTnews", "https://www.artnews.com/feed/"),
-        ("Hyperallergic", "https://hyperallergic.com/feed/"),
         ("Monopol", "https://www.monopol-magazin.de/rss.xml"),
         ("The Guardian", "https://www.theguardian.com/artanddesign/rss"),
         ("The Guardian", "https://www.theguardian.com/books/rss"),
         ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"),
         ("Der Standard", "https://www.derstandard.at/rss/kultur"),
         ("Dezeen", "https://www.dezeen.com/feed/"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/ArtandDesign.xml"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Theater.xml"),
+        ("The Guardian", "https://www.theguardian.com/stage/rss"),
     ],
     "gaming": [
         ("Eurogamer", "https://www.eurogamer.net/feed"),
@@ -146,18 +160,21 @@ FEEDS = {
         ("Video Games Chronicle", "https://www.videogameschronicle.com/feed/"),
         ("Nintendo Life", "https://www.nintendolife.com/feeds/latest"),
         ("IGN", "https://www.ign.com/rss/v2/articles/feed"),
+        ("The Guardian", "https://www.theguardian.com/games/rss"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Games.xml"),
     ],
     "pop": [
         ("Variety", "https://variety.com/feed/"),
         ("The Hollywood Reporter", "https://www.hollywoodreporter.com/feed/"),
         ("Deadline", "https://deadline.com/feed/"),
         ("IndieWire", "https://www.indiewire.com/feed/"),
-        ("Vulture", "https://www.vulture.com/rss/index.xml"),
         ("The Guardian", "https://www.theguardian.com/film/rss"),
         ("The Guardian", "https://www.theguardian.com/tv-and-radio/rss"),
         ("The Guardian", "https://www.theguardian.com/culture/rss"),
         ("SlashFilm", "https://www.slashfilm.com/feed/"),
         ("The A.V. Club", "https://www.avclub.com/rss"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Movies.xml"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Television.xml"),
         ("Der Standard", "https://www.derstandard.at/rss/kultur"),
     ],
     "cycling": [
@@ -166,8 +183,8 @@ FEEDS = {
         ("Bikepacking.com", "https://bikepacking.com/feed/"),
         ("VeloNews", "https://velo.outsideonline.com/feed/"),
         ("road.cc", "https://road.cc/rss"),
-        ("BikeRadar", "https://www.bikeradar.com/feed"),
         ("Cycling Weekly", "https://www.cyclingweekly.com/feeds/all"),
+        ("The Guardian", "https://www.theguardian.com/sport/cycling/rss"),
     ],
 }
 
@@ -177,12 +194,56 @@ PLACES = {
     "Villach": (46.61, 13.85),
 }
 
-# Titles/links that are never news (ads, deals, listicles)
+# Titles/links that are never news (ads, deals, listicles, how-to-watch, single reviews)
 JUNK = re.compile(
-    r"^(anzeige|sponsored)\b|black friday|deal[s]?\b|angebot|gutschein|coupon|"
-    r"\bbest .* (of|to buy)\b|\bwin!|giveaway|horoskop",
+    r"^(anzeige|sponsored|werbung)\b|\[anzeige\]|black friday|deal[s]?\b|angebot|gutschein|coupon|"
+    r"\bbest .* (of|to buy)\b|\bwin!|giveaway|horoskop|"
+    r"\b(how|where) to (watch|stream|buy)\b|\bwhat to watch\b|\bfor free online\b|livestream .* free|"
+    r"\bdrops? to( just)? \$|\blowest price\b|\bsave \$\d|\$\d+(\.\d\d)? (off|at)\b|\d+% off\b",
     re.I,
 )
+# A single review (album, game, film, episode): Claude skips these anyway. Not for cycling (gear reviews are fine).
+REVIEW = re.compile(r"(\breview\s*$|\breview\s*[–—:-]|^review:|\brecap\b|episode \d+ .*review)", re.I)
+AD_LINK = re.compile(r"/(anzeige|sponsored|advertorial|partner)(/|-)|[?&](utm_campaign=sponsored)", re.I)
+AD_TEXT = re.compile(r"\b(anzeige|sponsored content|bezahlte partnerschaft|werbung)\b", re.I)
+BANNED_HOSTS = ("collider.com",)
+# Tracking parameters that feeds append to links (BBC ?at_medium=RSS&at_campaign=rss, Der Standard ?ref=rss, ...)
+TRACKING = re.compile(
+    r"^(utm_[a-z]+|at_[a-z]+|ref|traffic_source|wt_mc|wt\.mc_id|cmpid|smid|partner|emc|ito|rss|mc_cid|mc_eid|fbclid|gclid|ns_[a-z]+|ocid|src)$",
+    re.I,
+)
+BOILERPLATE = re.compile(r"\s*(The post .{0,200}? appeared first on .*$|Read more\s*$|Lesen Sie den kompletten Artikel auf .*$|weiterlesen auf \S+\s*$|Read the full article at .*$)", re.I)
+
+
+def clean_url(url):
+    """Drop tracking parameters and fragments so links are short and stable."""
+    from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+    try:
+        parts = urlsplit(url.strip())
+        query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if not TRACKING.match(k)]
+        return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), ""))
+    except Exception:  # noqa: BLE001
+        return url.strip()
+
+
+def is_junk(section, item, now):
+    """Pre-filter so Claude gets clean candidate lists."""
+    title, link, summary = item["title"], item["link"], item["summary"]
+    host = link.split("/")[2].lower() if link.count("/") >= 2 else ""
+    if any(host.endswith(b) for b in BANNED_HOSTS):
+        return True
+    if JUNK.search(title) or AD_LINK.search(link) or AD_TEXT.search(title):
+        return True
+    if section != "cycling" and REVIEW.search(title):
+        return True
+    # APA-OTS: keep only genuine Parlamentskorrespondenz (PK) releases
+    if "ots.at" in host and not ("_PK" in link or "parlamentskorrespondenz" in (title + " " + summary).lower()):
+        return True
+    if item["published"] and datetime.fromisoformat(item["published"]) > now + timedelta(hours=1):
+        return True  # wrong (future) date in the feed
+    if not summary or norm_title(summary) == norm_title(title):
+        return True  # no usable context for the lead line
+    return False
 
 
 def session():
@@ -223,11 +284,11 @@ def fetch_feed(args):
         d = feedparser.parse(r.content)
         items = []
         for e in d.entries:
-            link = (e.get("link") or "").strip()
+            link = clean_url(e.get("link") or "")
             title = clean(e.get("title"), 300)
             if not link or not title:
                 continue
-            summary = clean(e.get("summary") or e.get("description") or "", 300)
+            summary = BOILERPLATE.sub("", clean(e.get("summary") or e.get("description") or "", 400)).strip()[:300]
             t = entry_time(e)
             items.append({
                 "title": title,
@@ -261,12 +322,12 @@ def collect_news(now):
         for i in items:
             if i["published"] is None or datetime.fromisoformat(i["published"]) < cutoff:
                 continue
-            if JUNK.search(i["title"]):
+            if is_junk(sec, i, now):
                 continue
             nt = norm_title(i["title"])
             if nt in seen_t or i["link"] in seen_l:
                 continue
-            if per_src.get(i["source"], 0) >= PER_SOURCE_CAP:
+            if per_src.get(i["source"], 0) >= SOURCE_CAPS.get(i["source"], PER_SOURCE_CAP):
                 continue
             seen_t.add(nt)
             seen_l.add(i["link"])
@@ -438,7 +499,7 @@ def fetch_kottke(now):
         items = []
         for e in d.entries:
             pub = e.get("published_parsed")
-            link = (e.get("link") or "").strip()
+            link = clean_url(e.get("link") or "")
             title = clean(e.get("title"), 300)
             if not pub or not link or not title:
                 continue

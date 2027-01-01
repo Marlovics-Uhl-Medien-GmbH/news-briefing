@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T10:24:16.010834+00:00",
- "generated_vienna": "2027-01-01 11:24",
+ "generated_at": "2027-01-01T10:25:56.229670+00:00",
+ "generated_vienna": "2027-01-01 11:25",
  "run": "morning",
  "weather_date": "2027-01-01",
  "weather": {
@@ -228,14 +228,14 @@
        "url": "https://www.tt.com/artikel/30950256/die-besten-fotos-vom-silvesterlauf-innsbruck-rutschte-sportlich-ins-neue-jahr"
       },
       {
+       "title": "Neujahrsbaby 2027: Melissa um 0.06 Uhr in Salzburg geboren",
+       "source": "Der Standard",
+       "url": "https://www.derstandard.at/story/3000000356507/neujahrsbaby-josef-um-232-uhr-in-schwaz-geboren"
+      },
+      {
        "title": "Neujahrsbaby kam um sechs Minuten nach Mitternacht",
        "source": "salzburg.ORF.at",
        "url": "https://salzburg.orf.at/stories/3385773/"
-      },
-      {
-       "title": "Die Neujahrsbabys - 0.06 Uhr: Die kleine Melissa hatte es am eiligsten",
-       "source": "Kronen Zeitung",
-       "url": "https://www.krone.at/4430794"
       }
      ]
     },
@@ -543,6 +543,11 @@
      "published": "2027-01-01T09:50:00+00:00",
      "news": [
       {
+       "title": "Sydney Sambut 2027 dengan Kembang Api Terbesar, Dijaga Polisi Bersenjata",
+       "source": "detikTravel",
+       "url": "https://travel.detik.com/travel-news/d-8822985/sydney-sambut-2027-dengan-kembang-api-terbesar-dijaga-polisi-bersenjata"
+      },
+      {
        "title": "FOTO: Dunia Sambut 2027: Pesta Cahaya di Langit, Doa dari Puing Gaza",
        "source": "CNN Indonesia",
        "url": "https://www.cnnindonesia.com/internasional/20270101134736-115-1445191/foto-dunia-sambut-2027-pesta-cahaya-di-langit-doa-dari-puing-gaza"
@@ -551,11 +556,6 @@
        "title": "Jakarta-Jogja Banjir Kembang Api, Lombok Barat dan Ternate Pilih Zikir Sambut 2027 | Beritasatu",
        "source": "BeritaSatu.com",
        "url": "https://www.beritasatu.com/multimedia/3053117/jakarta-jogja-banjir-kembang-api-lombok-barat-dan-ternate-pilih-zikir-sambut-2027-beritasatu"
-      },
-      {
-       "title": "Dunia Sambut Tahun Baru 2027 dengan Harapan Perdamaian dan Kemakmuran",
-       "source": "kontan.co.id",
-       "url": "https://internasional.kontan.co.id/news/dunia-sambut-tahun-baru-2027-dengan-harapan-perdamaian-dan-kemakmuran"
       }
      ]
     },
@@ -1449,6 +1449,13 @@
     "summary": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle."
    },
    {
+    "title": "Dating with autism: a parents’ guide",
+    "link": "https://www.economist.com/interactive/1843/2027/01/01/dating-with-autism-a-parents-guide",
+    "source": "The Economist",
+    "published": "2027-01-01T09:10:19+00:00",
+    "summary": "For families of autistic adults, the hardest question is when to let go"
+   },
+   {
     "title": "Großbritannien: Wer heute noch nicht 18 Jahre alt ist, wird in Großbritannien niemals Zigaretten kaufen dürfen",
     "link": "https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f",
     "source": "Der Spiegel",
@@ -1629,13 +1636,6 @@
     "source": "The New York Times",
     "published": "2027-01-01T08:26:16+00:00",
     "summary": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience."
-   },
-   {
-    "title": "Alex de Minaur begins 2027 against Argentine in Brisbane",
-    "link": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442",
-    "source": "ABC Australia",
-    "published": "2027-01-01T08:20:50+00:00",
-    "summary": "Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International."
    }
   ],
   "web": [
@@ -4862,202 +4862,193 @@
   "archive": [
    {
     "title": "Open post",
-    "link": "https://kottke.org/03/11/from-his-comfy-chair-in-minnesota-lileks",
-    "summary": "From his comfy chair in Minnesota, Lileks calls the Iraqis a bunch of wusses for not overthrowing Saddam themselves . Not that Salam’s “thanks for the freedom, now clean up the mess” sentiments were any better",
-    "month": "November 2003"
+    "link": "https://kottke.org/26/08/0049514-they-use-this-little-tric",
+    "summary": "· via @ernie.tedium.co When you take screenshots of posts in iOS social apps like Bluesky or Threads, they use this little trick to replace the “Follow” button with the app’s logo . How Bluesky draws its logo on screenshots · timmarinin.net The secret is humble UITextField.",
+    "month": "August 2026"
+   },
+   {
+    "title": "Open Thread for August 2026",
+    "link": "https://kottke.org/26/08/open-thread-for-august-2026",
+    "summary": "We haven’t done an open thread for awhile, so… What have you been working on? How are you feeling? What’s on your mind these days? What’s the best thing you’ve seen this week? Have you called a plumber to your home lately? Are you new here? Introduce yourself if you feel like it. Heck, if you’re a r",
+    "month": "August 2026"
    },
    {
     "title": "Open post",
-    "link": "https://kottke.org/03/11/looks-like-abc-will-use-bullettime-to",
-    "summary": "Looks like ABC will use bullet-time to digitally recreate the Kennedy assassination, with the goal of disproving the various conspiracy theories .",
-    "month": "November 2003"
-   },
-   {
-    "title": "Everything and More",
-    "link": "https://kottke.org/03/11/everything-and-more",
-    "summary": "DFW is a favorite of mine, but I was disappointed in Everything and More. Perhaps I wasn’t part of the intended audience, but with an interest in all things Wallace, a college degree in physics, a general interest in mathematics, and avid reader of popular science books, if not me, then for whom was",
-    "month": "November 2003"
+    "link": "https://kottke.org/26/08/0049506-trailer-for-visionquest",
+    "summary": "Trailer for VisionQuest , the third leg of the Wanda/Vision/Agatha trilogy. Huh. “Ultron! Human avatars only!” Marvel Television’s VisionQuest | Official Trailer · youtube.com Welcome home, Vision. Loading….Marvel Television’s #VisionQuest, arriving October 14 only on Disney+.",
+    "month": "August 2026"
    },
    {
     "title": "Open post",
-    "link": "https://kottke.org/03/11/the-guts-of-a-new-machine",
+    "link": "https://kottke.org/26/08/0049522-jodi-ettenberg-on-living-",
+    "summary": "Jodi Ettenberg on living grief and a serendipitous discovery . “Living grief lacks the tapestry of rituals, language, and social permissions around grieving that a person is offered with death.” Living Grief and the Mountains I Lost · legalnomads.com Living grief, chronic illness, and ambiguous loss",
+    "month": "August 2026"
+   },
+   {
+    "title": "The Eyeless Girls",
+    "link": "https://kottke.org/19/12/the-eyeless-girls",
+    "summary": "Hélène Delmaire paints portraits of girls without eyes . Delmaire did all of the paintings for the film Portrait of a Lady On Fire and even appears painting in the film. I did pretty much all the paintings except the one that’s without a face. Céline and the actresses would work out how the scene wa",
+    "month": "December 2019"
+   },
+   {
+    "title": "Fleabag: The Scriptures",
+    "link": "https://kottke.org/19/12/fleabag-the-scriptures",
     "summary": "Translate Bluesky Mastodon Reddit Threads Email Text/SMS WhatsApp posted",
-    "month": "November 2003"
-   },
-   {
-    "title": "John Oliver’s 22 minutes of pain for Donald Drumpf",
-    "link": "https://kottke.org/16/02/john-olivers-22-minutes-of-pain-for-donald-drumpf",
-    "summary": "On Last Week Tonight last night, John Oliver took on the #brand running for President known as Donald Trump. Or, as he would have been known had one of his ancestors not changed his last name , Donald Drumpf . If you’d like to play along at home, you can install the Drumpfinator Chrome extension , w",
-    "month": "February 2016"
-   },
-   {
-    "title": "Intricate paper dioramas of scenes from Wes Anderson movies",
-    "link": "https://kottke.org/16/02/intricate-paper-dioramas-of-scenes-from-wes-anderson-movies",
-    "summary": "Spanish artist Mar Cerdà uses watercolor and paper to create amazingly detailed dioramas, including those made from scenes in Wes Anderson movies. So far, he’s done scenes from The Grand Budapest Hotel , The Darjeeling Limited , and The Royal Tenenbaums . (via designboom ) art Mar Cerda movies The D",
-    "month": "February 2016"
-   },
-   {
-    "title": "The Secret Life and Art of Henry Darger",
-    "link": "https://kottke.org/16/02/the-secret-life-and-art-of-henry-darger",
-    "summary": "Henry Darger is perhaps the most famous outsider artist in the world. This is a short documentary about his life (not much is known) and art (which now fetches tens of thousands of dollars). art Henry Darger video",
-    "month": "February 2016"
-   },
-   {
-    "title": "Just what is Crispin Glover all about anyway?",
-    "link": "https://kottke.org/16/02/just-what-is-crispin-glover-all-about-anyway",
-    "summary": "For his series on character actors called No Small Parts, Brandon Hardesty profiles the incomparable Crispin Glover. (via waxy ) Crispin Glover film school video",
-    "month": "February 2016"
+    "month": "December 2019"
    },
    {
     "title": "Open post",
-    "link": "https://kottke.org/19/06/0034826-i-love-reading-about-rest",
-    "summary": "I love reading about restaurant regulars. It makes me miss my regular NYC haunts though…",
-    "month": "June 2019"
+    "link": "https://kottke.org/19/12/0035874-after-reflecting-for-almo",
+    "summary": "After reflecting for almost a year, Typographica reviews their picks for their Favorite Typefaces of 2018.",
+    "month": "December 2019"
+   },
+   {
+    "title": "An Introvert’s Guide to Cancelling Plans (Without Losing Your Friends)",
+    "link": "https://kottke.org/19/12/an-introverts-guide-to-cancelling-plans-without-losing-your-friends",
+    "summary": "Olga Khazan writes about How to Flake Gracefully : I am the queen of cancellation.”Heyyyyy guyyyyyyyssss-” begins a typical email from me backing out of plans, yet again. (The Ys multiply the guiltier I feel, and the more recently I’ve no-showed.) A book thing came up, and it has to be done by Monda",
+    "month": "December 2019"
    },
    {
     "title": "Open post",
-    "link": "https://kottke.org/19/06/0034822-a-choose-your-own-adventu",
-    "summary": "A choose-your-own-adventure story about being Beyoncé’s assistant, told via Twitter",
-    "month": "June 2019"
+    "link": "https://kottke.org/18/12/0033648-the-cdc-has-created-a-fre",
+    "summary": "The CDC has created a free-to-play Oregon Trail-type game about influenza in 1918. It’s called (of course!) “Pandemic Trail”:",
+    "month": "December 2018"
+   },
+   {
+    "title": "Open post",
+    "link": "https://kottke.org/18/12/0033657-cant-decide-if-this-is-ha",
+    "summary": "Can’t decide if this is hardcore, stupid, or both: Colin O’Brady Completes Crossing of Antarctica With Final 32-Hour Push",
+    "month": "December 2018"
    }
   ],
   "status": {
    "feed": "ok, 58 recent entries",
    "archive": [
-    "https://kottke.org/03/11/: 51 posts",
-    "https://kottke.org/16/02/: 51 posts",
-    "https://kottke.org/19/06/: 50 posts"
+    "https://kottke.org/26/08/: 52 posts",
+    "https://kottke.org/19/12/: 52 posts",
+    "https://kottke.org/18/12/: 51 posts"
    ]
   }
  },
  "wikipedia": {
   "items": [
    {
-    "title": "Insensitivity to sample size",
-    "link": "https://en.wikipedia.org/wiki/Insensitivity_to_sample_size",
-    "description": "Cognitive bias",
-    "summary": "Insensitivity to sample size is a cognitive bias where people estimate the probability of obtaining a sample statistic without considering the sample size. For example, in one study, subjects assigned the same probability to the likelihood of obtaining a mean height of above six feet [183 cm] in samples of 10, 100, and 1,000 men. In fact, variability is more likely in smaller samples, the law of s",
-    "list": "List of cognitive biases"
-   },
-   {
-    "title": "Hasidic Judaism",
-    "link": "https://en.wikipedia.org/wiki/Hasidic_Judaism",
-    "description": "Religious subgroup of modern Judaism",
-    "summary": "Hasidism or Hasidic Judaism is a religious movement within Haredi Judaism that arose in the 18th century as a spiritual revival movement in contemporary Western Ukraine before spreading rapidly throughout Eastern Europe. Today, most of those affiliated with the movement, known as hassidim, reside in Israel and in the United States.",
-    "list": "List of paradoxes"
-   },
-   {
-    "title": "Me at the zoo",
-    "link": "https://en.wikipedia.org/wiki/Me_at_the_zoo",
-    "description": "First video uploaded to YouTube",
-    "summary": "\"Me at the zoo\" is a YouTube video uploaded on April 23, 2005, recognized as the first video uploaded to the platform. The 19-second video features Jawed Karim, one of the co-founders of YouTube, being recorded by his high school friend, Yakov Lapitsky. In the video, Karim is seen standing in front of two elephants at the San Diego Zoo in California, where he briefly comments on the length of thei",
+    "title": "John Lennon",
+    "link": "https://en.wikipedia.org/wiki/John_Lennon",
+    "description": "English musician and activist (1940–1980)",
+    "summary": "John Winston Ono Lennon was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history.",
     "list": "Wikipedia:Unusual articles"
    },
    {
-    "title": "November 11",
-    "link": "https://en.wikipedia.org/wiki/November_11",
-    "description": "Day of the year",
-    "summary": "November 11 is the 315th day of the year in the Gregorian calendar; 50 days remain until the end of the year.",
-    "list": "Wikipedia:Unusual articles/Mathematics and numbers"
-   },
-   {
-    "title": "Resource curse",
-    "link": "https://en.wikipedia.org/wiki/Resource_curse",
-    "description": "Theory that resource wealth slows growth",
-    "summary": "The resource curse, also known as the paradox of plenty or the poverty paradox, is the hypothesis that countries with an abundance of natural resources have lower economic growth, lower rates of democracy, or poorer development outcomes than countries with fewer natural resources. There are many theories and much academic debate about the reasons for and exceptions to the adverse outcomes. Most ex",
-    "list": "List of paradoxes"
-   },
-   {
-    "title": "Three prisoners problem",
-    "link": "https://en.wikipedia.org/wiki/Three_prisoners_problem",
-    "description": "Mathematical problem",
-    "summary": "The three prisoners problem appeared in Martin Gardner's \"Mathematical Games\" column in Scientific American in 1959. It is mathematically equivalent to the Monty Hall problem with the car and goat replaced respectively with freedom and execution.",
-    "list": "List of paradoxes"
-   },
-   {
-    "title": "Good Luck Charm",
-    "link": "https://en.wikipedia.org/wiki/Good_Luck_Charm",
-    "description": "1962 single by Elvis Presley",
-    "summary": "\"Good Luck Charm\" is a song recorded by Elvis Presley and published by Gladys Music, Elvis Presley's publishing company, that reached number 1 on the Billboard Hot 100 list in the week ending April 21, 1962. It remained at the top of the list for two weeks. It was also No. 1 on the Cash Box chart in the US. It reached number 1 in the UK Singles Chart in the week ending May 24, 1962, and stayed the",
+    "title": "Allan Shivers",
+    "link": "https://en.wikipedia.org/wiki/Allan_Shivers",
+    "description": "American politician (1907–1985)",
+    "summary": "Robert Allan Shivers was an American politician who served as the 37th governor of Texas from 1949 to 1957. Shivers was a leader of the Texas Democratic Party during the turbulent 1940s and 1950s and developed the lieutenant governor's post into an extremely powerful perch in the state government.",
     "list": "Wikipedia:Unusual articles"
    },
    {
-    "title": "Year zero",
-    "link": "https://en.wikipedia.org/wiki/Year_zero",
-    "description": "Year used in some calendars",
-    "summary": "A year zero is a date where the current year for a given calendar system is zero. In systems which include a year zero, this year would be the epoch. Year zero does not exist in the Anno Domini (AD) calendar year system commonly used to number years in the Gregorian calendar and Julian calendar. Instead, AD 1 is treated as the epoch, so that the year 1 BC is followed directly by year AD 1. However",
-    "list": "Wikipedia:Unusual articles/Mathematics and numbers"
+    "title": "Operation Mincemeat",
+    "link": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+    "description": "British Second World War deception operation",
+    "summary": "Operation Mincemeat was a successful British deception operation of the Second World War to disguise the 1943 Allied invasion of Sicily. Two members of British intelligence obtained the body of Glyndwr Michael, a tramp who died from eating rat poison, dressed him as an officer of the Royal Marines and placed personal items on him identifying him as the fictitious Captain William Martin. Correspond",
+    "list": "Wikipedia:Unusual articles"
    },
    {
-    "title": "Spacing effect",
-    "link": "https://en.wikipedia.org/wiki/Spacing_effect",
-    "description": "Psychological effect that people learn more by spreading studying out in time",
-    "summary": "The spacing effect demonstrates that learning is more effective when study sessions are spaced out. This effect shows that more information is encoded into long-term memory by spaced study sessions, also known as spaced repetition or spaced presentation, than by massed presentation (\"cramming\").",
-    "list": "List of cognitive biases"
-   },
-   {
-    "title": "Philosophical logic",
-    "link": "https://en.wikipedia.org/wiki/Philosophical_logic",
-    "description": "Application of logical methods to philosophical problems",
-    "summary": "Understood in a narrow sense, philosophical logic is the area of logic that studies the application of logical methods to philosophical problems, often in the form of extended logical systems like modal logic. Some theorists conceive of philosophical logic in a broader sense as the study of the scope and nature of logic in general. In this sense, philosophical logic can be seen as identical to the",
+    "title": "Quantitative structure–activity relationship",
+    "link": "https://en.wikipedia.org/wiki/Quantitative_structure%E2%80%93activity_relationship",
+    "description": "Predictive chemical model",
+    "summary": "Quantitative structure–activity relationship (QSAR) models are regression or classification models used in the chemical and biological sciences and engineering. In QSAR regression models relate a set of \"predictor\" variables (X) to the potency of the response variable (Y), while classification QSAR models relate the predictor variables to a categorical value of the response variable. Nano-QSAR is ",
     "list": "List of paradoxes"
    },
    {
-    "title": "Definite description",
-    "link": "https://en.wikipedia.org/wiki/Definite_description",
-    "description": "Denoting phrase in the form of \"the X\"",
-    "summary": "In formal semantics and philosophy of language, a definite description is a denoting phrase in the form of \"the X\" where X is a noun-phrase or a singular common noun. The definite description is proper if X applies to a unique individual or object. For example: \"the first person in space\" and \"the 42nd President of the United States of America\" are proper. The definite descriptions \"the person in ",
+    "title": "James Stockdale",
+    "link": "https://en.wikipedia.org/wiki/James_Stockdale",
+    "description": "US Navy admiral and aviator (1923–2005)",
+    "summary": "James Bond Stockdale was a U.S. Navy vice admiral and aviator who received the Medal of Honor in 1976 for his leadership as a POW for more than seven years during the Vietnam War.",
     "list": "List of paradoxes"
    },
    {
-    "title": "Mean world syndrome",
-    "link": "https://en.wikipedia.org/wiki/Mean_world_syndrome",
-    "description": "Perceiving the world to be more dangerous than it really is",
-    "summary": "Mean world syndrome is a proposed cognitive bias in which individuals may perceive the world as more dangerous than it actually is, potentially due to repeated exposure to violence-related media content. The concept was introduced by communications researcher George Gerbner in the 1970s and is closely associated with his cultivation theory, which examines how long-term media exposure may influence",
-    "list": "List of cognitive biases"
+    "title": "Spanish language",
+    "link": "https://en.wikipedia.org/wiki/Spanish_language",
+    "description": "Romance language",
+    "summary": "Spanish, also known as Castilian, is a Romance language from the Indo-European language family. It evolved from the Vulgar Latin spoken on Europe's Iberian Peninsula, originating in the Kingdom of Castile in what is now north-central Spain. Today, it is a global language with more than 520 million native speakers, mainly in the Americas and Spain, and more than 640 million speakers total, includin",
+    "list": "Wikipedia:Unusual articles/Language"
    },
    {
-    "title": "Barnum effect",
-    "link": "https://en.wikipedia.org/wiki/Barnum_effect",
-    "description": "Tendency to interpret vague statements as meaningful ones",
-    "summary": "The Barnum effect, also called the Forer effect or the Barnum–Forer effect, is a phenomenon whereby individuals assign high accuracy to personality descriptions they believe are tailored to them, but which are in fact vague enough to apply to a range of people. The effect can partially explain for the widespread acceptance of some paranormal beliefs and practices, such as astrology, fortune tellin",
-    "list": "List of cognitive biases"
+    "title": "Lsjbot",
+    "link": "https://en.wikipedia.org/wiki/Lsjbot",
+    "description": "Wikipedia article creation bot",
+    "summary": "Lsjbot is an automated Wikipedia article-creating program, or Wikipedia bot, developed by Sverker Johansson for the Swedish Wikipedia. The bot primarily focuses on articles about living organisms and geographical entities.",
+    "list": "Wikipedia:Unusual articles/Language"
    },
    {
-    "title": "International Talk Like a Pirate Day",
-    "link": "https://en.wikipedia.org/wiki/International_Talk_Like_a_Pirate_Day",
-    "description": "Parodic holiday created in 1995",
-    "summary": "International Talk Like a Pirate Day is a parodic holiday created in 1995 by John Baur and Mark Summers of Albany, Oregon, who proclaimed September 19 each year as the day when everyone in the world should talk like a pirate. It has since been adopted by the Pastafarianism movement.",
-    "list": "Wikipedia:Unusual articles/Mathematics and numbers"
+    "title": "Whatareya?",
+    "link": "https://en.wikipedia.org/wiki/Whatareya%3F",
+    "description": "1998 single by TISM",
+    "summary": "\"Whatareya?\" is a song by Australian alternative rock band, TISM, released in July 1998 as the third single from their fourth studio album www.tism.wanker.com. \"Whatareya?\" peaked at number 66 on the ARIA Charts.",
+    "list": "Wikipedia:Unusual articles"
    },
    {
-    "title": "COVID-19 misinformation by governments",
-    "link": "https://en.wikipedia.org/wiki/COVID-19_misinformation_by_governments",
-    "description": "False or misleading virus information",
-    "summary": "During the worldwide COVID-19 pandemic, many people began to spread false or un-confirmed data and information. This included politicians and other government officials from administrations in several countries. Misinformation about the virus includes its origin, how it spreads, and methods of preventing and curing the disease. Some downplayed the threat of the pandemic, and made false statements ",
-    "list": "List of cognitive biases"
+    "title": "His Majesty the King's Guard",
+    "link": "https://en.wikipedia.org/wiki/His_Majesty_the_King's_Guard",
+    "description": "Military unit",
+    "summary": "His Majesty The King's Guard is a royal guard battalion of the Norwegian Army. The battalion has two main roles; it serves as the Norwegian King's bodyguards, guarding the royal residences in Oslo, and is also the main infantry unit responsible for the defence of Oslo. The HMKG is located in Huseby leir in Oslo. Huseby leir is located on the old Oslo farm Nordre Huseby gård, which was acquired by ",
+    "list": "Wikipedia:Unusual articles"
+   },
+   {
+    "title": "London Beer Flood",
+    "link": "https://en.wikipedia.org/wiki/London_Beer_Flood",
+    "description": "1814 brewery disaster in London",
+    "summary": "The London Beer Flood was an accident at Meux & Co's Horse Shoe Brewery, London, on 17 October 1814. It took place when one of the 22-foot-tall (6.7 m) wooden vats of fermenting porter burst. The escaping liquid dislodged the valve of another vessel and destroyed several large barrels: between 128,000 and 323,000 imperial gallons of beer were released in total.",
+    "list": "Wikipedia:Unusual articles"
+   },
+   {
+    "title": "Digital object identifier",
+    "link": "https://en.wikipedia.org/wiki/Digital_object_identifier",
+    "description": "ISO standard unique string identifier for a digital object",
+    "summary": "A digital object identifier (DOI) is a persistent identifier, or persistent handle, used to uniquely identify various objects, standardized by the International Organization for Standardization (ISO). DOIs are an implementation of the Handle System; they also fit within the URI system. They are widely used to identify academic, professional, and government information, such as journal articles, re",
+    "list": "List of paradoxes"
+   },
+   {
+    "title": "Deportivo Wanka",
+    "link": "https://en.wikipedia.org/wiki/Deportivo_Wanka",
+    "description": "Peruvian football club",
+    "summary": "Deportivo Wanka is a Peruvian football club, based in the city of Huancayo in the Peruvian Andes. It was founded in 1969 and is named after the Wankas people who formerly inhabited the area and after whom the city of Huancayo is named. The current Deportivo Wanka is merged with Deportivo Pesquero of Chimbote but its home city is still Huancayo. They play their home games at Estadio Huancayo. Their",
+    "list": "Wikipedia:Unusual articles/Language"
+   },
+   {
+    "title": "Yerkish",
+    "link": "https://en.wikipedia.org/wiki/Yerkish",
+    "description": "Artificial language for non-human primates",
+    "summary": "Yerkish is an artificial language developed for use by non-human primates. It employs a keyboard whose keys contain lexigrams, symbols corresponding to objects or ideas.",
+    "list": "Wikipedia:Unusual articles/Language"
+   },
+   {
+    "title": "Renaming of Turkmen months and days of week",
+    "link": "https://en.wikipedia.org/wiki/Renaming_of_Turkmen_months_and_days_of_week",
+    "description": "",
+    "summary": "On 10 August 2002, the government of Turkmenistan adopted a law to rename all the months and most of the days of the week. The names were chosen according to Turkmen national symbols, as described in the Ruhnama, a book written by Saparmurat Niyazov, Turkmenistan's first and only president for life. According to Arto Halonen's documentary film The Shadow of the Holy Book, Turkish businessman Ahmet",
+    "list": "Wikipedia:Unusual articles/Language"
+   },
+   {
+    "title": "Wikipedia",
+    "link": "https://en.wikipedia.org/wiki/Wikipedia",
+    "description": "Free online crowdsourced encyclopedia",
+    "summary": "Wikipedia is a free online encyclopedia written and maintained by a community of volunteer editors, known as Wikipedians, through open collaboration and the wiki software MediaWiki. Founded by Jimmy Wales and Larry Sanger in 2001, Wikipedia has been hosted since 2003 by the Wikimedia Foundation, an American nonprofit organization funded mainly by donations from readers. Wikipedia is the largest an",
+    "list": "Wikipedia:Unusual articles"
    }
   ],
   "status": [
-   "List of paradoxes: 535 links",
    "Wikipedia:Unusual articles: 7751 links",
-   "List of cognitive biases: 712 links",
-   "Wikipedia:Unusual articles/Mathematics and numbers: 155 links",
+   "Wikipedia:Unusual articles/Language: 440 links",
+   "List of paradoxes: 535 links",
+   "List of eponymous laws: 1 links",
    "15 usable articles"
   ]
  },
  "feed_status": {
   "ok": 131,
-  "total": 132,
-  "failed": [
-   {
-    "section": "gaming",
-    "source": "The New York Times",
-    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Games.xml",
-    "ok": false,
-    "items": 0,
-    "error": "HTTP 404"
-   }
-  ]
+  "total": 131,
+  "failed": []
  }
 }

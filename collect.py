@@ -161,7 +161,6 @@ FEEDS = {
         ("Nintendo Life", "https://www.nintendolife.com/feeds/latest"),
         ("IGN", "https://www.ign.com/rss/v2/articles/feed"),
         ("The Guardian", "https://www.theguardian.com/games/rss"),
-        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Games.xml"),
     ],
     "pop": [
         ("Variety", "https://variety.com/feed/"),
